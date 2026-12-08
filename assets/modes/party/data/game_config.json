@@ -1,0 +1,172 @@
+{
+  "version": 2,
+  "board": {
+    "ring_tiles": 40,
+    "goal_progress": 40,
+    "start_indices": [0, 10, 20, 30],
+    "junctions": [5, 15, 25, 35],
+    "max_junctions_per_move": 1,
+    "tiles": {
+      "start": [0, 10, 20, 30],
+      "junction": [5, 15, 25, 35],
+      "shop": [8, 18, 28, 38],
+      "combat": [4, 9, 14, 19, 24, 29, 34, 39],
+      "event": [2, 6, 12, 16, 22, 26, 32, 36]
+    }
+  },
+  "turn": {
+    "skill_ap_cost": 3,
+    "shop_cost": 2,
+    "shop_price_discount": 1,
+    "skip_coins": 1
+  },
+  "rewards": {
+    "combat_tile_coins": 1,
+    "duel_win_coins": 1
+  },
+  "combat": {
+    "base_hp": 20,
+    "base_atk": 2,
+    "base_def": 1,
+    "ring_attack_range": 3,
+    "ring_retreat": 3,
+    "triangle_bonus": 3,
+    "damage_min": 1,
+    "damage_max": 8,
+    "shield_damage_reduction": 2,
+    "guard_damage_reduction": 2,
+    "defender_wins_tie": true
+  },
+  "center": {
+    "countdown_rounds": 30,
+    "slot_radius": 330,
+    "slot_angle_offset_deg": 45,
+    "defend_bonus": 2,
+    "rest_heal": 2,
+    "rest_coins": 1,
+    "defend_heal": 1,
+    "fallback_max_rounds": 60
+  },
+  "bag": {
+    "capacity": 4
+  },
+  "routes": {
+    "danger": {
+      "extra_tiles": 2,
+      "risk_table": [
+        {"id": "lose_coin", "weight": 40, "coins": 1},
+        {"id": "duel", "weight": 30},
+        {"id": "safe", "weight": 30}
+      ]
+    },
+    "resource": {
+      "coins": 2,
+      "extra_tiles": -1,
+      "shield": true
+    }
+  },
+  "items": {
+    "shop_pool": ["heal_potion", "dart", "smoke", "charm", "feather", "amulet"],
+    "defs": {
+      "heal_potion": {
+        "name": "疗伤药",
+        "desc": "回复 5 HP",
+        "type": "self",
+        "price": 2,
+        "value": 5
+      },
+      "dart": {
+        "name": "飞镖",
+        "desc": "对攻击范围内目标造成 3 伤害",
+        "type": "attack",
+        "price": 2,
+        "value": 3
+      },
+      "smoke": {
+        "name": "迷烟",
+        "desc": "目标退后 2 格；中央战场改为跳过 1 回合",
+        "type": "control",
+        "price": 2,
+        "value": 2
+      },
+      "charm": {
+        "name": "锦囊",
+        "desc": "下次决斗攻击 +2",
+        "type": "buff",
+        "price": 2,
+        "value": 2
+      },
+      "feather": {
+        "name": "疾行符",
+        "desc": "下次移动 +2 格",
+        "type": "buff",
+        "price": 2,
+        "value": 2
+      },
+      "amulet": {
+        "name": "护身符",
+        "desc": "获得护盾：抵消一次退后，且该次伤害 -2",
+        "type": "defense",
+        "price": 2,
+        "value": 2
+      }
+    }
+  },
+  "events": {
+    "table": [
+      {"id": "coins_small", "weight": 18, "coins": 1},
+      {"id": "coins_big", "weight": 8, "coins": 2},
+      {"id": "heal", "weight": 15, "heal": 3},
+      {"id": "hurt", "weight": 12, "damage": 2},
+      {"id": "item_common", "weight": 15, "items": 1},
+      {"id": "buff_move", "weight": 10, "status": "haste"},
+      {"id": "buff_atk", "weight": 8, "status": "focus"},
+      {"id": "debuff_slow", "weight": 6, "status": "slow"},
+      {"id": "debuff_weak", "weight": 5, "status": "weak"},
+      {"id": "nothing", "weight": 3}
+    ]
+  },
+  "buffs": {
+    "haste": {"name": "疾行", "turns": 1, "move": 2},
+    "slow": {"name": "迟缓", "turns": 1, "move": -1},
+    "focus": {"name": "专注", "turns": 1, "atk": 2},
+    "weak": {"name": "虚弱", "turns": 1, "def": -1},
+    "poison": {"name": "中毒", "turns": 2, "damage": 1},
+    "center_guard": {"name": "守", "turns": 1}
+  },
+  "ai": {
+    "behind_progress": 24,
+    "poor_coins": 3,
+    "route_weights": {
+      "behind": {"safe": 0.25, "danger": 0.45, "resource": 0.30},
+      "leading_poor": {"safe": 0.35, "danger": 0.20, "resource": 0.45},
+      "leading_rich": {"safe": 0.55, "danger": 0.15, "resource": 0.30}
+    },
+    "attack_weights": {"attack": 0.55, "item": 0.25, "pass": 0.20},
+    "skill_chance": 0.7,
+    "shop_chance": 0.6,
+    "shop_random_jitter": 0.6,
+    "center_heal_threshold": 0.45,
+    "center_rest_threshold": 0.32,
+    "center_rest_chance": 0.55,
+    "shop_weights": {
+      "heal_potion": 3,
+      "dart": 2,
+      "smoke": 2,
+      "charm": 2,
+      "feather": 2,
+      "amulet": 3
+    }
+  },
+  "placeholders": {
+    "factions": [
+      {"id": "wei", "name": "魏", "desc": "待开放"},
+      {"id": "shu", "name": "蜀", "desc": "待开放"},
+      {"id": "wu", "name": "吴", "desc": "待开放"},
+      {"id": "qun", "name": "群", "desc": "待开放"}
+    ],
+    "talents": ["天赋槽 1（待开放）", "天赋槽 2（待开放）"],
+    "equipment_slots": ["weapon", "armor", "accessory"],
+    "equipment_names": {"weapon": "武器", "armor": "护甲", "accessory": "饰品"}
+  }
+}
