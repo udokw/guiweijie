@@ -135,7 +135,7 @@ xcodebuild -project "$PROJ" -scheme "$SCHEME" -configuration Release \
 | Workflow | Run | 结果 | Artifact | 体积 |
 |---|---|---|---|---|
 | Android Debug APK | [#47959080418](https://github.com/udokw/guiweijie/actions/runs/47959080418) | 成功（约 7m52s） | `android-debug-apk`，内含 `GuiWeiJie-3-android-debug.apk` | 412,842,176 B / 393.7 MiB |
-| iOS Unsigned Build | [#47963726012](https://github.com/udokw/guiweijie/actions/runs/47963726012) | 成功（约 12m41s） | `ios-unsigned`，内含 `GuiWeiJie-unsigned.ipa`（340 MiB）、`GuiWeiJie-xcodeproj.zip`（414 MiB）、`GuiWeiJie.xcarchive.zip`（344 MiB） | 1,150,584,045 B / 1.07 GiB |
+| iOS Unsigned Build | [#47965759138](https://github.com/udokw/guiweijie/actions/runs/47965759138) | 成功（约 13m04s），日志确认 `unsigned app verified` | `ios-unsigned`，内含 `GuiWeiJie-unsigned.ipa`（340 MiB）、`GuiWeiJie-xcodeproj.zip`（414 MiB）、`GuiWeiJie.xcarchive.zip`（344 MiB） | 1,150,584,028 B / 1.07 GiB |
 
 两条 run 均为 `success`；构建产物只在 Actions artifact 中，未创建 Release 或 tag。
 

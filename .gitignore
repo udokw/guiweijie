@@ -23,6 +23,7 @@ tools/knight-update-plugin/**/libs/*.aar
 tools/knight-update-plugin/local.properties
 tmp_*.gd
 *.tmp
+*.bak
 __pycache__/
 
 # ---- 导出包 / 可执行文件（不入库） ----
