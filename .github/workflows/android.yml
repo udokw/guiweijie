@@ -123,6 +123,7 @@ jobs:
       - name: Rebuild Android plugins against Godot 4.8
         run: |
           set -euo pipefail
+          mkdir -p tools/knight-update-plugin/KnightUpdate/libs android/plugins
           cp android/build/libs/release/godot-lib.template_release.aar \
              tools/knight-update-plugin/KnightUpdate/libs/godot-lib.template_release.aar
           echo "sdk.dir=$ANDROID_SDK_ROOT" > tools/knight-update-plugin/local.properties
