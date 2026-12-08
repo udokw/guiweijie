@@ -1,0 +1,24 @@
+[ASSETS(content)] pre=720 post=739 added=19 removed=0 changed=0
+  + assets\brand\icon\jie_shuimo_choice_icon_dark_1024.png
+  + assets\brand\icon\jie_shuimo_choice_icon_dark_2048.png
+  + assets\brand\icon\jie_shuimo_choice_icon_dark_256.png
+  + assets\brand\icon\jie_shuimo_choice_icon_dark_512.png
+  + assets\brand\icon\jie_shuimo_choice_icon_light_1024.png
+[IMPORT] pre=690 post=709 added=19 removed=0 changed=0
+  + assets\brand\icon\jie_shuimo_choice_icon_dark_1024.png.import
+  + assets\brand\icon\jie_shuimo_choice_icon_dark_2048.png.import
+  + assets\brand\icon\jie_shuimo_choice_icon_dark_256.png.import
+  + assets\brand\icon\jie_shuimo_choice_icon_dark_512.png.import
+  + assets\brand\icon\jie_shuimo_choice_icon_light_1024.png.import
+[GDSCRIPT] pre=27 post=27 added=0 removed=0 changed=2
+  ~ src\modes\knight\Arena.gd
+  ~ src\modes\party\Arena.gd
+[CONFIG] pre=2 post=2 added=0 removed=0 changed=1
+  ~ project.godot
+SCENES:
+  piece_preview.tscn same=True all equal
+  swordsman_preview.tscn same=True all equal
+  src\modes\knight\knight.tscn same=True all equal
+  src\modes\party\party.tscn same=True all equal
+  main.tscn same=True all equal
+  assets\shared\theme\app_theme.tres same=True all equal

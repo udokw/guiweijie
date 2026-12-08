@@ -1,0 +1,13 @@
+# Git LFS：大二进制资源。
+# 24 个高模 GLB 合计约 573 MB，走 LFS。
+*.glb filter=lfs diff=lfs merge=lfs -text
+
+# PNG 默认也走 LFS；但 assets/shared/pieces 与 pieces_lod 下的 PNG 合计约 1.02 GB，
+# 会超过免费 LFS 配额，因此这两处显式退回普通 Git（单文件均远小于 100 MB）。
+*.png filter=lfs diff=lfs merge=lfs -text
+assets/shared/pieces/**/*.png -filter -diff -merge
+assets/shared/pieces_lod/**/*.png -filter -diff -merge
+
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.exe filter=lfs diff=lfs merge=lfs -text
+*.pck filter=lfs diff=lfs merge=lfs -text

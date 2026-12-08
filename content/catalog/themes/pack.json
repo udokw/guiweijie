@@ -1,0 +1,778 @@
+{
+  "format": 1,
+  "game": "guiweijie",
+  "id": "themes",
+  "version": "0.1.0",
+  "mode": "shared",
+  "roots": [
+    "assets/shared/textures",
+    "assets/shared/hdri",
+    "assets/shared/levels"
+  ],
+  "file_count": 152,
+  "bytes": 70667454,
+  "tree_sha256": "64c33063e9e76f1c8f32710103ba055f5d52da25a388ece56432464a8b5f68f4",
+  "note": "16 个主题的地表、天空与棋盘场景资源",
+  "files": [
+    {
+      "path": "assets/shared/hdri/forest_grove_1k.hdr",
+      "size": 1922024,
+      "sha256": "9f8afec8d7b6701e5f7975ad3bb3e6b7dde5f5a134677f9c02c332aa2cf84137"
+    },
+    {
+      "path": "assets/shared/hdri/forest_grove_4k.hdr",
+      "size": 29836683,
+      "sha256": "a25bd4c0b6de3a8c7100fe1e24fbb8fedb8ece012bc9d34f3c65e945cf5472b5"
+    },
+    {
+      "path": "assets/shared/levels/scene1.gltf",
+      "size": 122135,
+      "sha256": "c020954030222df77821c3e7fa25a5004f1cd6486b3f24fd78a2bf8dd96cb1bd"
+    },
+    {
+      "path": "assets/shared/levels/scene1.gltf.bin",
+      "size": 626440,
+      "sha256": "88e5321f24a9e3cc61ea61f106a1a8c9209bceeb48e586594b2dde8d555168f8"
+    },
+    {
+      "path": "assets/shared/textures/1.png",
+      "size": 2589,
+      "sha256": "7df9da7c459aab092fbfe767f6cebf1500f96dac99fc7166c7b0f2f29c6208c9"
+    },
+    {
+      "path": "assets/shared/textures/10.png",
+      "size": 82388,
+      "sha256": "c9d0cc45e140f61ba34b55c557ff44ddd7130e1b1473768f16ffd120348b4763"
+    },
+    {
+      "path": "assets/shared/textures/10_thumb.png",
+      "size": 17645,
+      "sha256": "7623444be0048de8c776fa516f73ca233667afed168e7362a061cadfd4f99ee4"
+    },
+    {
+      "path": "assets/shared/textures/11.png",
+      "size": 63845,
+      "sha256": "1304cd344ff9b6ce4a0c0b54e10c406d3a2d7e32b78c7c2e38b98de7aa849245"
+    },
+    {
+      "path": "assets/shared/textures/11_thumb.png",
+      "size": 17944,
+      "sha256": "508110cd867da206b3817eee86866997dcb13794cd3ad42ce458ce9ab3f99314"
+    },
+    {
+      "path": "assets/shared/textures/12.png",
+      "size": 70016,
+      "sha256": "2c0a49a4f011f10abc103dc5109e4c6d1e6ca36ed2b61b4edfa658550e5eb51d"
+    },
+    {
+      "path": "assets/shared/textures/12_thumb.png",
+      "size": 16604,
+      "sha256": "78682594fa0011087b5dd736de0f83d408c0906a2671146d3df46f723f560dd1"
+    },
+    {
+      "path": "assets/shared/textures/13.png",
+      "size": 64298,
+      "sha256": "b37aeeeea98148902008ab70a04d48b156b82d8591a9e54b8235b9062c3ddd80"
+    },
+    {
+      "path": "assets/shared/textures/13_thumb.png",
+      "size": 16162,
+      "sha256": "eea6550450d59444b2f0389e5cc5e99a76781c500ab68d2acfd35ba0438ef225"
+    },
+    {
+      "path": "assets/shared/textures/14.png",
+      "size": 68790,
+      "sha256": "83746da49996ccbbdbb2306991a8012f40833847a8c3efdb4edb5624f9618c58"
+    },
+    {
+      "path": "assets/shared/textures/14_thumb.png",
+      "size": 17956,
+      "sha256": "2fc4c2b7380167f76a601c8015b9515e305d441d91e72df59b9bfea67b742c71"
+    },
+    {
+      "path": "assets/shared/textures/1_thumb.png",
+      "size": 13174,
+      "sha256": "1d5143dd06d81ca7b3f3932257430b068442e2989e343c30ff6117a4a56b969c"
+    },
+    {
+      "path": "assets/shared/textures/2.png",
+      "size": 40081,
+      "sha256": "8ec1da8779760ba7fcb16adbfef8f7e6b25f4cbb8782b5add39f4299cc0e908a"
+    },
+    {
+      "path": "assets/shared/textures/2_thumb.png",
+      "size": 16631,
+      "sha256": "5cf653c07d203dc2df3c46477e62c348bef151cd91c2af21017eb229395415dc"
+    },
+    {
+      "path": "assets/shared/textures/3.png",
+      "size": 67381,
+      "sha256": "5ce57f8e0538770445005c5ee3077b5d3d09caa96d860bffeac9a752fd3cec85"
+    },
+    {
+      "path": "assets/shared/textures/3_thumb.png",
+      "size": 15904,
+      "sha256": "7b3d13267c32ff96ad2057ac1e8fe64981387411fa2130c62d9fc47d9eaf92ad"
+    },
+    {
+      "path": "assets/shared/textures/4.png",
+      "size": 39582,
+      "sha256": "1b2ae6484683d3222d5fe0e081f984d581e3207457ccb8cc1b3519a775970b6d"
+    },
+    {
+      "path": "assets/shared/textures/4_thumb.png",
+      "size": 16011,
+      "sha256": "4c25e9d2bd8c607ee789ba1c47ce8f24b5e8f85c94eacc745f3281ba76e5313b"
+    },
+    {
+      "path": "assets/shared/textures/5.png",
+      "size": 76379,
+      "sha256": "377362e40079e30edf0170534c1f38529bd50cf3d3594166f54586b87d240c49"
+    },
+    {
+      "path": "assets/shared/textures/5_thumb.png",
+      "size": 15980,
+      "sha256": "523d93bbe474e5ce81c7428ae742834909ae102edb388ae274772826f89593c7"
+    },
+    {
+      "path": "assets/shared/textures/6.png",
+      "size": 66390,
+      "sha256": "4a793add9493607dfcc0084faca50b7e69113f603391769b3b36fd18cd44f95a"
+    },
+    {
+      "path": "assets/shared/textures/6_thumb.png",
+      "size": 16834,
+      "sha256": "d3b54e3e880cb1dc4c2e357fe43952b2d97f651f34c4bc65ca78d50dc7b6e054"
+    },
+    {
+      "path": "assets/shared/textures/7.png",
+      "size": 67197,
+      "sha256": "7a1ccd9161695fde078e228b4177f40109cdc663ffa0d67723c8f3d8711d8bc7"
+    },
+    {
+      "path": "assets/shared/textures/7_thumb.png",
+      "size": 16204,
+      "sha256": "21e70bb24ad826d2a19c49e471776c7feaad170faeb1d49ee9935f4a7fd2af75"
+    },
+    {
+      "path": "assets/shared/textures/8.png",
+      "size": 52329,
+      "sha256": "58fae5561ec9735cca3840bc26c1c640bde4de44a9b2c5da9eb9bff8689d6513"
+    },
+    {
+      "path": "assets/shared/textures/8_thumb.png",
+      "size": 16602,
+      "sha256": "3bef766a0a14c23c74500c00c5ef516def8116a430042d1d3ef95a1901dbb4c7"
+    },
+    {
+      "path": "assets/shared/textures/9.png",
+      "size": 55470,
+      "sha256": "c5b723ac1e2c52184be7d04e5dfc246354318c0b192abd8b9decd8247dea6518"
+    },
+    {
+      "path": "assets/shared/textures/9_thumb.png",
+      "size": 15717,
+      "sha256": "0965f983145268bdb932e598f2c3311aa59791566d8bd9cb53fc3fa92cf39e07"
+    },
+    {
+      "path": "assets/shared/textures/board.png",
+      "size": 146922,
+      "sha256": "39ac91f97d5485231393e886cdfcb73c0c62b5517a23c6f3492bd613ef524c7d"
+    },
+    {
+      "path": "assets/shared/textures/bridge.png",
+      "size": 424281,
+      "sha256": "e3ed2f9ffdb5ef0ac3caeccc3691b721d04aea7ddfb2d409a7af8785a94e24c1"
+    },
+    {
+      "path": "assets/shared/textures/building1.png",
+      "size": 1825746,
+      "sha256": "30387366560a7b2085b21e70d5826d13893efe11e9f6881f85d97eeccd300f19"
+    },
+    {
+      "path": "assets/shared/textures/building2.png",
+      "size": 1311165,
+      "sha256": "730741def724d7de401f9ef532f621b597fb7e389c21d5f7e9bb7bf6bd3f9153"
+    },
+    {
+      "path": "assets/shared/textures/building3.png",
+      "size": 1668767,
+      "sha256": "2b6066b03166d5325849221051e6ef950d5ec6d63c0a407594260913097293ed"
+    },
+    {
+      "path": "assets/shared/textures/building4.png",
+      "size": 1818923,
+      "sha256": "3a0a4e5a99749639a7a7be1b2b2164271ed54e866c0f24a91e21bca46f1cb830"
+    },
+    {
+      "path": "assets/shared/textures/building5.png",
+      "size": 1673373,
+      "sha256": "ece6f2b1defc1b1db02d0317f8f26ce00e216c9928a02556e0335c1ce073e0d9"
+    },
+    {
+      "path": "assets/shared/textures/cart1.png",
+      "size": 309734,
+      "sha256": "73264967f8a36bc28ae2588665817c171705d840b779725917b732fd7b85f5e3"
+    },
+    {
+      "path": "assets/shared/textures/cart2.png",
+      "size": 443961,
+      "sha256": "ec8c56b597eb95b6c191610acdd4bc7f230a24329b97a1609f380872ed18b704"
+    },
+    {
+      "path": "assets/shared/textures/crates.png",
+      "size": 373067,
+      "sha256": "24bcc9e2c4ceff69c351c6e1ac1aff09e5e21aad1c336d02a986dd4511b6ecd3"
+    },
+    {
+      "path": "assets/shared/textures/dirt.png",
+      "size": 239969,
+      "sha256": "81785fc5c5f2b1dfd0220dc0c678def51608ede67a1c367ef418130827f3a580"
+    },
+    {
+      "path": "assets/shared/textures/fences.png",
+      "size": 1063713,
+      "sha256": "79a53fa015d2cbd20d9f3dcf006c0bb8e6112c6ea80f95c757ba196df2f385f8"
+    },
+    {
+      "path": "assets/shared/textures/field.png",
+      "size": 100583,
+      "sha256": "284894e680a530495c910c5e1e32053c3266c5a1f4ffe15288ed13fe5887460b"
+    },
+    {
+      "path": "assets/shared/textures/fig1.png",
+      "size": 2589,
+      "sha256": "7df9da7c459aab092fbfe767f6cebf1500f96dac99fc7166c7b0f2f29c6208c9"
+    },
+    {
+      "path": "assets/shared/textures/fig10.png",
+      "size": 82388,
+      "sha256": "c9d0cc45e140f61ba34b55c557ff44ddd7130e1b1473768f16ffd120348b4763"
+    },
+    {
+      "path": "assets/shared/textures/fig11.png",
+      "size": 63845,
+      "sha256": "1304cd344ff9b6ce4a0c0b54e10c406d3a2d7e32b78c7c2e38b98de7aa849245"
+    },
+    {
+      "path": "assets/shared/textures/fig12.png",
+      "size": 70016,
+      "sha256": "2c0a49a4f011f10abc103dc5109e4c6d1e6ca36ed2b61b4edfa658550e5eb51d"
+    },
+    {
+      "path": "assets/shared/textures/fig13.png",
+      "size": 64298,
+      "sha256": "b37aeeeea98148902008ab70a04d48b156b82d8591a9e54b8235b9062c3ddd80"
+    },
+    {
+      "path": "assets/shared/textures/fig14.png",
+      "size": 68790,
+      "sha256": "83746da49996ccbbdbb2306991a8012f40833847a8c3efdb4edb5624f9618c58"
+    },
+    {
+      "path": "assets/shared/textures/fig2.png",
+      "size": 40081,
+      "sha256": "8ec1da8779760ba7fcb16adbfef8f7e6b25f4cbb8782b5add39f4299cc0e908a"
+    },
+    {
+      "path": "assets/shared/textures/fig3.png",
+      "size": 67381,
+      "sha256": "5ce57f8e0538770445005c5ee3077b5d3d09caa96d860bffeac9a752fd3cec85"
+    },
+    {
+      "path": "assets/shared/textures/fig4.png",
+      "size": 39582,
+      "sha256": "1b2ae6484683d3222d5fe0e081f984d581e3207457ccb8cc1b3519a775970b6d"
+    },
+    {
+      "path": "assets/shared/textures/fig5.png",
+      "size": 76379,
+      "sha256": "377362e40079e30edf0170534c1f38529bd50cf3d3594166f54586b87d240c49"
+    },
+    {
+      "path": "assets/shared/textures/fig6.png",
+      "size": 66390,
+      "sha256": "4a793add9493607dfcc0084faca50b7e69113f603391769b3b36fd18cd44f95a"
+    },
+    {
+      "path": "assets/shared/textures/fig7.png",
+      "size": 67197,
+      "sha256": "7a1ccd9161695fde078e228b4177f40109cdc663ffa0d67723c8f3d8711d8bc7"
+    },
+    {
+      "path": "assets/shared/textures/fig8.png",
+      "size": 52329,
+      "sha256": "58fae5561ec9735cca3840bc26c1c640bde4de44a9b2c5da9eb9bff8689d6513"
+    },
+    {
+      "path": "assets/shared/textures/fig9.png",
+      "size": 55470,
+      "sha256": "c5b723ac1e2c52184be7d04e5dfc246354318c0b192abd8b9decd8247dea6518"
+    },
+    {
+      "path": "assets/shared/textures/grass.png",
+      "size": 53302,
+      "sha256": "52f863aa4de717b010813de9997c26e157aec8c5f1d523ea6c5408fb600780a7"
+    },
+    {
+      "path": "assets/shared/textures/ground.png",
+      "size": 673983,
+      "sha256": "7dffd1d62fab9772616a3066dd023036607064f515f6c71463f498be53153581"
+    },
+    {
+      "path": "assets/shared/textures/lawn.png",
+      "size": 411465,
+      "sha256": "445d87a0713d62957ad425b206823a3064e96f187914c9c532cde3fa91551740"
+    },
+    {
+      "path": "assets/shared/textures/lawn_clean.png",
+      "size": 169735,
+      "sha256": "7142816433ae9d6f7c5ed3dc84c1a2be4f3a63b333525e6a0a2dcfd958a92007"
+    },
+    {
+      "path": "assets/shared/textures/lawn_orig_backup.png",
+      "size": 184585,
+      "sha256": "74d63a881a85ad7367922973bd27f49efa767a941fcf21b66dc4db3fcc1b90f1"
+    },
+    {
+      "path": "assets/shared/textures/layout1.png",
+      "size": 1658354,
+      "sha256": "ff67c3642df4d2e0eb8301d031f872fe2c59887f477029555436a440475063da"
+    },
+    {
+      "path": "assets/shared/textures/layout2.png",
+      "size": 1692177,
+      "sha256": "6a22292a37d8628ed6ca6f4e2724fabadd1c8d7167e10096432119110528ad80"
+    },
+    {
+      "path": "assets/shared/textures/layout3.png",
+      "size": 1397430,
+      "sha256": "f284f9d01921254abbb8a0d530dd5e970db6d5ea9eb4a77a7857a3718fd968b5"
+    },
+    {
+      "path": "assets/shared/textures/layout4.png",
+      "size": 1488259,
+      "sha256": "84097b32a9ad970b9d7a9945c9350c25712bc50ad0283693a11a0de4f9eb4567"
+    },
+    {
+      "path": "assets/shared/textures/lightmap1a.png",
+      "size": 631646,
+      "sha256": "6fdd7a8877eca43cfb63deb0af0559cb533b6aba41b9d0b6eb7199db90131f38"
+    },
+    {
+      "path": "assets/shared/textures/lightmap1b.png",
+      "size": 600481,
+      "sha256": "42de869873b58756902e917e917162186be47b333da61b64f486ac0490b80dbf"
+    },
+    {
+      "path": "assets/shared/textures/lightmap2a.png",
+      "size": 629866,
+      "sha256": "da53c4de9ab3014a2cf7ac301513a5196eb70f98bb8e7a3f433295f4489e58b8"
+    },
+    {
+      "path": "assets/shared/textures/lightmap2b.png",
+      "size": 602593,
+      "sha256": "b004a41856d1e49e4408eeeb82b8e02c852c7a62fac9b5dd69ee0b9c39b3356e"
+    },
+    {
+      "path": "assets/shared/textures/lightmap3a.png",
+      "size": 632039,
+      "sha256": "05994592f98a9d03ce2c7f63de977de4fc9df7a1d11ec0f9cb7219e3d15581ab"
+    },
+    {
+      "path": "assets/shared/textures/lightmap3b.png",
+      "size": 601616,
+      "sha256": "af7913ede3ebf7c897ebe29aec1a6b9e5b745e2eb90f779267ca33ca374b28ef"
+    },
+    {
+      "path": "assets/shared/textures/lightmap4a.png",
+      "size": 632539,
+      "sha256": "963ab5f4be6b73eba214a74b5125fd4950f9715d397d647af925a03975b9eefb"
+    },
+    {
+      "path": "assets/shared/textures/lightmap4b.png",
+      "size": 605373,
+      "sha256": "f1e24c4fcc518e827dae1c530b7fcf1bbd2e002593f82bfab0c34c083fbe4222"
+    },
+    {
+      "path": "assets/shared/textures/loading.png",
+      "size": 410353,
+      "sha256": "5b10cb047a8ace4516e595ffca735e933ceeaefbc38c40512783a7b75b1ac1d5"
+    },
+    {
+      "path": "assets/shared/textures/loading_bg.png",
+      "size": 129838,
+      "sha256": "cc2282b6cd030656fd0dc4e77e188cef908e99886ceed1ae411572fbafa5d955"
+    },
+    {
+      "path": "assets/shared/textures/market.png",
+      "size": 312647,
+      "sha256": "3f6594a6f3842fb4666680f24c0b660beb41fdf0c34f6a1ed24bc46f173af726"
+    },
+    {
+      "path": "assets/shared/textures/marketroof1.png",
+      "size": 21076,
+      "sha256": "fa0685a9429d5f4fc85ac07ea1ca6e2a7dfd4f0b89ed685b90a72f58967b40c9"
+    },
+    {
+      "path": "assets/shared/textures/path.png",
+      "size": 533308,
+      "sha256": "19df352ec9ca6c3d9f985ba48b6393c6f50d8c9455cb6558eb96de1834fc3c77"
+    },
+    {
+      "path": "assets/shared/textures/road.png",
+      "size": 116899,
+      "sha256": "0125c03976c1dfc62e6f86474dfdbff28b5a052e235d6582ef1677c981fe1265"
+    },
+    {
+      "path": "assets/shared/textures/rock.png",
+      "size": 150105,
+      "sha256": "ee2b237c95d435117bc1cd62d07fa814fa611a05db1e67e104b5561b7f8a9c22"
+    },
+    {
+      "path": "assets/shared/textures/scene_thumb.png",
+      "size": 39328,
+      "sha256": "accdb1396a17e5eeca02e441630013c477d7a754e8fffc61b395255ec3ddbc45"
+    },
+    {
+      "path": "assets/shared/textures/scene_thumb2.png",
+      "size": 37913,
+      "sha256": "c02443ecc53c1a5e34f1aca17a03c8d5a866c7284b9f192c351bdd207e4bf93b"
+    },
+    {
+      "path": "assets/shared/textures/sign.png",
+      "size": 110197,
+      "sha256": "6c3944f2fe95934ed31ebf246e68ef1e32984b97e64ea41f264fb044b3db57a7"
+    },
+    {
+      "path": "assets/shared/textures/sky_dusk.png",
+      "size": 406926,
+      "sha256": "885381785154992a5fc5fdebc1c6bc065672e4bf51a36db3082dca032c9ca421"
+    },
+    {
+      "path": "assets/shared/textures/sky_ember.png",
+      "size": 301583,
+      "sha256": "929326c00bd86c1ae0fa9c8d0936710bdc310be58eeb7c3a6c09d1db4e2809df"
+    },
+    {
+      "path": "assets/shared/textures/sky_frost.png",
+      "size": 440464,
+      "sha256": "f2485b808c054e7b6a58190fcff4d0c57c07a63f8f3e28073cf87b8251ef6271"
+    },
+    {
+      "path": "assets/shared/textures/sky_jade.png",
+      "size": 408264,
+      "sha256": "1bc7014cb3063aef0413c2e1fc514b1b17bb4d7229cdba2af19ca5b4ccb63e2f"
+    },
+    {
+      "path": "assets/shared/textures/sky_void.png",
+      "size": 365694,
+      "sha256": "47c07ea77fc074d33b8cb8e697ed26559ece5fc64ce51aed91a0a73438f87566"
+    },
+    {
+      "path": "assets/shared/textures/skybox1_b.png",
+      "size": 121729,
+      "sha256": "0b8232506dd88c45a531f4455187a34926eef57e74355f32792d08adc0a1c27d"
+    },
+    {
+      "path": "assets/shared/textures/skybox1_f.png",
+      "size": 121729,
+      "sha256": "0b8232506dd88c45a531f4455187a34926eef57e74355f32792d08adc0a1c27d"
+    },
+    {
+      "path": "assets/shared/textures/skybox1_l.png",
+      "size": 121729,
+      "sha256": "0b8232506dd88c45a531f4455187a34926eef57e74355f32792d08adc0a1c27d"
+    },
+    {
+      "path": "assets/shared/textures/skybox1_r.png",
+      "size": 121729,
+      "sha256": "0b8232506dd88c45a531f4455187a34926eef57e74355f32792d08adc0a1c27d"
+    },
+    {
+      "path": "assets/shared/textures/skybox1_t.png",
+      "size": 80882,
+      "sha256": "6fb4a2045d86799af87a685fb5a7e79256f795e8ce603ea601a50f2e31edf835"
+    },
+    {
+      "path": "assets/shared/textures/skybox_panorama.png",
+      "size": 94813,
+      "sha256": "fdbf80b234203ad12263cb561b4df7d2886f3873a67f9fc2db0fcec3f0de8a96"
+    },
+    {
+      "path": "assets/shared/textures/statue.png",
+      "size": 613263,
+      "sha256": "22d6d24bb87d7ce99582487f55e3d46ae9cbd8ce51312a68b383f2378e48375d"
+    },
+    {
+      "path": "assets/shared/textures/stone_albedo.png",
+      "size": 1399180,
+      "sha256": "0958a8adf00b9fe65d2c1164f10b27ad62c8e29b8f1bb7a8e32f7ab52d1d4c86"
+    },
+    {
+      "path": "assets/shared/textures/stone_light.png",
+      "size": 676541,
+      "sha256": "98d2d5e3e4727ec98e2c12ec578473dad14bc89a80e121abe2fe4b45eedd217d"
+    },
+    {
+      "path": "assets/shared/textures/stone_rough.png",
+      "size": 138485,
+      "sha256": "32e23df8d1382eae7fa75a49de5cce4c76809adbccd5ba8f8e3e79591b7167ef"
+    },
+    {
+      "path": "assets/shared/textures/straw.png",
+      "size": 187953,
+      "sha256": "5fc8fbf42c3e2e8de65a955062227a9e201a773dfb92c3d502f27e6be14730c7"
+    },
+    {
+      "path": "assets/shared/textures/tex_airbomb.png",
+      "size": 12785,
+      "sha256": "9f9147833ff0dbe99a90ec27e910283443362147898a5624c998dd8355777c56"
+    },
+    {
+      "path": "assets/shared/textures/tex_barrier.png",
+      "size": 53587,
+      "sha256": "b76cb960070bc7f6f91db6edee466d02a8fddd6f6e3fcf61616b95b266b18ec5"
+    },
+    {
+      "path": "assets/shared/textures/tex_beam.png",
+      "size": 113141,
+      "sha256": "13bfb108c9813aff263b3a8b24944b764427e4d4c01b231c74cd54c102c1e42f"
+    },
+    {
+      "path": "assets/shared/textures/tex_beam2.png",
+      "size": 20602,
+      "sha256": "91c2a535628eab6b8eb871700906af01a146e7d97150ea6aa2de40e48931679b"
+    },
+    {
+      "path": "assets/shared/textures/tex_belt.png",
+      "size": 19962,
+      "sha256": "c83683ddeb5bf65c2947114066da2539fbdf37d73bbe4d356a698f6a1a481a35"
+    },
+    {
+      "path": "assets/shared/textures/tex_birds.png",
+      "size": 936,
+      "sha256": "fcf2bd88d6f10c5a10c050d63e78224cf65df130be4817bedf63ae3a3b284f5b"
+    },
+    {
+      "path": "assets/shared/textures/tex_bomb.png",
+      "size": 6042,
+      "sha256": "3967cb685f07bb846834c165a18d35e5ffcc27012d8aa9e1de4d23f643755a20"
+    },
+    {
+      "path": "assets/shared/textures/tex_box.png",
+      "size": 141482,
+      "sha256": "c0ee6b3c54b3dec9b4943f73fe234db014a8eb2d766d838075a3f67475cbf66e"
+    },
+    {
+      "path": "assets/shared/textures/tex_cage.png",
+      "size": 90424,
+      "sha256": "17eced20a213141bb2be5d762e76db84a645f74c1cfeb6ff99ae3853d5d18cf0"
+    },
+    {
+      "path": "assets/shared/textures/tex_can.png",
+      "size": 102675,
+      "sha256": "e274782edffd00b1cc21b6e0a13dd525a1575556e8a31f1386f1652a8aec23ad"
+    },
+    {
+      "path": "assets/shared/textures/tex_captureflag.png",
+      "size": 35692,
+      "sha256": "5897a16ae528cacef57fc050d7ae6ee537ae9613d2998a12131e4affe88d28e4"
+    },
+    {
+      "path": "assets/shared/textures/tex_chute.png",
+      "size": 24069,
+      "sha256": "4e062bedf3c402f11726f937613c847914734ba6bbb3a2b7f0d671b48c126cd7"
+    },
+    {
+      "path": "assets/shared/textures/tex_dice_eye.png",
+      "size": 9478,
+      "sha256": "8f99f664a3eff53198cbf5666961d591b1c2da0ec649d2da0b162ea898d6f8e8"
+    },
+    {
+      "path": "assets/shared/textures/tex_dice_mat.png",
+      "size": 81824,
+      "sha256": "60ac42dd904fd332a02b26b3f7abdaf2dca79a276bf0eced54391728c744d4ac"
+    },
+    {
+      "path": "assets/shared/textures/tex_dice_ring.png",
+      "size": 6065,
+      "sha256": "f7364bbe2882be20ba7e28763fb17d3ce614a9fd9acf36081c60c627bc51a238"
+    },
+    {
+      "path": "assets/shared/textures/tex_dice_ring2.png",
+      "size": 9987,
+      "sha256": "bb37b9f726d3c921a1411614841cffb9b1460bb10b1aa5b7e773ffa099a9087d"
+    },
+    {
+      "path": "assets/shared/textures/tex_dice_shine.png",
+      "size": 11685,
+      "sha256": "1d1041289692b21046fc2f7b44c4ce884dc8f43f52d8262e3462289cde7e7741"
+    },
+    {
+      "path": "assets/shared/textures/tex_dirt.png",
+      "size": 25801,
+      "sha256": "d0df204aeb6dc60e3c2eb695d9355d194ea512cdd08bed29a70ea044bc436522"
+    },
+    {
+      "path": "assets/shared/textures/tex_energy_numbers.png",
+      "size": 730,
+      "sha256": "43c25872e3b57025e921449ef85bd2fc155f55ea57ba6e362740daaba0f700fc"
+    },
+    {
+      "path": "assets/shared/textures/tex_figure_info.png",
+      "size": 2428,
+      "sha256": "f29fa2ab30073175ca98c8b1307d886a90bcf79c9bed17b623b9583c14f03c6d"
+    },
+    {
+      "path": "assets/shared/textures/tex_figure_info_icons.png",
+      "size": 28445,
+      "sha256": "8403b9e2e9e5dac3085b2fc445ae27517aa4564e1aa24b6940880a43838b3b32"
+    },
+    {
+      "path": "assets/shared/textures/tex_figure_trail1.png",
+      "size": 21142,
+      "sha256": "b917f85c1c0977fb9098861d3c90bee4e01b85e09e30abc7b99b553bc5eda884"
+    },
+    {
+      "path": "assets/shared/textures/tex_figure_trail2.png",
+      "size": 865,
+      "sha256": "fe797ae3c05f00c1247e56ec65379044f0543b6de416fb2b031a7596dc68bc21"
+    },
+    {
+      "path": "assets/shared/textures/tex_gasmask.png",
+      "size": 38584,
+      "sha256": "db093d0179b3fcb7337d84934ed76cd8fde49f070594dea7d0dd27a141b20e8f"
+    },
+    {
+      "path": "assets/shared/textures/tex_glow_beam.png",
+      "size": 1902,
+      "sha256": "6707d4880a7f084126494f7f9293046c0324996d9d5365835ef713534408eaa9"
+    },
+    {
+      "path": "assets/shared/textures/tex_glow_ufo.png",
+      "size": 1897,
+      "sha256": "9eb23189abf9dcfdcf9ff5ac0f0e9094096c0767fab13f0cd5e598876ccf30c7"
+    },
+    {
+      "path": "assets/shared/textures/tex_marble.png",
+      "size": 48320,
+      "sha256": "9791287a4e6d710d3033b009d90ae41da0b39a96b575e96419522f84d4ca2b9d"
+    },
+    {
+      "path": "assets/shared/textures/tex_marker.png",
+      "size": 4599,
+      "sha256": "fd9938d91501b796a73a51f30785d42e81eb31f97a473a514e128fe2bde5d0d7"
+    },
+    {
+      "path": "assets/shared/textures/tex_park_sky.png",
+      "size": 412475,
+      "sha256": "93f4a3c5f9c7eb9662cd22d7cbf590c95bd34d8683a60d45f7b7cc5cecbb38c1"
+    },
+    {
+      "path": "assets/shared/textures/tex_particles.png",
+      "size": 46668,
+      "sha256": "e7557761d004331646b4ec6ef8be389ade9122d545f3249cc20cf3ed444cf12d"
+    },
+    {
+      "path": "assets/shared/textures/tex_pill.png",
+      "size": 3219,
+      "sha256": "0ba7f9d8a74d96d079e70107d52c4d45c30d92b1011b682998fca1e0f22c21cf"
+    },
+    {
+      "path": "assets/shared/textures/tex_plane.png",
+      "size": 251003,
+      "sha256": "bc8798769d05e2359a2740dc48b4c9f45422fca44d7e3c6fe388a5cf93c3f342"
+    },
+    {
+      "path": "assets/shared/textures/tex_plant.png",
+      "size": 91592,
+      "sha256": "fd27270eb3d16965cd8bc38fea8c84ec170eaa18dc39836d6303ae115629c888"
+    },
+    {
+      "path": "assets/shared/textures/tex_plant_shadow.png",
+      "size": 10003,
+      "sha256": "b930e9f541d0db7344b0ba514a0a672afbbad0a2ed957205b49062a835836abf"
+    },
+    {
+      "path": "assets/shared/textures/tex_pliers.png",
+      "size": 114884,
+      "sha256": "d58356116432db582ef0dcb74ba59c3485859cc866e22dd4bf405ca68c35dc70"
+    },
+    {
+      "path": "assets/shared/textures/tex_price.png",
+      "size": 397629,
+      "sha256": "34c54fe08cb41d46f0258ee9c1d5e331172a39dbb31e90c90868f0f414f4cf12"
+    },
+    {
+      "path": "assets/shared/textures/tex_seagull.png",
+      "size": 8438,
+      "sha256": "f14e0af059ae120dfac0b4faaf6b4730aaeb0a3dbeba7d140ed4b6417daa73b6"
+    },
+    {
+      "path": "assets/shared/textures/tex_shadow.png",
+      "size": 1582,
+      "sha256": "de1fe7d2a6af032fcefd0d8267333ad3f53b40b9e58c9b4d47ea26cf6afe6a0e"
+    },
+    {
+      "path": "assets/shared/textures/tex_shine.png",
+      "size": 4318,
+      "sha256": "96fa27734155e364bcbae687a503b58de5d72c1200c2b3ff6eb36b316d2ff100"
+    },
+    {
+      "path": "assets/shared/textures/tex_splat.png",
+      "size": 14338,
+      "sha256": "7954b55160d9b98631751291d70fee2eae53feb69ad366c01e9fa4e3a56fcf23"
+    },
+    {
+      "path": "assets/shared/textures/tex_syrg.png",
+      "size": 56521,
+      "sha256": "6ceccc9d24c03e29ba814d49ae4996916c222e7a7946bffeb4dff8c8b416a3f1"
+    },
+    {
+      "path": "assets/shared/textures/tex_toilet.png",
+      "size": 88572,
+      "sha256": "ea24a63547035070d29cf7b871cabef6f41836ff92d72648e25b907a1d7413c3"
+    },
+    {
+      "path": "assets/shared/textures/tex_ufo.png",
+      "size": 366847,
+      "sha256": "4219f69d6129365a64db0a0c2323d0dd2dd2095b338de852848fd8562f2fb952"
+    },
+    {
+      "path": "assets/shared/textures/tex_wallet.png",
+      "size": 452515,
+      "sha256": "f7be2d0460d917df2e347d711370caa10ea5805a9d8235941d426154f8b9d58c"
+    },
+    {
+      "path": "assets/shared/textures/tree01a.png",
+      "size": 120397,
+      "sha256": "03cae8c8c82cd5f98370190e65be54919ea0f8a62f5b8b15d9221c75b03823dc"
+    },
+    {
+      "path": "assets/shared/textures/tree01b.png",
+      "size": 151029,
+      "sha256": "a1e79d961fc5de4d2b7ee3c96056f650bebbd9df48b3f4c7acbed4cba975cc62"
+    },
+    {
+      "path": "assets/shared/textures/tree_bottom.png",
+      "size": 38207,
+      "sha256": "318ba78f5b71af18255c9dc5ecfe0cc9655b5e56db65e667b392558bf7f98067"
+    },
+    {
+      "path": "assets/shared/textures/walls.png",
+      "size": 655769,
+      "sha256": "006e1b7ce0c5aad087fdfe6690a826a621831251bf1054867a0a37742336165f"
+    },
+    {
+      "path": "assets/shared/textures/well.png",
+      "size": 414048,
+      "sha256": "cc13adb7e6d54dcbf4b0a5ceef29760b6657c693ee7b90914840d3893b6a4bdb"
+    },
+    {
+      "path": "assets/shared/textures/wood01.png",
+      "size": 153856,
+      "sha256": "80e25fd9988e2e0afb145b2037d8ed0ab7c59bc0382dddaf933f0d22ae8356de"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+== 4.3 ==
+[
+  {
+    "path": "baseline43\\knight43.png",
+    "size": [
+      1280,
+      720
+    ],
+    "lum_mean": 158.784,
+    "lum_std": 69.191,
+    "lum_p95": 250,
+    "rgb_mean": [
+      169.23,
+      153.77,
+      157.31
+    ],
+    "maxch_mean": 172.02,
+    "pct_lum_ge_230": 22.816,
+    "pct_lum_ge_240": 14.888,
+    "pct_lum_ge_250": 5.419,
+    "pct_ch_clip_250": [
+      9.821,
+      6.043,
+      4.944
+    ]
+  },
+  {
+    "path": "baseline43\\party43_board.png",
+    "size": [
+      1280,
+      720
+    ],
+    "lum_mean": 111.457,
+    "lum_std": 66.315,
+    "lum_p95": 225,
+    "rgb_mean": [
+      105.85,
+      115.72,
+      104.08
+    ],
+    "maxch_mean": 121.37,
+    "pct_lum_ge_230": 4.49,
+    "pct_lum_ge_240": 3.618,
+    "pct_lum_ge_250": 2.831,
+    "pct_ch_clip_250": [
+      3.248,
+      2.931,
+      2.374
+    ]
+  }
+]
+== 4.8 pre-fix ==
+[
+  {
+    "path": "48_knight.png",
+    "size": [
+      1280,
+      720
+    ],
+    "lum_mean": 158.264,
+    "lum_std": 68.827,
+    "lum_p95": 250,
+    "rgb_mean": [
+      169.06,
+      153.12,
+      156.5
+    ],
+    "maxch_mean": 171.86,
+    "pct_lum_ge_230": 22.433,
+    "pct_lum_ge_240": 14.61,
+    "pct_lum_ge_250": 5.025,
+    "pct_ch_clip_250": [
+      9.544,
+      5.685,
+      4.729
+    ]
+  },
+  {
+    "path": "48_party_board.png",
+    "size": [
+      1280,
+      720
+    ],
+    "lum_mean": 129.332,
+    "lum_std": 63.658,
+    "lum_p95": 231,
+    "rgb_mean": [
+      124.53,
+      133.25,
+      121.63
+    ],
+    "maxch_mean": 138.05,
+    "pct_lum_ge_230": 5.161,
+    "pct_lum_ge_240": 3.937,
+    "pct_lum_ge_250": 3.112,
+    "pct_ch_clip_250": [
+      3.44,
+      3.216,
+      2.864
+    ]
+  }
+]
+== 4.8 with pin ==
+[
+  {
+    "path": "48fix_knight.png",
+    "size": [
+      1280,
+      720
+    ],
+    "lum_mean": 158.199,
+    "lum_std": 68.921,
+    "lum_p95": 250,
+    "rgb_mean": [
+      169.01,
+      153.04,
+      156.43
+    ],
+    "maxch_mean": 171.83,
+    "pct_lum_ge_230": 22.458,
+    "pct_lum_ge_240": 14.63,
+    "pct_lum_ge_250": 5.0,
+    "pct_ch_clip_250": [
+      9.563,
+      5.682,
+      4.723
+    ]
+  },
+  {
+    "path": "48fix_party_board.png",
+    "size": [
+      1280,
+      720
+    ],
+    "lum_mean": 128.609,
+    "lum_std": 63.696,
+    "lum_p95": 230,
+    "rgb_mean": [
+      123.74,
+      132.55,
+      120.97
+    ],
+    "maxch_mean": 137.34,
+    "pct_lum_ge_230": 5.113,
+    "pct_lum_ge_240": 3.92,
+    "pct_lum_ge_250": 3.106,
+    "pct_ch_clip_250": [
+      3.423,
+      3.211,
+      2.857
+    ]
+  }
+]
+== DIFF knight ==
+{
+  "a": "baseline43\\knight43.png",
+  "b": "48_knight.png",
+  "mad_lum": 2.728,
+  "pct_diff_gt8": 6.551,
+  "pct_diff_gt24": 1.727
+}
+== DIFF party ==
+{
+  "a": "baseline43\\party43_board.png",
+  "b": "48_party_board.png",
+  "mad_lum": 21.225,
+  "pct_diff_gt8": 73.758,
+  "pct_diff_gt24": 31.386
+}
+== DIFF menu ==
+{
+  "a": "baseline43\\party43_menu.png",
+  "b": "48_party_menu.png",
+  "mad_lum": 1.245,
+  "pct_diff_gt8": 1.017,
+  "pct_diff_gt24": 0.381
+}
+== DIFF knight pin ==
+{
+  "a": "baseline43\\knight43.png",
+  "b": "48fix_knight.png",
+  "mad_lum": 2.605,
+  "pct_diff_gt8": 6.148,
+  "pct_diff_gt24": 1.553
+}
+== DIFF party pin ==
+{
+  "a": "baseline43\\party43_board.png",
+  "b": "48fix_party_board.png",
+  "mad_lum": 20.201,
+  "pct_diff_gt8": 72.428,
+  "pct_diff_gt24": 29.444
+}

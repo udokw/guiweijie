@@ -1,0 +1,1403 @@
+{
+  "format": 1,
+  "game": "guiweijie",
+  "id": "audio",
+  "version": "0.1.0",
+  "mode": "shared",
+  "roots": [
+    "assets/shared/sounds",
+    "assets/shared/audio",
+    "assets/shared/voice"
+  ],
+  "file_count": 277,
+  "bytes": 31670826,
+  "tree_sha256": "ae79355458b1b8a0545c89433c16362b38d90a00f6e752282bdc496337f9fa57",
+  "note": "BGM/SFX/语音，统一由 shared/audio/AudioService 播放",
+  "files": [
+    {
+      "path": "assets/shared/audio/voices/cn/anqi_capture_yue.wav",
+      "size": 108158,
+      "sha256": "397e86b83ae549bb1a20739d28f2c3173d0dcce6fa763fec1cadb284f27ef59d"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/anqi_capture_zh.wav",
+      "size": 105644,
+      "sha256": "274226e8fee5ececdf4ad60981ffb3446b263aa8f2c5e3543436cc5d543b93dc"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/anqi_hit_yue.wav",
+      "size": 146610,
+      "sha256": "a193001776cbd3ab7faabf4e7de796dc667001a5f49f9a8d5fdc1600e0740348"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/anqi_hit_zh.wav",
+      "size": 138250,
+      "sha256": "c0c186368e8c4537088a666014e8e47c39a96e013e193f06b5f3d4af7ef5e913"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/anqi_idle_yue.wav",
+      "size": 139244,
+      "sha256": "524c5909e56501a1ed311fa09d51336a579f552a8684e12ca9987404bed6e264"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/anqi_idle_zh.wav",
+      "size": 96454,
+      "sha256": "3ae15c3fdef344e00a9654e881751eef775fb21a47723850d9408ac826c12142"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/anqi_select_yue.wav",
+      "size": 127104,
+      "sha256": "ea471dc5776a4446130916a2e7f9e0756bf49362e2063e8c7f35408f4e04411c"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/anqi_select_zh.wav",
+      "size": 120974,
+      "sha256": "5c2e039d2fef59052eefe66500b7f1674e5ddf97e33175142a116100c318cecc"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/anqi_skill_yue.wav",
+      "size": 94226,
+      "sha256": "6edb600a408c1290950cf2e3408e9326d38a596e598e6c486e8f5246e5f1d0d4"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/anqi_skill_zh.wav",
+      "size": 113730,
+      "sha256": "674b7793d7c2696dc2abb0d83fd948c7caf54e3190c4f1cd2d7fd769777694af"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/anqi_win_yue.wav",
+      "size": 88652,
+      "sha256": "351b4ae70ffc7014fd6f08b3f5d119987089e4792329fc3cc786fe812ef2ea30"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/anqi_win_zh.wav",
+      "size": 83080,
+      "sha256": "544ef3f69e0c123fd2c2e19e0c66dee83358b0b4a0a9af6b6995e3b9c026ca4f"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/biaoshi_capture_yue.wav",
+      "size": 104256,
+      "sha256": "1557639a8664de29b77e314c4019fe13fea04fc16e0d80a7fff1e84ff31a3993"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/biaoshi_capture_zh.wav",
+      "size": 124874,
+      "sha256": "7b2c9674c115d834b33ad87e25e2df76d729cf357e604017568de807820f43a4"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/biaoshi_hit_yue.wav",
+      "size": 129334,
+      "sha256": "bd504dca7a56851a68d4db08af066ee20f658c86df902504cf1682540cd23dc9"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/biaoshi_hit_zh.wav",
+      "size": 149954,
+      "sha256": "4ea24f5076e0b2b2b76f32129cd738d2fd1f2400de357f30872b72248dda8256"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/biaoshi_idle_yue.wav",
+      "size": 115244,
+      "sha256": "c3c79b1d0e33d9bde0e25120d5c0919ff0f73d7687e3a3988347894b5de11b45"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/biaoshi_idle_zh.wav",
+      "size": 133792,
+      "sha256": "d8dfdac59bb46e31fb4e0770012ce9a094d850789b61b9cdbdf308da322ac734"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/biaoshi_select_yue.wav",
+      "size": 106486,
+      "sha256": "fdca4eca5bebebbe8a04dd86d20c80c51c13779bd793e936c9b5ec108459c88d"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/biaoshi_select_zh.wav",
+      "size": 129334,
+      "sha256": "a3700218d539d2f5cb0d978b61cefe4adbdb30e759fc7c2ced4b813080ce6e48"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/biaoshi_skill_yue.wav",
+      "size": 131562,
+      "sha256": "6179230503440095d466e661bba62e96fe21250107871d51cd55d56e6b15cff6"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/biaoshi_skill_zh.wav",
+      "size": 149954,
+      "sha256": "3267ad4a9ab6e07103e8fa6a37225178b1792381408b68ff991d64e913facfb4"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/biaoshi_win_yue.wav",
+      "size": 86424,
+      "sha256": "7719451a5f711bdce2758ebf7b542b147c2f6a9ed2da56a867d80cb2245e9e8e"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/biaoshi_win_zh.wav",
+      "size": 148844,
+      "sha256": "b93160d0d8b66217cc4fd3284ee6f43f7844362e9e5f3de99fef5560af022998"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/danshi_capture_yue.wav",
+      "size": 150510,
+      "sha256": "03ed0a240bbeb47637563ee917fae60de11b7a3447e59e113b2e1d186e720ac7"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/danshi_capture_zh.wav",
+      "size": 115244,
+      "sha256": "406f15c992a6d7effd91829af9cbeee6044b40ec16d0f16ea66b7693d5285545"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/danshi_hit_yue.wav",
+      "size": 172844,
+      "sha256": "831f3529f5ca58457dfee7d6e90cc4f30041dc753d8576f814b9094084a13979"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/danshi_hit_zh.wav",
+      "size": 143266,
+      "sha256": "21a55a96d1db2c50c02f36a80fdcc3490bb68f2d7ef80fb128871d8db357bad6"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/danshi_idle_yue.wav",
+      "size": 105928,
+      "sha256": "18450254e61565d4837ff8c8b1647e10e7299e8c1fe2e4a881e1762a7eae9a28"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/danshi_idle_zh.wav",
+      "size": 105928,
+      "sha256": "9673e79b1e4d6afab1843fe2967f06bcba032673ad47e7eb35bbf2ef5f86901e"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/danshi_select_yue.wav",
+      "size": 118188,
+      "sha256": "6160ea9e5d4a52170272d6560988f4f5e00de68c230da380ae751f3ecd9196c4"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/danshi_select_zh.wav",
+      "size": 124844,
+      "sha256": "24e315116e2c6d79488c387527b2d3f2310bd2a1e5526fcecddeafe82aad7a70"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/danshi_skill_yue.wav",
+      "size": 104256,
+      "sha256": "0905065db48f246a9ef620fd08991d12e098d9df1b21d3bd03d80252c41f927f"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/danshi_skill_zh.wav",
+      "size": 108158,
+      "sha256": "926411c972b200067d203adbdfb1942e54666cdfc72607457d8f79284020cf12"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/danshi_win_yue.wav",
+      "size": 118188,
+      "sha256": "20024e7e9b6e39b9a3b9a8fb6bd5e491d54abad23932863c30501621485a51e6"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/danshi_win_zh.wav",
+      "size": 96044,
+      "sha256": "3987e7d4bc493c2349e9037172b7eeff1125c805391573bda24c1fc434a20bcf"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/daoshi_capture_yue.wav",
+      "size": 79736,
+      "sha256": "b9d2d66ac4ca3a752fde84a154d0d14a9936b25edff4f5f625eaff3eb397fb3e"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/daoshi_capture_zh.wav",
+      "size": 120044,
+      "sha256": "734aad30a89e7ca7065e0a29a126f3bf95865d89c4b0f53acf97f4b493286a92"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/daoshi_hit_yue.wav",
+      "size": 90882,
+      "sha256": "2cc7fde5e0deb8ec6571d0ed5e171d32ddd0dc26c2b907aade6e29deba73dcc8"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/daoshi_hit_zh.wav",
+      "size": 134906,
+      "sha256": "79ccf939095a4f6469fe7494fc6757111b31620faa0d409b0ad2ff046fa8a3df"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/daoshi_idle_yue.wav",
+      "size": 104256,
+      "sha256": "528636e06a8d10477795bf7ebd4e4b7c090eacf7478e93abf92f149971117aaa"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/daoshi_idle_zh.wav",
+      "size": 113172,
+      "sha256": "dedbbbf3a9e29d2b7401c7cf23dd4ff4fc4c9377b410d0f84561d63475f72047"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/daoshi_select_yue.wav",
+      "size": 146610,
+      "sha256": "0fd7f18ef67485ed331a8f00ece1860e3ee5b10467c428f2a52ebb8f1f7bbb82"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/daoshi_select_zh.wav",
+      "size": 134444,
+      "sha256": "249f3be0f4f0c3376b81ae9f099411d38d401bf95ef05ccc39df2a340fe8a02c"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/daoshi_skill_yue.wav",
+      "size": 104256,
+      "sha256": "edcfca662848aaf111f2699995a448471978e1ee1200b0a28a294c46c6096040"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/daoshi_skill_zh.wav",
+      "size": 106486,
+      "sha256": "c2c80f629abd14aabaf9a30a5f184f277a91941e370af6d95b6ddddfa1b6bd25"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/daoshi_win_yue.wav",
+      "size": 115402,
+      "sha256": "de1fee18ee14471e7b3f1e2552e9b43ecc3e6aed7919adc55118c6a43a809536"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/daoshi_win_zh.wav",
+      "size": 148844,
+      "sha256": "c878f317e0fceb105ab61385f4aa9f62cb9e24e92ef5ae497eed956caf682944"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/diwang_capture_yue.wav",
+      "size": 90882,
+      "sha256": "bba3ca4eee7164dfd792f4ff58a2bb4fa8602ac8462298c7adc4f9f5314898f5"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/diwang_capture_zh.wav",
+      "size": 133234,
+      "sha256": "b22b32c2473663966b262d67b65f0f7c1efff00f0881bc797e291a51488074f4"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/diwang_hit_yue.wav",
+      "size": 129334,
+      "sha256": "369ae503931d3cd82ddd9b16e548601f7789ecb1bd73f5c0cbc6f7c51dd1060a"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/diwang_hit_zh.wav",
+      "size": 186734,
+      "sha256": "bbee4d972f3fb3ff5487935a1e8e1f28d3fa70e35deb14f997c086305c289e14"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/diwang_idle_yue.wav",
+      "size": 124876,
+      "sha256": "3f9ca57d98590f661acc374a3745c693fd7f501b0086b634e9b8ee3e7a779e27"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/diwang_idle_zh.wav",
+      "size": 108714,
+      "sha256": "c5251c88f64d4f3b7cb0ef52279b2cc28b28437dfc40fc9176b55a8b8e09b5c3"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/diwang_select_yue.wav",
+      "size": 133792,
+      "sha256": "c1f77f501aaa283d84c9dd0ea6abfa32916dcd5876e43b039189da1ad263481e"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/diwang_select_zh.wav",
+      "size": 182276,
+      "sha256": "35351b5ab960c7bc76e6d5953e685598eb94b418965492a7327a3cddcd7edf48"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/diwang_skill_yue.wav",
+      "size": 118188,
+      "sha256": "6607bd0a3d2e4ed210666bb3dc1219b7b3bf3073c891317e79541b6f6fe517ec"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/diwang_skill_zh.wav",
+      "size": 139244,
+      "sha256": "ba888d9906bb5a969849aa5d0eb8c3676ce152a2a08672ea18e8ba0c0e9346e1"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/diwang_win_yue.wav",
+      "size": 118188,
+      "sha256": "cfc67a4c81a5fced7c637992cb1d1b8a46c57d2fa3611234eebacb6f5aafb3fb"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/diwang_win_zh.wav",
+      "size": 168044,
+      "sha256": "0204b056441ecf1f6bd61b6eaf1b5fb5a2547d8fba87adde322509a618d1c0da"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/gongshou_capture_yue.wav",
+      "size": 101470,
+      "sha256": "84c6324e6fa99f8451b88196f2d3669d9f280d5d41eaa6dbdaa85a5556afc66a"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/gongshou_capture_zh.wav",
+      "size": 109828,
+      "sha256": "4ca72ec364ad92b8b10c29e535dbe928623c808b8f851b4e4cfca9ee5692cce4"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/gongshou_hit_yue.wav",
+      "size": 95340,
+      "sha256": "7aad859887a33798ea86c34cdebdca7e52f236eddcfd8e08fc2684e556aa4ed8"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/gongshou_hit_zh.wav",
+      "size": 148282,
+      "sha256": "13fb7b0d013304a6b83c2540bf534a4f99d63227e6e61cc823436a529eb2a8b1"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/gongshou_idle_yue.wav",
+      "size": 114844,
+      "sha256": "66671a2b91a551ca87bd665f045e002eda58aaad7ae7d914305162764804c050"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/gongshou_idle_zh.wav",
+      "size": 123204,
+      "sha256": "eb4257ca5a0bdafb4f343b0141ed2ca9ecfc5571119156de252a10c61b4415a5"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/gongshou_select_yue.wav",
+      "size": 132678,
+      "sha256": "d5734c7dfe782fcbf8db588f81c8de2ebbad93ba6ed7fdafc6cdb24e2515bd5a"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/gongshou_select_zh.wav",
+      "size": 133234,
+      "sha256": "5b6bbe474e78ed87328cad6eb7731eaf5840b37058b2a22854a23f9caf70da57"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/gongshou_skill_yue.wav",
+      "size": 74164,
+      "sha256": "492bc63614be1a8c23afe7dc8eef97f42235645b6c887c85fc08c12cc8f3de0a"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/gongshou_skill_zh.wav",
+      "size": 88652,
+      "sha256": "77c19c6966d82ba8273ffa019665accfebf4fa986db72ef84e751feefdb5ecf7"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/gongshou_win_yue.wav",
+      "size": 91438,
+      "sha256": "bd9347675dd5d13e7ee5bfd1b7495761b61cdb390c6bb7cf50c87a554bd2b644"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/gongshou_win_zh.wav",
+      "size": 113730,
+      "sha256": "28bbd4e8b815a51fc1ca4a76d0167e0104a43090b1862f2c3ab0793610fb180c"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jianke_capture_yue.wav",
+      "size": 95896,
+      "sha256": "1598a904d018e52a814ab6d57fe06fe07000375fc7c926f43bd47e4ae995731b"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jianke_capture_zh.wav",
+      "size": 110386,
+      "sha256": "f7f5964b4ec66fd270c0a357ed020a05db7f1229540791ded0c7bbfc26edd761"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jianke_hit_yue.wav",
+      "size": 122646,
+      "sha256": "686db32b6ed46f4d45c212554dbaba2f7de9709b584fd618cf9343c6fcf707b8"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jianke_hit_zh.wav",
+      "size": 162214,
+      "sha256": "b349c52955691aab69985485fa143ad2c4bc88676006633dd145a1b7888e0ce0"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jianke_idle_yue.wav",
+      "size": 102028,
+      "sha256": "cadf082cb010ec5802451370a60edc603adb1d9e57abbd2ee03898fe0719f732"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jianke_idle_zh.wav",
+      "size": 120418,
+      "sha256": "6105a05d33f9fdb448923ad00570d9b0679c136917a1cb3e36b7abb250a8c4e0"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jianke_select_yue.wav",
+      "size": 138808,
+      "sha256": "d4d3405432642609042b544393aa8bfe2b43e3f45597123f487559dbaa4ec376"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jianke_select_zh.wav",
+      "size": 182444,
+      "sha256": "3001c7e859262ef0987d5c5e413cb41a850c9a52cbbd913cf426df9cc094be76"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jianke_skill_yue.wav",
+      "size": 85866,
+      "sha256": "702e44c07e99fef9c80a4450fe4350c52a9918f8930e339b8d49a77b4256ce96"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jianke_skill_zh.wav",
+      "size": 115244,
+      "sha256": "235db920ae6792afd05d7249d1e644c04c5f95932c078fe7d53016849b1076d8"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jianke_win_yue.wav",
+      "size": 91996,
+      "sha256": "d5346895e5355fa111a2d3f94bfd66d807fb9093bbafe2e614c97d911e65eaea"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jianke_win_zh.wav",
+      "size": 139244,
+      "sha256": "e3f2494e7fcbc43a55cf9b32298a4b1843b15c8940dfe31fa048a1fa74edaca2"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jiguan_capture_yue.wav",
+      "size": 144044,
+      "sha256": "d1056b785ada0eba88514d0bf8328de45a0d53959ac91ac54adf1216482335a3"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jiguan_capture_zh.wav",
+      "size": 148838,
+      "sha256": "cc57e62a5b6a351e51454db5664cd5ce593ff7a01e6e672bfb18c07b0b05a92f"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jiguan_hit_yue.wav",
+      "size": 187244,
+      "sha256": "01fca6045e3b645ea2f1b1c200cf05b2ab09689a1eaadf15d5f12a8265028180"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jiguan_hit_zh.wav",
+      "size": 163244,
+      "sha256": "ce9df7685110944c3293398c6f5d93657b26428cafe36fdeba84c59afc2e39bd"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jiguan_idle_yue.wav",
+      "size": 151624,
+      "sha256": "9dfa7584a5ac045458c6de47f6ac0a0d236d6701258921a740b591721cb4b827"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jiguan_idle_zh.wav",
+      "size": 109272,
+      "sha256": "e2eabd32e01412e084209180205846783cd4a5f338896cd39cc76f0fb5d377e9"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jiguan_select_yue.wav",
+      "size": 132120,
+      "sha256": "b1db35fa86c363404c30481871ead76cf3531d5f947d3ec609198b53c221ea23"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jiguan_select_zh.wav",
+      "size": 153644,
+      "sha256": "56e4969d5d81490e71dbe8598f0dc9484988b5241e2fc74951b47f95fc138df0"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jiguan_skill_yue.wav",
+      "size": 158870,
+      "sha256": "b0f2ea58bb6a610881fc3b48c8fc1d229b91f7a2a1bd936f0431aa8c134e34f5"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jiguan_skill_zh.wav",
+      "size": 163244,
+      "sha256": "17224b4e24489e389bde45d0714b0e810d49c765e371e0706faf571c55fa1661"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jiguan_win_yue.wav",
+      "size": 139364,
+      "sha256": "7200220f7c93606a1316ff710910d76ae8c04934a319a58cd1fd9a883388f9dc"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/jiguan_win_zh.wav",
+      "size": 148838,
+      "sha256": "ae585326163ccd4df042ea7937c058d62a023073cd96a27786f3f27a2302e425"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/manifest.json",
+      "size": 65119,
+      "sha256": "ea6944fe7f95ade18abb56942a5d23d50560d44a3eb5ef3edb0faeb79db69dbc"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/nvjiang_capture_yue.wav",
+      "size": 77506,
+      "sha256": "e32203f10d226e65eb3590989b3b963546a313b8da8eee194bcec4a2c1f6cfd1"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/nvjiang_capture_zh.wav",
+      "size": 139244,
+      "sha256": "74566fd1dcf9741c96b7cd8175c6dcbb1540509032f282f81ecbcdf7736cb56f"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/nvjiang_hit_yue.wav",
+      "size": 116516,
+      "sha256": "7790220d42ffe3ea7de192b2ec2701317e24fada572db4cbeb775d3fc52378b7"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/nvjiang_hit_zh.wav",
+      "size": 171686,
+      "sha256": "9c5794e0d182b567bac913099c7fb3a1084d687d0bd06d6f581cf68865ccd4b9"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/nvjiang_idle_yue.wav",
+      "size": 104256,
+      "sha256": "c9236f6710637c95bb7a28c907f811e2e881b1adc13a4e5722b722070399c87c"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/nvjiang_idle_zh.wav",
+      "size": 161656,
+      "sha256": "4d317625304f7069b5661103a28bcedefc2a9428f2aeccc8ba5b6bebfdd3eac5"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/nvjiang_select_yue.wav",
+      "size": 95896,
+      "sha256": "6ad5c2eff4682202a958789edff2fbf91a6e76feb0914ef681dd786f935e8149"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/nvjiang_select_zh.wav",
+      "size": 163884,
+      "sha256": "716824122a387453ea183aa156473e1ea500a88d209372938aa70e47433f0b69"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/nvjiang_skill_yue.wav",
+      "size": 88096,
+      "sha256": "3522c7d51c16824d7b5675dbae2aec6448435d2dc8675a876a7bf7991295ec72"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/nvjiang_skill_zh.wav",
+      "size": 137136,
+      "sha256": "fb25c22f37196cd4fb3637efcc923604caea9ca583316255fc1969e32c2ff1e8"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/nvjiang_win_yue.wav",
+      "size": 77506,
+      "sha256": "1989aa7c0fcc3d4135aff500352afb93fe12b04a87dbfb014793388af14c14a2"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/nvjiang_win_zh.wav",
+      "size": 134906,
+      "sha256": "82c1d33bc3b500d80b17c2ac3beaf5078c981eee6e0371a2f700eb51013e0205"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yingwei_capture_yue.wav",
+      "size": 147724,
+      "sha256": "3d80241e326398f52ccff6a9c88b37fba61944a6d90adbeee782e7a84cc5ae11"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yingwei_capture_zh.wav",
+      "size": 115244,
+      "sha256": "1c4ec59667ab5deb7d2e51b7c7e3cc94224d11f508dc3b26933b910b0d9425df"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yingwei_hit_yue.wav",
+      "size": 148844,
+      "sha256": "629eab2380c2d5bbe5859adcc3dc06d6140044c66f4df3c6334cd1348bcd871d"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yingwei_hit_zh.wav",
+      "size": 172844,
+      "sha256": "017ffb23dfdecf7c8baccecf466b29825456d220f11ad4b114ff14685f353d71"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yingwei_idle_yue.wav",
+      "size": 137136,
+      "sha256": "93648daf77b6ab71a6f0418dac30d0d8e6f35fc00628f9d8f58002fe85004182"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yingwei_idle_zh.wav",
+      "size": 133234,
+      "sha256": "4164e33c69a3fdc43f87d0121326861c14f707495f98773662bd9f84c19ec6e3"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yingwei_select_yue.wav",
+      "size": 143822,
+      "sha256": "2bd7747da4ce162e30d3d06a9afab3a98b3ba6011b2766fd1d16bd0c0dd9cf30"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yingwei_select_zh.wav",
+      "size": 148844,
+      "sha256": "387cc62fef9778fb800e86bd6bc413ec19958909653f3c7df1f5edce48326618"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yingwei_skill_yue.wav",
+      "size": 110444,
+      "sha256": "d9bfbe479162e7e8de149b4f81baea9129adc77a7e68e732382c8a70887b9e01"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yingwei_skill_zh.wav",
+      "size": 134444,
+      "sha256": "eabc7eb9857ea1ee5d23cfb6670d61de67d7820c7851eb04a9943add41ade04b"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yingwei_win_yue.wav",
+      "size": 117630,
+      "sha256": "c26bcc3aca4ab89767804881d1f727e03b03d01f9fcfd419aed8b5343b744f2e"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yingwei_win_zh.wav",
+      "size": 127104,
+      "sha256": "04d33eb1a9af05cdce0dcc7b340f22621a749e8bcd372fa9f647e26942ceb289"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yueshi_capture_yue.wav",
+      "size": 66362,
+      "sha256": "947b914ddc03224af5b18e09d63c85dc54c490f945ee2a31cded1f4086fc508b"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yueshi_capture_zh.wav",
+      "size": 129644,
+      "sha256": "316e9c304316f0c8dc470b3fd30b12bc8902f163170f16d897803c9149310a26"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yueshi_hit_yue.wav",
+      "size": 139922,
+      "sha256": "7131e897a79341e0a013ca05b0fd69d05b2a1c84e2b6c3b745c0e2dd62ce1365"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yueshi_hit_zh.wav",
+      "size": 178932,
+      "sha256": "8ace37390ee7932f876cdb37021bfb38746667326c3260af538fb58ffef7b7b2"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yueshi_idle_yue.wav",
+      "size": 131006,
+      "sha256": "be098f7bfab1f3e62fd3a58fb4fd73b38b0c7ce2fdf390bf9d5b0b03e159c8bc"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yueshi_idle_zh.wav",
+      "size": 178932,
+      "sha256": "10bb26093c4219dc6f4e1afbb329c1083d2442ec2c2887fff705fd5fd40011b7"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yueshi_select_yue.wav",
+      "size": 120044,
+      "sha256": "10faf1e8a47d98fa85ec7db6495a21389207cf32682545f32acc409cb2de84a5"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yueshi_select_zh.wav",
+      "size": 139244,
+      "sha256": "a1083a5a71fee965ad16786da03192abb07836298c47aa688a250244e053535e"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yueshi_skill_yue.wav",
+      "size": 129334,
+      "sha256": "8162b79ef7632ed49928df5cd3fd41c2ef5bc27fb053aa97afe0c010b6f493fb"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yueshi_skill_zh.wav",
+      "size": 115244,
+      "sha256": "ece4f07bca7f7c0e68a48c112250e1a47f79be388776a3d97b8c38f9c705fb2b"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yueshi_win_yue.wav",
+      "size": 107600,
+      "sha256": "833ef7c04b36727ab20177334473622efec5c0cb4dd5d6ae9f9dd7a74d7361e1"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yueshi_win_zh.wav",
+      "size": 144044,
+      "sha256": "204d8f7d36454afd12c9e539621fe06c6b231d6c3696413df2e52a7c243aae68"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yulong_capture_yue.wav",
+      "size": 136578,
+      "sha256": "d0c47b3c53dc334baa918d859d655331451ac003542d8176dfe153869b06fab1"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yulong_capture_zh.wav",
+      "size": 161656,
+      "sha256": "64eb68f38dfda771b1cafb968cfccc89e1c3c331e871d2b101966ea5e7b3a345"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yulong_hit_yue.wav",
+      "size": 110944,
+      "sha256": "d28ca235856802221743baac90d51f7a69d99e844b1649611d5ca635d264c091"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yulong_hit_zh.wav",
+      "size": 216044,
+      "sha256": "1181274fa280cd77fadb70e28206179d2c3985ec1a802cbfea100664af1937bb"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yulong_idle_yue.wav",
+      "size": 121532,
+      "sha256": "f428e4cb46ec7f8b8c39d0b727735c4c92d84d75254eb172b57a833e3675c128"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yulong_idle_zh.wav",
+      "size": 163884,
+      "sha256": "4f99c1df2ff2d8719481d06cb3a66c6d789abc08c591fa5c7c9d01206e4dae17"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yulong_select_yue.wav",
+      "size": 121532,
+      "sha256": "e2b98959e59f9529b0ee1365d87b552f5ca03eca5cffc053f80475f9b7e9b9c8"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yulong_select_zh.wav",
+      "size": 176702,
+      "sha256": "537ee5b3be5c6beb72568aa1986797ac0afec4dd41b371996f7e3c8b04c5bb2d"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yulong_skill_yue.wav",
+      "size": 99798,
+      "sha256": "7f06c70e91357a0996dfdef834b1dde46b4979bd466d2464edc0ec4818ef4aa2"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yulong_skill_zh.wav",
+      "size": 138250,
+      "sha256": "3c6fc8c43482739760f9bac957cd3f40bfeea796a3433cc913918db9e59124bf"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yulong_win_yue.wav",
+      "size": 140480,
+      "sha256": "780d1a7befe65b1a967b5c3c0800fd28b636eb6a831150601598b11309258d7f"
+    },
+    {
+      "path": "assets/shared/audio/voices/cn/yulong_win_zh.wav",
+      "size": 176702,
+      "sha256": "ff9d3d577f5d6efa5665a92e40bee9c7897ab5152c96bddbba6c3b0fe56b78f5"
+    },
+    {
+      "path": "assets/shared/sounds/CREDITS.md",
+      "size": 1851,
+      "sha256": "1d1ed01c342f7fd92ab3705a7be1ecfd077c7f7d0a48274a776d2d9615e8661d"
+    },
+    {
+      "path": "assets/shared/sounds/amb_camp.wav",
+      "size": 333000,
+      "sha256": "0a833762f6b16011b36f7ac1e074acf6e5bdb21ab46d4ec9d17300b468d21bc4"
+    },
+    {
+      "path": "assets/shared/sounds/amb_clock.wav",
+      "size": 352844,
+      "sha256": "3d206b579df50440f0cd658b32b4f85ae26d67a7f38310e375ab8eea1470991b"
+    },
+    {
+      "path": "assets/shared/sounds/amb_cozy.wav",
+      "size": 352844,
+      "sha256": "776ad6e17ce793b8a8e501396c139e0e90cab95dbf942767ddb7833a26ec888f"
+    },
+    {
+      "path": "assets/shared/sounds/amb_dune.wav",
+      "size": 352844,
+      "sha256": "3d837e94329b34f7998006b7f1c0001a68e6ac0643dadf151fb74c40ccf4a13e"
+    },
+    {
+      "path": "assets/shared/sounds/amb_dusk.wav",
+      "size": 333000,
+      "sha256": "31ee6db91b590e9bb38dc3880a9aad7c1e15d023ba1189ca1015154d9b38addd"
+    },
+    {
+      "path": "assets/shared/sounds/amb_ember.wav",
+      "size": 333000,
+      "sha256": "e3435776ae5d3b29335d2398d52c09150e29bc366c94bc2d5d58f8da5df7331a"
+    },
+    {
+      "path": "assets/shared/sounds/amb_frost.wav",
+      "size": 333000,
+      "sha256": "02f95b07e092f926657d7d3da222681d3259eb2f02c9ff73950367073e81aa33"
+    },
+    {
+      "path": "assets/shared/sounds/amb_iceland.wav",
+      "size": 333000,
+      "sha256": "007f29b7475bdf10f58e1f80cd7e6cd224ba2437d2108a256d2f576f1c99cbe3"
+    },
+    {
+      "path": "assets/shared/sounds/amb_jade.wav",
+      "size": 333000,
+      "sha256": "6677a2a4c78b1980d32cb75f2675d4849d8fc4338cf32d294961180012298187"
+    },
+    {
+      "path": "assets/shared/sounds/amb_leiyu.wav",
+      "size": 333000,
+      "sha256": "cb1fd143073abfcdba9f8116d8272271f3fa2a6e55f1c32bc8b85fcebf407cfe"
+    },
+    {
+      "path": "assets/shared/sounds/amb_leiyu_bgm.wav",
+      "size": 1038600,
+      "sha256": "77c70c9cd5420731c4b1953709a9e1313da90104ffc2d8b97aacfe25f32f2ace"
+    },
+    {
+      "path": "assets/shared/sounds/amb_lujiazui.wav",
+      "size": 333000,
+      "sha256": "c253e106fc2f0e4daf14f9fcea567c5f1424c7f3b60814633a2bb969592944c7"
+    },
+    {
+      "path": "assets/shared/sounds/amb_pingyao.wav",
+      "size": 333000,
+      "sha256": "234e2da3254174e8e781906ee6fcb02dfbc7f3600dcac1bce33e86aaf68928f6"
+    },
+    {
+      "path": "assets/shared/sounds/amb_sakura.wav",
+      "size": 333000,
+      "sha256": "062cee243d161300fc01f833038cfa296238c4c3beb63154fd606cd343f12de2"
+    },
+    {
+      "path": "assets/shared/sounds/amb_suzhou.wav",
+      "size": 333000,
+      "sha256": "123e4cae236577e22f1f0f5289ebbdbc0f35c8e7093c46fcc595c81d37d86fb5"
+    },
+    {
+      "path": "assets/shared/sounds/amb_taihe.wav",
+      "size": 333000,
+      "sha256": "2834caca1c46fac442c8617ccf74a0ec1a32deaeabced139fcfba9306d1e45f3"
+    },
+    {
+      "path": "assets/shared/sounds/amb_venice.wav",
+      "size": 333000,
+      "sha256": "33f7743cc3dd36b2a9b9b14b6a3efff69855d072f5815fd6f974c1dce1a948e9"
+    },
+    {
+      "path": "assets/shared/sounds/amb_void.wav",
+      "size": 333000,
+      "sha256": "209023704d63c304f1129c06a791927befb6506a46e63964b8890d4be44dd926"
+    },
+    {
+      "path": "assets/shared/sounds/amb_windmill.wav",
+      "size": 333000,
+      "sha256": "29c2cd55121a0f8db25ccdb349c6c73db8ab56f2495d825e1c0a5eb5e76cfca6"
+    },
+    {
+      "path": "assets/shared/sounds/ambient.ogg",
+      "size": 354656,
+      "sha256": "03e6a23c129958ff7f0b0a9c5606926e556f8bccd0474a779700b7cb3f021a04"
+    },
+    {
+      "path": "assets/shared/sounds/button_click.wav",
+      "size": 9270,
+      "sha256": "bf47d02b99547e23feb81bc455812ee56bfcde520e201a808f2e37b464c93d33"
+    },
+    {
+      "path": "assets/shared/sounds/cant_move.wav",
+      "size": 154268,
+      "sha256": "4147166dc35077dc22cace83506a8370c2957889ae649829e85fef0a66942dfc"
+    },
+    {
+      "path": "assets/shared/sounds/cc0/chant_monks.wav",
+      "size": 176478,
+      "sha256": "63c9320c8f124f7b184b6631e470fae563446df5429dd428a427b8fdedeffa78"
+    },
+    {
+      "path": "assets/shared/sounds/cc0/quake_rumble.wav",
+      "size": 154428,
+      "sha256": "277619d5059f3645b0cf3bafafd532ad02ce8062cc7052b0c85a09d308ab445a"
+    },
+    {
+      "path": "assets/shared/sounds/cc0/storm_thunder.wav",
+      "size": 176146,
+      "sha256": "19fb1774ec9ab636f166b6fe94129c11d3f801b62bb9d3f3b79baca077d85292"
+    },
+    {
+      "path": "assets/shared/sounds/cc0/wind_loop.wav",
+      "size": 77660,
+      "sha256": "f5b36ad07c14be7d09e94934f688410c2d8e36da80fbc0a7fad7226fe3032d99"
+    },
+    {
+      "path": "assets/shared/sounds/dice_move.wav",
+      "size": 61388,
+      "sha256": "9cf63b0d01740afd9f07215f8c964074f5fd1279b3d255750e18d0fc300531d6"
+    },
+    {
+      "path": "assets/shared/sounds/gen/boost.wav",
+      "size": 15040,
+      "sha256": "49237e14982c2285b0265bafc2b590b093d9a3f2a50849fcf636ef76a659e2fb"
+    },
+    {
+      "path": "assets/shared/sounds/gen/cache.wav",
+      "size": 20332,
+      "sha256": "d06ce25d9dee36466ef08bad79829c3e6fe4bb7b2eadd7a85b15103261de297d"
+    },
+    {
+      "path": "assets/shared/sounds/gen/cap_block.wav",
+      "size": 19890,
+      "sha256": "183df5582f386633ca134225593cfebd17a5e4f3db0b1c40c90292842f41c4fb"
+    },
+    {
+      "path": "assets/shared/sounds/gen/cap_charge.wav",
+      "size": 10630,
+      "sha256": "bbfedc3ad4a85bb5cfc8e58ff74048ddcb71e101ad5407fd6a314ecdf1ddb2c0"
+    },
+    {
+      "path": "assets/shared/sounds/gen/cap_hover.wav",
+      "size": 7542,
+      "sha256": "291991bd14f320ab89b133b07cab993cf83c1314996e3e7df2d2fabf7b0a4add"
+    },
+    {
+      "path": "assets/shared/sounds/gen/cap_jump.wav",
+      "size": 13276,
+      "sha256": "d30f2795435bd8ff7fe44e20f51349272f04e2a15c46f133da10b0a13c23624a"
+    },
+    {
+      "path": "assets/shared/sounds/gen/cap_slam.wav",
+      "size": 24300,
+      "sha256": "40f99dec768a7979057dfb95dc86966bc0c8d234ede498adf0a45e211c5f2212"
+    },
+    {
+      "path": "assets/shared/sounds/gen/cap_splash.wav",
+      "size": 19450,
+      "sha256": "b7b611746a5d22163e3eb0c1c3ff2db679ba409543f23e772c8848e64891c90b"
+    },
+    {
+      "path": "assets/shared/sounds/gen/cap_squash.wav",
+      "size": 8424,
+      "sha256": "12def6c55377372e0ace443eec5e80587424d506fdeae9ad228abc37483c4ab5"
+    },
+    {
+      "path": "assets/shared/sounds/gen/cap_whoosh.wav",
+      "size": 15040,
+      "sha256": "84dc77a3c1a4ca56f85de110e47803098bdf19416740f6266208ef5d07a97fd4"
+    },
+    {
+      "path": "assets/shared/sounds/gen/cap_win.wav",
+      "size": 22978,
+      "sha256": "3a720cfc48c91135773e8c3d050c08b0416a7697fb88d3d3448646d2c96396b7"
+    },
+    {
+      "path": "assets/shared/sounds/gen/defeat.wav",
+      "size": 79426,
+      "sha256": "5365999ba24413ca59bf562035720d749a0619131f6c0ac8a91d6208b10cd768"
+    },
+    {
+      "path": "assets/shared/sounds/gen/drop_fall.wav",
+      "size": 24300,
+      "sha256": "a0b24f0f1828484cbe3e992b9f2ea90a84ccb8514b805a9f443f2f127ec5b481"
+    },
+    {
+      "path": "assets/shared/sounds/gen/drop_land.wav",
+      "size": 15040,
+      "sha256": "f79df0909665bd8e06fd4c656adf441e810750f2980c2282e25f1850e1dd8bb2"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_ambush.wav",
+      "size": 15040,
+      "sha256": "2f45b0b7f646cd2cda707fc738ab2ba9bea0b84547aa5c112ed2707b56c007c5"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_basalt_echo.wav",
+      "size": 46350,
+      "sha256": "627ab1b96295d27b6d58a16625ee8b14b551c3efcb3986bc75622fbcc8094de9"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_bless.wav",
+      "size": 37530,
+      "sha256": "67071d5425d37c4916225012a75f2618af1484b60187e2bd2021a87415686966"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_blizzard.wav",
+      "size": 141166,
+      "sha256": "d0758981fa02b9c17d53859769d870b4d5e2f8145600f9f776a6e8c7f62363e4"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_buddha_palm.wav",
+      "size": 174240,
+      "sha256": "f9699d4ec18dba298a8c81e7aeeaf526ae4a68dd8bd07bc7e8069ff7ac95f546"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_chaos.wav",
+      "size": 27388,
+      "sha256": "2fe0bdf07e2d3e0c6afeef1493bb687ac7b308c20e966a2d97d5764c4b5b1147"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_curse.wav",
+      "size": 46350,
+      "sha256": "3c1a76c7aa1436bd6c949fdad9c47efcbfd33185b566d7f706f1bf92ba806c0b"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_dragon_roar.wav",
+      "size": 52966,
+      "sha256": "e74c45a2aef8da36f9f0fe33ff2d359ca9c41913e26558e729f9340bee1699ae"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_earthquake.wav",
+      "size": 174240,
+      "sha256": "8a4dcc25bc89ada8d724a44cba31b988676c81db0282422169036842d8abe9c7"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_eruption.wav",
+      "size": 174240,
+      "sha256": "65edf0738238d57f5cb5ca0553b1d93ce5f1ae88262061449e14e23dde4b811f"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_firefly_guide.wav",
+      "size": 57376,
+      "sha256": "dcc3daccd598c9e6c6c1ae60e1b504c35d9e429093a0e2be950e10014f6a7234"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_god_hand.wav",
+      "size": 172036,
+      "sha256": "b483d4735c97d65e934247d79f8686db4d12d338d1722a994bbe710c7c509db0"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_goldrain.wav",
+      "size": 41940,
+      "sha256": "bba68ede4a3f918a80a52aa187c443f23c1312189074b75d2261b7b8db2c6a97"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_jadeserpent.wav",
+      "size": 37530,
+      "sha256": "800021893071da6a4b0c01542c703106671a101697632771d2d40ac26a108f88"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_lotus_drift.wav",
+      "size": 48556,
+      "sha256": "3bf9792d969bcb53ac5a7b6d6be62be2faa6a4bd2144fd7f612e8fd3de66f98e"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_meteor.wav",
+      "size": 134550,
+      "sha256": "45c7ace3f495f697dcf0aee471290d674b11e43b4054670d2730e232acb5ea34"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_neon_surge.wav",
+      "size": 35326,
+      "sha256": "e696685254459ab9126d3d099107a1a38c6fc92e56215471cec084ef31edd0bb"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_portal.wav",
+      "size": 33120,
+      "sha256": "57cdf4824652996c9a880c5a5063d39e9d32c56d22bef244b614c10d48a07fbe"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_rain_lantern.wav",
+      "size": 50760,
+      "sha256": "85eb3cd833f90c151739b01373414e810d49ef3cadcace8ba11a720ac29d59d2"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_sigil.wav",
+      "size": 55170,
+      "sha256": "38903e75c8208ebb2938dd75702123bae9b0c0a00ef9a702264a1d96ee9c3380"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_starlight.wav",
+      "size": 34444,
+      "sha256": "f02415e5383bfe496e49f3e528f0e7d893487f773c36fb9098a8d8af2729d7ee"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_tailwind.wav",
+      "size": 30914,
+      "sha256": "9abc08eb1e85f6ca763a9db58141bb4f4661e1eb2972c88f3be4166c03695431"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_tide_call.wav",
+      "size": 59580,
+      "sha256": "1ec81612678a1a214fa8ee63b42772015b529cc960dc4e04b517798fb0e9593c"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_trap.wav",
+      "size": 13276,
+      "sha256": "d42f28d65b23ccd77559cd281db0528db2c322e6c8496c20150e1602f5371fb8"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_treasure.wav",
+      "size": 27388,
+      "sha256": "27a7a94be7e31ad44c5de09416274906a7a5244db0d88b58962893f1ca8b5bca"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_voidrift.wav",
+      "size": 52966,
+      "sha256": "00314cf78f6b560e12a873ba71fcf9014c266810ea55ccfd44a70e5f9e9d9d47"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_wanfo_chao.wav",
+      "size": 174240,
+      "sha256": "4e4b0203f27f43bd85de6b69b78421b6fb773cda4c8545d720f6a110dcfe7956"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ev_xianglong_youhui.wav",
+      "size": 108090,
+      "sha256": "d69dfcf920c135627d8f0256e9d3ea6c599edfb6f64284171222440ef654ea8c"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_camp.wav",
+      "size": 22096,
+      "sha256": "d8e973fc76adec762c7e2cba3cf3996936001c05ab46b5fe9fd25dc29e54ae46"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_clock.wav",
+      "size": 27388,
+      "sha256": "3ee428808f30f75c368bed0239cbe65004e1204da54fe86afa84eadb279a5045"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_cozy.wav",
+      "size": 15040,
+      "sha256": "48d18e9faf6079e7d8f3af372036eb64d35992d75cd5a4d3efb4959164e1c445"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_dune.wav",
+      "size": 19450,
+      "sha256": "4e82812d9ade004dd52030a017f0ff24b8ab7c141bed88881cffbe8105239bae"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_dusk.wav",
+      "size": 22096,
+      "sha256": "87fffc1953707b07f4b5ddd3099b3231574dfe0f5780a4ed5d17de3419b51b14"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_ember.wav",
+      "size": 26506,
+      "sha256": "a9badd669c7736b890373a7edee9738bbcab5301ee5d2fbb3fe7c0f867a4991c"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_frost.wav",
+      "size": 18568,
+      "sha256": "9f8fbd70152ae84c8e107ad59275e48def600457fd6fbd5efbe5aa539a85c1cb"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_iceland.wav",
+      "size": 27388,
+      "sha256": "be75689ba676d0b4115e1f245a38e6c69c84b0ee80da2f840563e117d9769508"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_jade.wav",
+      "size": 15922,
+      "sha256": "629fc73f65512022cf2342ab27c6ca07a1e4b8e0072239d8b6ecae470f853b09"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_leiyu.wav",
+      "size": 24300,
+      "sha256": "7ddb3fc863e1a15f119953385bbe0e77e999833191bfce7c15c6e1dc3971340e"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_lujiazui.wav",
+      "size": 22096,
+      "sha256": "61a1e2238d9decabdc067316b8a78d17a6c3a5f982939e9094e4823e7a70c5e8"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_pingyao.wav",
+      "size": 17686,
+      "sha256": "ffb5b950f397b9c799bd2ec627e353869009d0bc303957d69dede6ba3a1cb997"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_suzhou.wav",
+      "size": 15040,
+      "sha256": "fbc1973b32e216b35328351a40f9857e9d0d5e1eb0be2fec0c5fd2675b6b896c"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_taihe.wav",
+      "size": 28270,
+      "sha256": "475072f90f02ed3fe5337a2c15216e048d9fbbf14b22396520022ee63d7e1fbc"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_venice.wav",
+      "size": 19450,
+      "sha256": "36b9d33c0ca7a3f6023a32ecd65fc756884d9da51e8f73a8ac128323a7c6973f"
+    },
+    {
+      "path": "assets/shared/sounds/gen/hit_void.wav",
+      "size": 27388,
+      "sha256": "7a7258cc261332d98b0f67ca1ad8b7677089b1c41ff0d82d52e89fc4efeed1c7"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_bomb.wav",
+      "size": 43264,
+      "sha256": "357fe8b7999e25003ab0b856b6c17445aea01ee572d1c10ed1c16453522a1086"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_boost.wav",
+      "size": 15040,
+      "sha256": "c544b9a2803aba3205a638e2c9699ba15a8e65a3a4aaf03a5630124a020ca171"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_double.wav",
+      "size": 16804,
+      "sha256": "c0bc146728666b214b4062a20862a354146ac84a0aeeca1572b072c0c1f1d88f"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_freeze.wav",
+      "size": 31798,
+      "sha256": "d4413a826d436b1c84a164d93ff7c5d99cd6735dde88ceeccd5eb8000f9a31bd"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_frostlock.wav",
+      "size": 30914,
+      "sha256": "4b3bebadb7af795717f285b5053b9fd1032ecbdaee26539e82c07f99740c028f"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_gale.wav",
+      "size": 18568,
+      "sha256": "09309a756028a0b3108491b95d4fbd2b1b3bbf0591a0d56de702569c18918c19"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_inferno.wav",
+      "size": 27388,
+      "sha256": "8dba7fc6d08f519181e5f92da4188dde888ef89f45e230e9cf1f695521be9630"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_item.wav",
+      "size": 13276,
+      "sha256": "1a0077cbce26838d941f15cec13ec6550b8ebe342f36a02b3813cac0aa454709"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_jadeguard.wav",
+      "size": 44146,
+      "sha256": "82f3df7918efe9e7bd47ff5ef9f7450b24368222a7322efd031052c2f37b40ff"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_moonstep.wav",
+      "size": 27388,
+      "sha256": "dd82c63986b5894a2b30eb9db474dd63e93ffbee10b006a3629cbe3896557daa"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_shield.wav",
+      "size": 22096,
+      "sha256": "5954558b5df6d8a0cf28d856947526bffa4fee6d80100d943510d22403a353e5"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_snipe.wav",
+      "size": 9748,
+      "sha256": "b8419e53eca89d392d2c711d19cadecccb482dd93356372c6ddac6548821ced2"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_steal.wav",
+      "size": 18568,
+      "sha256": "77963a98c37c3861523eaf1fa17c6a8e070f6944479eb44ad6bd8881bd4bd373"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_swap.wav",
+      "size": 15038,
+      "sha256": "f9aaba381b0d573b0828050d8370bf6a1b7bdb4e66f3881268b6f0a45baff897"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_teleport.wav",
+      "size": 20332,
+      "sha256": "ef0c685300b444ecb8a066efe3cd92ebf0e79ac131f015a96790304d6213fc15"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_voidstep.wav",
+      "size": 38854,
+      "sha256": "7da289758414f77a9b46e3eff67d44717a4bf3de72d3961645bc5121ccc958b5"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_vortex.wav",
+      "size": 31798,
+      "sha256": "71517dd27e7cc3c8b8f2cbfde13817c514a3870af24e3b0e2038267cea595fa0"
+    },
+    {
+      "path": "assets/shared/sounds/gen/it_warp.wav",
+      "size": 22096,
+      "sha256": "cd51a1fdfe5f64b6603ad842c27e24fed2cbade6daa6528649f7e30f5f281482"
+    },
+    {
+      "path": "assets/shared/sounds/gen/mg_start.wav",
+      "size": 15922,
+      "sha256": "0ca878af3668159845de18f0d5bfcf3b307e8f4bc50fbbabc2e4d005ea87b16b"
+    },
+    {
+      "path": "assets/shared/sounds/gen/mg_tick.wav",
+      "size": 2250,
+      "sha256": "802309f3a303a6afedd36ce7d5d7a0e0c0509149c7009fb2f9b32267730f0ac2"
+    },
+    {
+      "path": "assets/shared/sounds/gen/portal.wav",
+      "size": 22096,
+      "sha256": "cf8a765b31e0c886b0be94541765a83fa78d5f062ec1b4a5e12cb8c2df8ff2cb"
+    },
+    {
+      "path": "assets/shared/sounds/gen/smite.wav",
+      "size": 61784,
+      "sha256": "d86070e0237b13f8668328bb83f8b49e02ab19e6fb3176f6257f11740fb9c2dc"
+    },
+    {
+      "path": "assets/shared/sounds/gen/spike.wav",
+      "size": 10630,
+      "sha256": "5a1c97837fbf9a787c13af729cd61f93cd3e70f6a191260fc71a676d50c28c4c"
+    },
+    {
+      "path": "assets/shared/sounds/gen/spring.wav",
+      "size": 13276,
+      "sha256": "6117b2cf2cd4fe2c890b21ae17d9ce8b0dd9d4ec7cab3f0a2d237410a39f9374"
+    },
+    {
+      "path": "assets/shared/sounds/gen/step.wav",
+      "size": 4456,
+      "sha256": "4c027d56cee318d3e87f6fc2fe97c67b0868f9f28299a816eb451e19dd233d92"
+    },
+    {
+      "path": "assets/shared/sounds/gen/step_land.wav",
+      "size": 7542,
+      "sha256": "23ad04a01a5b236df3002786b56717033c9d56b700c43f453797d4efa2c99a17"
+    },
+    {
+      "path": "assets/shared/sounds/gen/th_far.wav",
+      "size": 158806,
+      "sha256": "4882bb3cf9389eeb7f618ed4b856e5b790634b959c476d8745aafe98f6bbbd83"
+    },
+    {
+      "path": "assets/shared/sounds/gen/th_ion.wav",
+      "size": 11070,
+      "sha256": "f37530186f987d67d15f3c9ff4dd3ca6cb946c6e2dd2da63136f91e0e2335103"
+    },
+    {
+      "path": "assets/shared/sounds/gen/th_strike.wav",
+      "size": 37530,
+      "sha256": "fd59c9f47aacf44018aae710d1fd1ea0711e85c1089c14a4f5e2b8fc0b0c1cb1"
+    },
+    {
+      "path": "assets/shared/sounds/gen/trap.wav",
+      "size": 9748,
+      "sha256": "e4c497ed13b0a9a30bf29522d3f753605a0e9aadfbbe4eaa9160429197a7b020"
+    },
+    {
+      "path": "assets/shared/sounds/gen/ui_reforge.wav",
+      "size": 39736,
+      "sha256": "82e5397c0015144208013feef397ff8033a281cc9193ceba48344cab78446ddc"
+    },
+    {
+      "path": "assets/shared/sounds/gen/victory.wav",
+      "size": 70606,
+      "sha256": "1b36f89ba2f6c4938b6cd6d81d4ee7a27a6a51e50b04ceea8cc131548269efb6"
+    },
+    {
+      "path": "assets/shared/sounds/gen/w_clock.wav",
+      "size": 57376,
+      "sha256": "5cf5f7bb00765909019ef7aa12a2dbbfa163430b9aa9380de8ca032cc53a1405"
+    },
+    {
+      "path": "assets/shared/sounds/gen/w_flood.wav",
+      "size": 174240,
+      "sha256": "d60bf4d2bc2c3139f9511adaa6e874a5f71dc720c5c78c6e0410c76bd0d1e144"
+    },
+    {
+      "path": "assets/shared/sounds/gen/w_geyser.wav",
+      "size": 125730,
+      "sha256": "ce7807cb061935b3c1a50db7c473653de5bf7782a13ac2b83cdf6a568c02a1dc"
+    },
+    {
+      "path": "assets/shared/sounds/gen/w_hit.wav",
+      "size": 7102,
+      "sha256": "9f4b353b33c22c7f07bc0d842fae9ccb435f11b897778716127e66e5f4df6149"
+    },
+    {
+      "path": "assets/shared/sounds/gen/w_quicksand.wav",
+      "size": 138960,
+      "sha256": "bf9a1d9c4f9155bef4d7875f63a4983b39c6f86b04b0138e0c459e7025cb00e7"
+    },
+    {
+      "path": "assets/shared/sounds/gen/w_sand.wav",
+      "size": 134550,
+      "sha256": "5e42ce2b1be50d2e4264b62b28212d6addb412218f2311f898c94c32ea6aa7d8"
+    },
+    {
+      "path": "assets/shared/sounds/gen/w_storm.wav",
+      "size": 174240,
+      "sha256": "c3bb7cd37cbe20296311f74f27b6bb49cc021a52980dd17ca221eece052fdc3b"
+    },
+    {
+      "path": "assets/shared/sounds/gen/w_tornado.wav",
+      "size": 143370,
+      "sha256": "3472b0dc3fb72821b9ac8e4dd6160fa110a84d12eee8df2f0f7e797d9b6ce730"
+    },
+    {
+      "path": "assets/shared/sounds/gen/w_void.wav",
+      "size": 61784,
+      "sha256": "0b1c679485f23ff5d7f674da72e782d4a5b5f3114f01b8334a042295fe71700e"
+    },
+    {
+      "path": "assets/shared/sounds/sfx_bigboom.wav",
+      "size": 114704,
+      "sha256": "d5753e99925c19ccc54e528da26255d4301c0aa4759c986b8c9f6e32789588d9"
+    },
+    {
+      "path": "assets/shared/sounds/sfx_drop.wav",
+      "size": 39734,
+      "sha256": "2e02a09eea425a813a2c87538a78ee59f83110db17cbeaf746937d84be300782"
+    },
+    {
+      "path": "assets/shared/sounds/sfx_event.wav",
+      "size": 79424,
+      "sha256": "55d6ea752afaffe698479c0569cd3f8bf516626e14564a9e36ef67d3a0f72179"
+    },
+    {
+      "path": "assets/shared/sounds/sfx_roulette.wav",
+      "size": 3792,
+      "sha256": "15cb8e90bb2132164adc796176ecaa4f1c03d17b908f863bb1d9bb94c0854766"
+    },
+    {
+      "path": "assets/shared/sounds/sfx_win.wav",
+      "size": 66194,
+      "sha256": "e8f19c6a89ab892686b46b781265f97043bae28797d125a4654c7d0971bcf97a"
+    }
+  ]
+}

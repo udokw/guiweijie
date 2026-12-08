@@ -1,0 +1,9 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+[SaveStore] 存档目录：G:/AI/tools/godot43/saves/selftest_knight
+[SaveStore] 存档目录：G:/AI/tools/godot43/saves/selftest_party
+SAVE_DIR_KNIGHT G:/AI/tools/godot43/saves/selftest_knight
+SAVE_DIR_PARTY  G:/AI/tools/godot43/saves/selftest_party
+[SaveStore] 已迁移旧版岔路决斗存档：user://save_party_selftest.json
+SAVE_SELFTEST knight_write=true knight_read=true party_migrate=true party_dir=G:/AI/tools/godot43/saves/selftest_party
+SAVE_SELFTEST_RESULT PASS

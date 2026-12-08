@@ -1,0 +1,100 @@
+{
+  "project": "guiweijie",
+  "format": 1,
+  "version": "0.1.0",
+  "generated_utc": "2026-12-07T08:32:38Z",
+  "total_files": 713,
+  "total_bytes": 1841391088,
+  "domains": [
+    {
+      "id": "characters",
+      "version": "0.1.0",
+      "mode": "shared",
+      "file_count": 239,
+      "bytes": 1673453256,
+      "tree_sha256": "75b7a3f131c9a4e3fdd41885609b8bf0856f1440aa326cec6975c00c57430fd1",
+      "manifest": "content/catalog/characters/pack.json",
+      "note": "24 名棋子的模型/贴图/LOD/人物文案，两模式共享"
+    },
+    {
+      "id": "themes",
+      "version": "0.1.0",
+      "mode": "shared",
+      "file_count": 152,
+      "bytes": 70667454,
+      "tree_sha256": "64c33063e9e76f1c8f32710103ba055f5d52da25a388ece56432464a8b5f68f4",
+      "manifest": "content/catalog/themes/pack.json",
+      "note": "16 个主题的地表、天空与棋盘场景资源"
+    },
+    {
+      "id": "loadscreen",
+      "version": "0.1.0",
+      "mode": "shared",
+      "file_count": 19,
+      "bytes": 13591453,
+      "tree_sha256": "9b1595964c25f735f72003352f9d18e8d3ec15fbd380fc83b7e40c665da7610e",
+      "manifest": "content/catalog/loadscreen/pack.json",
+      "note": "每个主题 3 张加载插画；岔路决斗模式只展示可玩的 12 人"
+    },
+    {
+      "id": "audio",
+      "version": "0.1.0",
+      "mode": "shared",
+      "file_count": 277,
+      "bytes": 31670826,
+      "tree_sha256": "ae79355458b1b8a0545c89433c16362b38d90a00f6e752282bdc496337f9fa57",
+      "manifest": "content/catalog/audio/pack.json",
+      "note": "BGM/SFX/语音，统一由 shared/audio/AudioService 播放"
+    },
+    {
+      "id": "ui",
+      "version": "0.1.0",
+      "mode": "shared",
+      "file_count": 10,
+      "bytes": 8474576,
+      "tree_sha256": "a769386eac393bcfc56963366e69a2f707fadca45a594c7885256f524ee3e5a9",
+      "manifest": "content/catalog/ui/pack.json",
+      "note": "UI 主题、字体、图标；两个模式共用一套外观"
+    },
+    {
+      "id": "pbr",
+      "version": "0.1.0",
+      "mode": "shared",
+      "file_count": 12,
+      "bytes": 43458085,
+      "tree_sha256": "0e19093724bbe5931126e91deb4b92105b735480b7921d4ecde5cc553a5b4951",
+      "manifest": "content/catalog/pbr/pack.json",
+      "note": "PBR 材质贴图"
+    },
+    {
+      "id": "gameplay-data",
+      "version": "0.1.0",
+      "mode": "shared",
+      "file_count": 3,
+      "bytes": 14050,
+      "tree_sha256": "f9bbb165abe86e6468f60ac6ebb649a19b30813637a89cb161fe2123e30fe852",
+      "manifest": "content/catalog/gameplay-data/pack.json",
+      "note": "棋盘/点数/岔路决斗玩法配置；玩法数值本轮不改"
+    },
+    {
+      "id": "equipment",
+      "version": "0.1.0",
+      "mode": "shared",
+      "file_count": 0,
+      "bytes": 0,
+      "tree_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "manifest": "content/catalog/equipment/pack.json",
+      "note": "装备/天赋/武器 v0.1 由代码与 game_config 驱动，暂无独立资源；后续可在此域增包"
+    },
+    {
+      "id": "dice",
+      "version": "0.1.0",
+      "mode": "shared",
+      "file_count": 1,
+      "bytes": 61388,
+      "tree_sha256": "4dee4ee87628e4d390e299fae1aa5b69c400966da684a67640302094452d9cce",
+      "manifest": "content/catalog/dice/pack.json",
+      "note": "骰子音效共享；骰面与动画由代码生成"
+    }
+  ]
+}

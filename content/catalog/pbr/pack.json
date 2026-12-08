@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "game": "guiweijie",
+  "id": "pbr",
+  "version": "0.1.0",
+  "mode": "shared",
+  "roots": [
+    "assets/shared/pbr"
+  ],
+  "file_count": 12,
+  "bytes": 43458085,
+  "tree_sha256": "0e19093724bbe5931126e91deb4b92105b735480b7921d4ecde5cc553a5b4951",
+  "note": "PBR 材质贴图",
+  "files": [
+    {
+      "path": "assets/shared/pbr/bricks/Bricks075A_2K-JPG_Color.jpg",
+      "size": 3281302,
+      "sha256": "3f23cb6ff0cdc8d484ed47f051266fda7cfd5694f8361341269b714a43e6e8c6"
+    },
+    {
+      "path": "assets/shared/pbr/bricks/Bricks075A_2K-JPG_NormalGL.jpg",
+      "size": 4487212,
+      "sha256": "526ed26d33944ba6e64aa62755e57c40e7fa2582185586b05d45242c16ff8d36"
+    },
+    {
+      "path": "assets/shared/pbr/bricks/Bricks075A_2K-JPG_Roughness.jpg",
+      "size": 1151254,
+      "sha256": "0cc550b77a8121501f4f4a15e21164336563898200669bdcff19e40d06cba8df"
+    },
+    {
+      "path": "assets/shared/pbr/plaster/Plaster001_2K-JPG_Color.jpg",
+      "size": 3179623,
+      "sha256": "8cac8b7439bdd8d4695c64302c8f1f57af5ecff57c4754d0f04601bd0eb80ce5"
+    },
+    {
+      "path": "assets/shared/pbr/plaster/Plaster001_2K-JPG_NormalGL.jpg",
+      "size": 9042548,
+      "sha256": "3474c779968a42112240695fd4da5281d646b3bbf1e15c29e37df1476a58f598"
+    },
+    {
+      "path": "assets/shared/pbr/plaster/Plaster001_2K-JPG_Roughness.jpg",
+      "size": 1282590,
+      "sha256": "3a6b46ab479fa6410f65387a7345647b8d1baa3d63a6e9f5285a74ccaf0cde52"
+    },
+    {
+      "path": "assets/shared/pbr/roof/RoofingTiles012A_2K-JPG_Color.jpg",
+      "size": 1922026,
+      "sha256": "c04b7be02b6c8be45e9b8843fd375cdf8cf14b65a708d8f166b2131a7afee893"
+    },
+    {
+      "path": "assets/shared/pbr/roof/RoofingTiles012A_2K-JPG_NormalGL.jpg",
+      "size": 3007198,
+      "sha256": "b16a2a97547285a1cd55afe4883836eff4bd6b4650a71efd279a9c6583907ebc"
+    },
+    {
+      "path": "assets/shared/pbr/roof/RoofingTiles012A_2K-JPG_Roughness.jpg",
+      "size": 2187256,
+      "sha256": "460f116a3857f83514b3c27bd17bb8acb27df37e188a11bed0b799c125b881d1"
+    },
+    {
+      "path": "assets/shared/pbr/wood/Wood066_2K-JPG_Color.jpg",
+      "size": 7061794,
+      "sha256": "aedebfbe763532efb9378ae9ca4e8f720900359f140f5db773e5e2b4e038df19"
+    },
+    {
+      "path": "assets/shared/pbr/wood/Wood066_2K-JPG_NormalGL.jpg",
+      "size": 5159902,
+      "sha256": "2ae7ae7b8740b1476ce95315290f71dd08a917fc6b9582d253156a03c0386fa7"
+    },
+    {
+      "path": "assets/shared/pbr/wood/Wood066_2K-JPG_Roughness.jpg",
+      "size": 1695380,
+      "sha256": "7da353d1561783ed8f23322f60006e48b47119555430b36088ad791ac75357fb"
+    }
+  ]
+}

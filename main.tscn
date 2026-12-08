@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bkc3main0001"]
+
+[ext_resource type="Script" path="res://src/main/Launcher.gd" id="1_launcher"]
+
+[node name="Launcher" type="Node3D"]
+script = ExtResource("1_launcher")

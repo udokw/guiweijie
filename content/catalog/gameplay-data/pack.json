@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "game": "guiweijie",
+  "id": "gameplay-data",
+  "version": "0.1.0",
+  "mode": "shared",
+  "roots": [
+    "assets/shared/data/board.json",
+    "assets/shared/data/points.json",
+    "assets/modes/party/data/game_config.json"
+  ],
+  "file_count": 3,
+  "bytes": 14050,
+  "tree_sha256": "f9bbb165abe86e6468f60ac6ebb649a19b30813637a89cb161fe2123e30fe852",
+  "note": "棋盘/点数/岔路决斗玩法配置；玩法数值本轮不改",
+  "files": [
+    {
+      "path": "assets/modes/party/data/game_config.json",
+      "size": 4706,
+      "sha256": "7be02a080137023efc0c2e69c8e1ff45efc398f10d637114e560b8e6a2ca53e1"
+    },
+    {
+      "path": "assets/shared/data/board.json",
+      "size": 5881,
+      "sha256": "3977c68463fd285e50e34a8f2f29d415254f5c5eaf6f8cccecc90e5d969da1f5"
+    },
+    {
+      "path": "assets/shared/data/points.json",
+      "size": 3463,
+      "sha256": "9a1ab9e599cc54a1b9e09afb9440ed6be6b9d6e53e701b43f963e61a5f8359bd"
+    }
+  ]
+}

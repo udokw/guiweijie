@@ -1,0 +1,46 @@
+{
+  "before": {
+    "host_assets_files": 1400,
+    "host_assets_bytes": 1841809334,
+    "party_assets_files": 778,
+    "party_assets_bytes": 531002817,
+    "naive_sum_files": 2178,
+    "naive_sum_bytes": 2372812151
+  },
+  "after": {
+    "assets_files": 713,
+    "assets_bytes": 1841662700,
+    "shared_files": 711,
+    "shared_bytes": 1841324994,
+    "modes_files": 2,
+    "modes_bytes": 337706
+  },
+  "dedupe": {
+    "files_saved": 1465,
+    "bytes_saved": 531149451
+  },
+  "migrated_domains": [
+    "audio",
+    "data",
+    "figures",
+    "fonts",
+    "hdri",
+    "icons",
+    "levels",
+    "loadscreen",
+    "pbr",
+    "pieces",
+    "pieces_lod",
+    "sounds",
+    "textures",
+    "theme",
+    "voice"
+  ],
+  "party_specific_copied": [
+    "assets/modes/party/data/game_config.json",
+    "assets/modes/party/sounds/amb_leiyu.wav"
+  ],
+  "removed_import_files": 689,
+  "rewritten_files": 16,
+  "rewritten_refs": 426
+}

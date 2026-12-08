@@ -1,0 +1,6 @@
+
+CONTENT project=leiyu client=1.1.1 roots=3 active=1 rejected=0
+CONTENT_ACTIVE id=leiyu.content.demo v=1.0.1 priority=50 dir=user://content/packs/leiyu.content.demo/1.0.1
+CONTENT_REPORT stage=verify active=leiyu.content.demo@1.0.1 rejected=0 pt01_x=-1234.5 item_boost=加速·改 skill_jianke=青锋破阵·改 theme_ambient=0.99 theme_sky=user://content/packs/leiyu.content.demo/1.0.1/themes/dusk/sky.png theme_tex=4x4@ff00ff
+CONTENT_CHECK PASS stage=verify
+

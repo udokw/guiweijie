@@ -1,0 +1,14 @@
+Godot Engine v4.8.rc2.official.5ba7e0ac4 - https://godotengine.org
+
+LAUNCHER_MODE_LOAD knight
+[SaveStore] 存档目录：G:/AI/tools/godot48/saves
+args: ["--selftest-switch", "--no-loading"]
+CONTENT project=guiweijie client=0.1.0 roots=3 active=0 rejected=0
+SWITCH_STATE knight mode=knight modes=1 cameras=1 bgm=res://assets/shared/sounds/amb_leiyu_bgm.wav
+LAUNCHER_MODE_UNLOAD knight
+LAUNCHER_MODE_LOAD party
+[SaveStore] 存档目录：G:/AI/tools/godot48/saves/party
+[SaveStore] 存档目录：G:/AI/tools/godot48/saves/party
+SWITCH_STATE party mode=party modes=1 cameras=1 bgm=res://assets/shared/sounds/amb_dusk.wav
+LAUNCHER_MODE_UNLOAD party
+SWITCH_STATE menu modes=0 ui=true

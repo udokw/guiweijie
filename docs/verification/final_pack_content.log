@@ -1,0 +1,10 @@
+[skip] characters     1595.9 MB > 64 MB
+[skip] themes         67.4 MB > 64 MB
+[pack] loadscreen     -> dist\content\loadscreen-0.1.0.zip (12.6 MB)
+[pack] audio          -> dist\content\audio-0.1.0.zip (24.9 MB)
+[pack] ui             -> dist\content\ui-0.1.0.zip (7.0 MB)
+[pack] pbr            -> dist\content\pbr-0.1.0.zip (41.4 MB)
+[pack] gameplay-data  -> dist\content\gameplay-data-0.1.0.zip (0.0 MB)
+[pack] equipment      -> dist\content\equipment-0.1.0.zip (0.0 MB)
+[pack] dice           -> dist\content\dice-0.1.0.zip (0.0 MB)
+[pack] done made=7 skipped=2 out=G:\AI\GuiWeiJie\dist\content

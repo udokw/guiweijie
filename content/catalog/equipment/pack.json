@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "game": "guiweijie",
+  "id": "equipment",
+  "version": "0.1.0",
+  "mode": "shared",
+  "roots": [],
+  "file_count": 0,
+  "bytes": 0,
+  "tree_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "note": "装备/天赋/武器 v0.1 由代码与 game_config 驱动，暂无独立资源；后续可在此域增包",
+  "files": []
+}

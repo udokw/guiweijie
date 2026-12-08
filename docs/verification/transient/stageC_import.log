@@ -1,0 +1,22 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+ERROR: No loader found for resource: res://assets/shared/fonts/NotoSansSC-Regular.otf (expected type: FontFile)
+   at: (core/io/resource_loader.cpp:291)
+ERROR: res://assets/shared/theme/app_theme.tres:6 - Parse Error: [ext_resource] referenced non-existent resource at: res://assets/shared/fonts/NotoSansSC-Regular.otf
+   at: _parse_ext_resource (scene/resources/resource_format_text.cpp:159)
+ERROR: res://assets/shared/theme/app_theme.tres:6 - Parse Error: [ext_resource] referenced non-existent resource at: res://assets/shared/fonts/NotoSansSC-Regular.otf
+   at: load (scene/resources/resource_format_text.cpp:717)
+ERROR: Failed loading resource: res://assets/shared/theme/app_theme.tres. Make sure resources have been imported by opening the project in the editor at least once.
+   at: (core/io/resource_loader.cpp:283)
+ERROR: Error loading custom project theme 'res://assets/shared/theme/app_theme.tres'
+   at: initialize_theme (scene/theme/theme_db.cpp:72)
+WARNING: Ignoring face with non-finite normal in LOD generation.
+     at: generate_lods (scene/resources/3d/importer_mesh.cpp:521)
+SCRIPT ERROR: Parse Error: Preload file "res://src/content/ContentPacks.gd" does not exist.
+          at: GDScript::reload (res://tools/content_pack_selftest.gd:14)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "CP" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://tools/content_pack_selftest.gd:14)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "tex" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://tools/content_pack_selftest.gd:77)
+ERROR: Failed to load script "res://tools/content_pack_selftest.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript.cpp:2936)

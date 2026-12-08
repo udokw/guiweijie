@@ -1,0 +1,5 @@
+
+CONTENT project=leiyu client=1.1.1 roots=3 active=1 rejected=0
+CONTENT_ACTIVE id=leiyu.content.demo v=1.0.1 priority=50 dir=user://content/packs/leiyu.content.demo/1.0.1
+CONTENT_SELFTEST install_ok id=leiyu.content.demo v=1.0.1 path=C:/Users/udokw/AppData/Roaming/Godot/app_userdata/骑士飞行棋3 - Godot复刻/content/packs/leiyu.content.demo/1.0.1
+

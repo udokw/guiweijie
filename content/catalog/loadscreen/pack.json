@@ -1,0 +1,111 @@
+{
+  "format": 1,
+  "game": "guiweijie",
+  "id": "loadscreen",
+  "version": "0.1.0",
+  "mode": "shared",
+  "roots": [
+    "assets/shared/loadscreen"
+  ],
+  "file_count": 19,
+  "bytes": 13591453,
+  "tree_sha256": "9b1595964c25f735f72003352f9d18e8d3ec15fbd380fc83b7e40c665da7610e",
+  "note": "每个主题 3 张加载插画；岔路决斗模式只展示可玩的 12 人",
+  "files": [
+    {
+      "path": "assets/shared/loadscreen/1920x1080/dusk_1.jpg",
+      "size": 833772,
+      "sha256": "0502b63a16dc14643e1e77f6dbaff960fbb08bb762e109f08a182c1cf911729c"
+    },
+    {
+      "path": "assets/shared/loadscreen/1920x1080/dusk_2.jpg",
+      "size": 439547,
+      "sha256": "e105081839dd81935e6e9d09604e9ef5cf39448c60b34592f49db2ce43e85e37"
+    },
+    {
+      "path": "assets/shared/loadscreen/1920x1080/dusk_3.jpg",
+      "size": 528705,
+      "sha256": "d2538c2d70484b99151de8b3644ff3d8ccb37a458a7f6332f2b483aaebf38837"
+    },
+    {
+      "path": "assets/shared/loadscreen/1920x1080/leiyu_1.jpg",
+      "size": 684357,
+      "sha256": "016f97a26421765f17a7f1b96e08171c1afd6ef916ba89c28c693b8834d1c8f3"
+    },
+    {
+      "path": "assets/shared/loadscreen/1920x1080/leiyu_2.jpg",
+      "size": 621946,
+      "sha256": "042befde777339f32a2a7ac1830b7edb934423468dfe6e36ce68bfaeea096461"
+    },
+    {
+      "path": "assets/shared/loadscreen/1920x1080/leiyu_3.jpg",
+      "size": 881929,
+      "sha256": "0ccdec72cb6a58b140f194150b5543a14f6925d18253a85bea3829a447f1839b"
+    },
+    {
+      "path": "assets/shared/loadscreen/1920x1080/suzhou_1.jpg",
+      "size": 713013,
+      "sha256": "37f5ebe59d0e4c3fe0dfeafc81e2851484789a60c52a73b784eba921ee8699c2"
+    },
+    {
+      "path": "assets/shared/loadscreen/1920x1080/suzhou_2.jpg",
+      "size": 531573,
+      "sha256": "170b4fa22f0742934e280190290da0fff40b0014c247f6a53240df03ce69abb3"
+    },
+    {
+      "path": "assets/shared/loadscreen/1920x1080/suzhou_3.jpg",
+      "size": 677065,
+      "sha256": "5c127e6b214d15d7bcd2d4a179b617270404ecb9c75677d0c3ea498db0bdc79c"
+    },
+    {
+      "path": "assets/shared/loadscreen/dusk_1.jpg",
+      "size": 1086458,
+      "sha256": "906b30e38bdd1acc73672b77630e009b9ceff3622c82d1d8673e08b1fab19f11"
+    },
+    {
+      "path": "assets/shared/loadscreen/dusk_2.jpg",
+      "size": 532739,
+      "sha256": "b595cf193949c140996102dd1256ac8d62464022c3a18ad62defa4cb35f11dd4"
+    },
+    {
+      "path": "assets/shared/loadscreen/dusk_3.jpg",
+      "size": 689966,
+      "sha256": "0aacc1602c382e417dd21b136e00cd81868f29db9e25b68b5c785fa7517e05a9"
+    },
+    {
+      "path": "assets/shared/loadscreen/leiyu_1.jpg",
+      "size": 874283,
+      "sha256": "524d6956ec3a02aa68b0155f157c48ced5948e71be4e7a05c2bccf72d905cec7"
+    },
+    {
+      "path": "assets/shared/loadscreen/leiyu_2.jpg",
+      "size": 777836,
+      "sha256": "f740279cec9e2dfc757a5d78e4535dcf725f90d8b68f8862fd4a99cbf85b906b"
+    },
+    {
+      "path": "assets/shared/loadscreen/leiyu_3.jpg",
+      "size": 1225188,
+      "sha256": "e39b55cfd7c98fcf7159133171a47cd7c0bb7bbe24d6e282bdb84acf99d7cadb"
+    },
+    {
+      "path": "assets/shared/loadscreen/loadscreen-manifest.md",
+      "size": 2826,
+      "sha256": "c352c6e444066c3d84d916c45c1ec144805ba9039915ccf0744ec99f92d1c1ce"
+    },
+    {
+      "path": "assets/shared/loadscreen/suzhou_1.jpg",
+      "size": 945134,
+      "sha256": "8004bdebd9bff8d8ddb25db9770cbc89901e3849840d8c17a4ffdf46a7113d7c"
+    },
+    {
+      "path": "assets/shared/loadscreen/suzhou_2.jpg",
+      "size": 673321,
+      "sha256": "5b90e73c134c3c7a43d711c568737462cbea402eb81a41cfbf0d28dd0c5b0933"
+    },
+    {
+      "path": "assets/shared/loadscreen/suzhou_3.jpg",
+      "size": 871795,
+      "sha256": "32651d4842d644be0fb7b206552e914d10e61ba1c2cbc55d64bad7a97437e817"
+    }
+  ]
+}

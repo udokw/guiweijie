@@ -1,0 +1,31 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 596.36 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3060 Ti
+
+LAUNCHER_MODE_LOAD party
+[SaveStore] 存档目录：G:/AI/tools/godot43/saves/party
+[SaveStore] 存档目录：G:/AI/tools/godot43/saves/party
+SHOT_SAVED 01_front_menu
+SHOT_SAVED 01b_setup
+WARNING: Screen-space ambient occlusion (SSAO) can only be enabled when using the Forward+ rendering backend.
+     at: environment_set_ssao (servers/rendering/storage/environment_storage.cpp:574)
+WARNING: Screen-space indirect lighting (SSIL) can only be enabled when using the Forward+ rendering backend.
+     at: environment_set_ssil (servers/rendering/storage/environment_storage.cpp:649)
+WARNING: Volumetric fog can only be enabled when using the Forward+ rendering backend.
+     at: environment_set_volumetric_fog (servers/rendering/storage/environment_storage.cpp:332)
+SHOT_SAVED 02_board
+SHOT_SAVED 03_drawer_closed
+SHOT_SAVED 04_hp_normal
+SHOT_SAVED 04b_hp_hit
+SHOT_SAVED 04c_hp_low
+SHOT_SAVED 04d_card_low
+SHOT_SAVED 05_low_angle
+SHOT_SAVED 06_top_view
+SHOT_SAVED 07_dice_popup_rotated
+SHOT_SAVED 08_pause_menu
+SHOT_SAVED 08b_settings
+SHOT_SAVED 09_save_loaded
+SHOT_SAVED 10_attack_window
+SHOT_SAVED 11_dice_click_roll
+SHOT_SAVED 12_game_over
+SHOT_SAVED 13_return_main_menu
+SHOT_SAVED 13b_load_progress

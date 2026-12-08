@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "game": "guiweijie",
+  "id": "ui",
+  "version": "0.1.0",
+  "mode": "shared",
+  "roots": [
+    "assets/shared/icons",
+    "assets/shared/theme",
+    "assets/shared/fonts"
+  ],
+  "file_count": 10,
+  "bytes": 8474576,
+  "tree_sha256": "a769386eac393bcfc56963366e69a2f707fadca45a594c7885256f524ee3e5a9",
+  "note": "UI 主题、字体、图标；两个模式共用一套外观",
+  "files": [
+    {
+      "path": "assets/shared/fonts/NotoSansSC-Regular.otf",
+      "size": 8331336,
+      "sha256": "faa6c9df652116dde789d351359f3d7e5d2285a2b2a1f04a2d7244df706d5ea9"
+    },
+    {
+      "path": "assets/shared/icons/ios/icon_1024.png",
+      "size": 73578,
+      "sha256": "ded36a3357afc8257ac9528b5fe0b6fdce69ae43542fab9a22e76f8bbb98bc8e"
+    },
+    {
+      "path": "assets/shared/icons/ios/icon_120.png",
+      "size": 9972,
+      "sha256": "2f45afb911758fd4611df4c5d38e48de2481c4a9ea4653faefe96b29ea7a0177"
+    },
+    {
+      "path": "assets/shared/icons/ios/icon_152.png",
+      "size": 13336,
+      "sha256": "8b473b9655d2a038db81aa667cf05fcf3cb8cb0c20112a2416b7e233f788ec33"
+    },
+    {
+      "path": "assets/shared/icons/ios/icon_167.png",
+      "size": 14535,
+      "sha256": "ce67b89bb436c92c7e4479f0722a5e41acc1d9c1c9d9c4e67b192a90354b2e89"
+    },
+    {
+      "path": "assets/shared/icons/ios/icon_180.png",
+      "size": 16217,
+      "sha256": "c0963fe652aab3ea05fba063fcd6fdd9b34365cdb1a0a91fc19ec9505e494e06"
+    },
+    {
+      "path": "assets/shared/icons/ios/icon_40.png",
+      "size": 2966,
+      "sha256": "f1f76ff858cc5748a6579b3cf4f9b5221fe70a9f4f4ba16323d235a52f1e9a6a"
+    },
+    {
+      "path": "assets/shared/icons/ios/icon_76.png",
+      "size": 5865,
+      "sha256": "36f1b411af04321b944b879f6510622400750987289cd25f4d1704b991108281"
+    },
+    {
+      "path": "assets/shared/icons/ios/icon_80.png",
+      "size": 6545,
+      "sha256": "12686a66a1b9e419c74fc72e50ea9f73645cd59c7e1ca3d026eb2c2e4b7bf98e"
+    },
+    {
+      "path": "assets/shared/theme/app_theme.tres",
+      "size": 226,
+      "sha256": "c65ce2797966447034511b0a74293dabfe46e1c3314544fd4d31ab3589092b9e"
+    }
+  ]
+}

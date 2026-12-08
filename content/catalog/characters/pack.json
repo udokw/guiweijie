@@ -1,0 +1,1214 @@
+{
+  "format": 1,
+  "game": "guiweijie",
+  "id": "characters",
+  "version": "0.1.0",
+  "mode": "shared",
+  "roots": [
+    "assets/shared/pieces",
+    "assets/shared/pieces_lod",
+    "assets/shared/figures",
+    "assets/shared/data/characters.json"
+  ],
+  "file_count": 239,
+  "bytes": 1673453256,
+  "tree_sha256": "75b7a3f131c9a4e3fdd41885609b8bf0856f1440aa326cec6975c00c57430fd1",
+  "note": "24 名棋子的模型/贴图/LOD/人物文案，两模式共享",
+  "files": [
+    {
+      "path": "assets/shared/data/characters.json",
+      "size": 94561,
+      "sha256": "dcbb04ab3c60abbbd975f186084beffa45424c8fabee89dee5a28f78eed8efb4"
+    },
+    {
+      "path": "assets/shared/figures/fig1.gltf",
+      "size": 2162,
+      "sha256": "33721c9b26ba4d2f110aa5d7fee17518c3f915396ed69ea24359b14538d2d777"
+    },
+    {
+      "path": "assets/shared/figures/fig1.gltf.bin",
+      "size": 15504,
+      "sha256": "b6b6144117086987f1f98bf90e8514833a351b22c7c2bd4042ba024796508327"
+    },
+    {
+      "path": "assets/shared/figures/fig10.gltf",
+      "size": 2178,
+      "sha256": "ba61596f5219a371497f6525056036d836b1d0322f2c8d7b24a1bf370fb09508"
+    },
+    {
+      "path": "assets/shared/figures/fig10.gltf.bin",
+      "size": 72930,
+      "sha256": "1dc25d8e2198b12c08dc7ebb0bfcb044098d50708783ca8ceee276ff2756184a"
+    },
+    {
+      "path": "assets/shared/figures/fig11.gltf",
+      "size": 2179,
+      "sha256": "2ef193da66318c83c79adec89bf50fb2d22fd8ca841e5c7372662b64d224e1ce"
+    },
+    {
+      "path": "assets/shared/figures/fig11.gltf.bin",
+      "size": 71196,
+      "sha256": "13761e9aef130dc33a0b61ce6323d60990e07a800c963080f0c66d5b1d022a24"
+    },
+    {
+      "path": "assets/shared/figures/fig12.gltf",
+      "size": 2178,
+      "sha256": "1da81da3c44484ee330f9afaa5cdef2befda81a2bb7e002541bcf80ca46986df"
+    },
+    {
+      "path": "assets/shared/figures/fig12.gltf.bin",
+      "size": 78132,
+      "sha256": "5c2fe7802ede3651c2d3d7e9830bd22fe0efd956c624eca93da092f5dabf8b21"
+    },
+    {
+      "path": "assets/shared/figures/fig13.gltf",
+      "size": 2178,
+      "sha256": "b5e47e8a967faad73321c83d9ed7f9075d74f7d597cb46fcc4f357de2258a890"
+    },
+    {
+      "path": "assets/shared/figures/fig13.gltf.bin",
+      "size": 78132,
+      "sha256": "bb641938f4c11a50d23b266a0ba434cb20eb51739a5d80570ed70d4bc87529df"
+    },
+    {
+      "path": "assets/shared/figures/fig14.gltf",
+      "size": 2178,
+      "sha256": "93b41e68501e5dc1f8efcdad754a8227d47c9bbeebcac9215f1d8476ee436176"
+    },
+    {
+      "path": "assets/shared/figures/fig14.gltf.bin",
+      "size": 74664,
+      "sha256": "faa9fd471987ca270752b75c1e8447c3a6b2fccbe659b14360437025bc4e7053"
+    },
+    {
+      "path": "assets/shared/figures/fig2.gltf",
+      "size": 2171,
+      "sha256": "6014c15ed4a55695f85d1597ccef45d3182aa1bd87c575ee3668e6a96754e698"
+    },
+    {
+      "path": "assets/shared/figures/fig2.gltf.bin",
+      "size": 61608,
+      "sha256": "ed02ebbc2a4d0ef51c4f065af1606c8a58fafc18d409510b8300dc387d6703c4"
+    },
+    {
+      "path": "assets/shared/figures/fig3.gltf",
+      "size": 2171,
+      "sha256": "e3a3f8952302eff920d6f0a8e21079b411b79dddfdb92719d9c7d1690a3649d0"
+    },
+    {
+      "path": "assets/shared/figures/fig3.gltf.bin",
+      "size": 75276,
+      "sha256": "4f400dab9320a96d7be181218b14126ef04a5b73471aaf83f7b9fe51a2a14653"
+    },
+    {
+      "path": "assets/shared/figures/fig4.gltf",
+      "size": 2173,
+      "sha256": "bad7857e376e852d27d48d607dc1700f40c52836d2926b4e9a2583cca3fbc61c"
+    },
+    {
+      "path": "assets/shared/figures/fig4.gltf.bin",
+      "size": 61506,
+      "sha256": "de445a8a445109a3829548b4d897441dfb46e0d1f01123ba8d611ffe6d516fca"
+    },
+    {
+      "path": "assets/shared/figures/fig5.gltf",
+      "size": 2174,
+      "sha256": "fe6dbe9478d3e40d4f10e3783c2eb2fca050d543b3877b7d6177d4c3640efe98"
+    },
+    {
+      "path": "assets/shared/figures/fig5.gltf.bin",
+      "size": 62526,
+      "sha256": "cf45c918a26e20d5fd297f20871765ff37de4aedc394f7d8855219da2fa189ba"
+    },
+    {
+      "path": "assets/shared/figures/fig6.gltf",
+      "size": 2173,
+      "sha256": "3a5d2036a6f99127fe48ec20bd832379fd385aa36f825eada2349b404ebb9e49"
+    },
+    {
+      "path": "assets/shared/figures/fig6.gltf.bin",
+      "size": 79152,
+      "sha256": "c79fb11f908f1eff1907fb5debcd3f206d67b3f3033a302624ebad38bbff28be"
+    },
+    {
+      "path": "assets/shared/figures/fig7.gltf",
+      "size": 2173,
+      "sha256": "69d66c510c039028f75d7e358e57fc7d19077fe6e0550b96b83c0a3ad18c998e"
+    },
+    {
+      "path": "assets/shared/figures/fig7.gltf.bin",
+      "size": 88842,
+      "sha256": "9f8e1dc19bf61f244e9d09157db817b6d251aca7f44cfbf7f4ca02b65db927c6"
+    },
+    {
+      "path": "assets/shared/figures/fig8.gltf",
+      "size": 2175,
+      "sha256": "3057599556c1e8131772b71976daa8024d4434dc2e9187543b7b1b0e567e5867"
+    },
+    {
+      "path": "assets/shared/figures/fig8.gltf.bin",
+      "size": 81294,
+      "sha256": "ca78428db399138a1191685c14ab49abe81cc286ff830686f4382c894b5df99c"
+    },
+    {
+      "path": "assets/shared/figures/fig9.gltf",
+      "size": 2173,
+      "sha256": "3ddb99faa5dea84c07000ed65054f49d616c96214e4f34fcb941df4cf580aa89"
+    },
+    {
+      "path": "assets/shared/figures/fig9.gltf.bin",
+      "size": 56508,
+      "sha256": "45acf4b04060e134d7679ecad4b007f43cfc58f6a920208284bdd03667d9fd67"
+    },
+    {
+      "path": "assets/shared/pieces/anqi/gen/final_anqi_ai3d.glb",
+      "size": 25072824,
+      "sha256": "54a07bae798043733d139074b83d4b2143d79301d9db9afd94ddc3318b4a9171"
+    },
+    {
+      "path": "assets/shared/pieces/anqi/gen/final_anqi_ai3d_0.png",
+      "size": 12184296,
+      "sha256": "8977c6ca41debdd99a666b7b40110f55d6748e7391bbc73e1440487d4c5b4d59"
+    },
+    {
+      "path": "assets/shared/pieces/anqi/gen/final_anqi_ai3d_1.png",
+      "size": 6381612,
+      "sha256": "cb7360a657605f4a134f81b9f047fb1319894f88e1f981b3c98d2ecc33a13b1c"
+    },
+    {
+      "path": "assets/shared/pieces/anqi/gen/final_anqi_ai3d_2.png",
+      "size": 5428544,
+      "sha256": "cad69aafb8adcd9a583f0bec31f875783b03b9243fabef2a2d0e9c96b464f625"
+    },
+    {
+      "path": "assets/shared/pieces/anqi/gen/final_anqi_ai3d_albedo.png",
+      "size": 11240756,
+      "sha256": "54f267da6158828802ebdd306c69045c9d17ebded3e2833bb8c619ae130d98b2"
+    },
+    {
+      "path": "assets/shared/pieces/anqi/gen/input_white.png",
+      "size": 1801133,
+      "sha256": "ad30a7dbaf3ef2ec96c89f66f41fe2e8f669a362f842482500885525b1e1524b"
+    },
+    {
+      "path": "assets/shared/pieces/anqi/idle.png",
+      "size": 2442674,
+      "sha256": "ce883e091774bd8a040cc5947531ba81ce288b9efcdaa513572f0b19d560ca59"
+    },
+    {
+      "path": "assets/shared/pieces/biaoshi/gen/final_biaoshi_ai3d.glb",
+      "size": 28415244,
+      "sha256": "93ba776873266dedfad086aa2c800a0326a53d99b537d340223653657bed1fb3"
+    },
+    {
+      "path": "assets/shared/pieces/biaoshi/gen/final_biaoshi_ai3d_0.png",
+      "size": 14159924,
+      "sha256": "ad200596f26ed452cab69781270e50dc6c424ba00b478413cea63bcd1243ef28"
+    },
+    {
+      "path": "assets/shared/pieces/biaoshi/gen/final_biaoshi_ai3d_1.png",
+      "size": 7475284,
+      "sha256": "444fbf972bd4c5ca1be6e8b25f5c03269e90f181510f307cfc24f58c503f0506"
+    },
+    {
+      "path": "assets/shared/pieces/biaoshi/gen/final_biaoshi_ai3d_2.png",
+      "size": 5697792,
+      "sha256": "e0298cc42a04b0a9f0ebece31317a491ccf0ab18daa566edf4cbe66cd623f015"
+    },
+    {
+      "path": "assets/shared/pieces/biaoshi/gen/final_biaoshi_ai3d_albedo.png",
+      "size": 13135686,
+      "sha256": "62b0c3c67e948173e9c4d7a264fad7213dcc160c0ab0a6f7d3474b9ff7f6f2d3"
+    },
+    {
+      "path": "assets/shared/pieces/biaoshi/gen/input_white.png",
+      "size": 1725275,
+      "sha256": "4472e930968971ed99e96864d0cb7ee497b54bbf749a5cde29f9729b20de8018"
+    },
+    {
+      "path": "assets/shared/pieces/biaoshi/idle.png",
+      "size": 2554923,
+      "sha256": "ba800a12e941353574942edbbd9feaea03d398a2856f48909e37fd0da6c37530"
+    },
+    {
+      "path": "assets/shared/pieces/clay_alchemist/gen/final_clay_alchemist_ai3d.glb",
+      "size": 26954880,
+      "sha256": "7997b97a5ab6bc3048f1ad334246f91dddd1affb617fd7105c2b46e62192e6a3"
+    },
+    {
+      "path": "assets/shared/pieces/clay_alchemist/gen/final_clay_alchemist_ai3d_0.png",
+      "size": 13776492,
+      "sha256": "170587f36f99b1da37efdea3a695e3699b292a87d502688bf812e05d1b83c33e"
+    },
+    {
+      "path": "assets/shared/pieces/clay_alchemist/gen/final_clay_alchemist_ai3d_1.png",
+      "size": 7802356,
+      "sha256": "166514a12c8fad7b2cc0396d2aef05cd182962d3169eca9660c6a0dc25759b9c"
+    },
+    {
+      "path": "assets/shared/pieces/clay_alchemist/gen/final_clay_alchemist_ai3d_2.png",
+      "size": 4629684,
+      "sha256": "ffb9e5dd3197cfd1049ac724f3272ee46ea421e2c37d1ce0f52f4aef02051716"
+    },
+    {
+      "path": "assets/shared/pieces/clay_alchemist/gen/final_clay_alchemist_ai3d_albedo.png",
+      "size": 12784452,
+      "sha256": "3a66171e816927cfa99f15bcd35b05cf5fccef0259566ecbceebfca608fbf580"
+    },
+    {
+      "path": "assets/shared/pieces/clay_alchemist/gen/input_white.png",
+      "size": 489661,
+      "sha256": "9a2fbce4b63e792bbb7a642904c8a1d441269b5bc8f485e67a708737d7b07cbe"
+    },
+    {
+      "path": "assets/shared/pieces/clay_alchemist/idle.png",
+      "size": 728972,
+      "sha256": "73e312ebd7546dd642719252021eb9ccc5dbb324a62a853125b259b8cda1bc59"
+    },
+    {
+      "path": "assets/shared/pieces/clay_archer/gen/final_clay_archer_ai3d.glb",
+      "size": 25909968,
+      "sha256": "81c281de802727851fef048cb5c2618fdd824c00e46a1ca3e0c60d86e584f79f"
+    },
+    {
+      "path": "assets/shared/pieces/clay_archer/gen/final_clay_archer_ai3d_0.png",
+      "size": 13219172,
+      "sha256": "72612f6370073ff987febfa55dc9476e37dc0cf5cec94a7678c6c840e309a08e"
+    },
+    {
+      "path": "assets/shared/pieces/clay_archer/gen/final_clay_archer_ai3d_1.png",
+      "size": 7338416,
+      "sha256": "002977435e93e397491f74bed0b30f977a6861c9db530d0cd260d975bec915e6"
+    },
+    {
+      "path": "assets/shared/pieces/clay_archer/gen/final_clay_archer_ai3d_2.png",
+      "size": 4751364,
+      "sha256": "fce2f1aeae5965feb1f27cba31e842a585f89a337263d20ac26abd365c165427"
+    },
+    {
+      "path": "assets/shared/pieces/clay_archer/gen/final_clay_archer_ai3d_albedo.png",
+      "size": 12244832,
+      "sha256": "5baef9c0d0f962831ff9e38e20b7a16b8ac6db63242421ab903f026d3300f042"
+    },
+    {
+      "path": "assets/shared/pieces/clay_archer/gen/input_white.png",
+      "size": 493171,
+      "sha256": "fe41b0ce8dbc1ab75476341f239f039c2cfe024d2ef67c725feb6e4898de9c2d"
+    },
+    {
+      "path": "assets/shared/pieces/clay_archer/idle.png",
+      "size": 707635,
+      "sha256": "a9f7a2703c09f3ec001b3053ef454ed96f2e52c3c2d2993c17b7971e208bc7d3"
+    },
+    {
+      "path": "assets/shared/pieces/clay_assassin/gen/final_clay_assassin_ai3d.glb",
+      "size": 22673956,
+      "sha256": "af9e417b31dba8f8d5691dc3a580173f0a27605df4e00cb544213e0c0dca3ddd"
+    },
+    {
+      "path": "assets/shared/pieces/clay_assassin/gen/final_clay_assassin_ai3d_0.png",
+      "size": 13113120,
+      "sha256": "0a9ab5c4495f042b22d6ba74cbeadb72c7c7484585d2d514b9d79af8d9ac3f68"
+    },
+    {
+      "path": "assets/shared/pieces/clay_assassin/gen/final_clay_assassin_ai3d_1.png",
+      "size": 6890008,
+      "sha256": "e2e1e6e1201cc155164ee9660cc69993346a40c64d813b99954180a70728b1d2"
+    },
+    {
+      "path": "assets/shared/pieces/clay_assassin/gen/final_clay_assassin_ai3d_2.png",
+      "size": 2068208,
+      "sha256": "41438ec34ddb5f51c1bb62ef8b4926d99bd3054b8d5b3e8df4e06171e028164d"
+    },
+    {
+      "path": "assets/shared/pieces/clay_assassin/gen/final_clay_assassin_ai3d_albedo.png",
+      "size": 12209225,
+      "sha256": "ee24b01105f4aacc4fcb2733f15cdb8ef97871636a00d33531f36fe930283ff0"
+    },
+    {
+      "path": "assets/shared/pieces/clay_assassin/gen/input_white.png",
+      "size": 406234,
+      "sha256": "340dbe68aaf327b86b8f9053e42e19c15e25ea8950347c8772cf242a0e451d96"
+    },
+    {
+      "path": "assets/shared/pieces/clay_assassin/idle.png",
+      "size": 626475,
+      "sha256": "9b3ebcc6b27e331d156982503b73f37e06699a3b66db9f0b4af9cf3a89f1d979"
+    },
+    {
+      "path": "assets/shared/pieces/clay_bard/gen/final_clay_bard_ai3d.glb",
+      "size": 24860888,
+      "sha256": "6af609212bec6acb5bf38b2ab909423dd42771cd3ed55bd69c98fb7782a49a57"
+    },
+    {
+      "path": "assets/shared/pieces/clay_bard/gen/final_clay_bard_ai3d_0.png",
+      "size": 13002340,
+      "sha256": "70ac5fe41cddabffe2536f62a40a1383f2e353b68175cdf6268e82f9f9b79874"
+    },
+    {
+      "path": "assets/shared/pieces/clay_bard/gen/final_clay_bard_ai3d_1.png",
+      "size": 6666248,
+      "sha256": "1adfc9d05f2b2dc16173cb093552adeb5b1fbdc9de226f28ad40d6f39c50e17c"
+    },
+    {
+      "path": "assets/shared/pieces/clay_bard/gen/final_clay_bard_ai3d_2.png",
+      "size": 4137384,
+      "sha256": "b01a295b75cd5f4d7c669c7bd616a94a65bbdbe37657d3158965576f56497bd1"
+    },
+    {
+      "path": "assets/shared/pieces/clay_bard/gen/final_clay_bard_ai3d_albedo.png",
+      "size": 11997186,
+      "sha256": "64a984470b19bd571e318bd099b017904ca13d8f3b08578a2502cc0aa9f43340"
+    },
+    {
+      "path": "assets/shared/pieces/clay_bard/gen/input_white.png",
+      "size": 421663,
+      "sha256": "d7b8da01b37b52e7615971052919932b55fa437f7bb03550c81f27806d1b5851"
+    },
+    {
+      "path": "assets/shared/pieces/clay_bard/idle.png",
+      "size": 618950,
+      "sha256": "bcc4ae883e3b0f9197a2cfbb6500675bf4b0bf191cf2039dec62761c155bf707"
+    },
+    {
+      "path": "assets/shared/pieces/clay_dragoon/gen/final_clay_dragoon_ai3d.glb",
+      "size": 23642600,
+      "sha256": "f4f71994717e9ed942ea815d9cc9eb5a210c45e1bacfb00894baef7aced97580"
+    },
+    {
+      "path": "assets/shared/pieces/clay_dragoon/gen/final_clay_dragoon_ai3d_0.png",
+      "size": 13634024,
+      "sha256": "13fa13210eefd018bd0dd9c89be83617f6151215405286c779365dcb490462d9"
+    },
+    {
+      "path": "assets/shared/pieces/clay_dragoon/gen/final_clay_dragoon_ai3d_1.png",
+      "size": 6570196,
+      "sha256": "7e419f0126eb87f8e68b98959c97b3f90cf7615d42f3515b593f75412af97af2"
+    },
+    {
+      "path": "assets/shared/pieces/clay_dragoon/gen/final_clay_dragoon_ai3d_2.png",
+      "size": 2637460,
+      "sha256": "bf083851a3d459ad34f73278d5d61041ca75ad586fcd469ccd56439f8f31c8f9"
+    },
+    {
+      "path": "assets/shared/pieces/clay_dragoon/gen/final_clay_dragoon_ai3d_albedo.png",
+      "size": 12666666,
+      "sha256": "bc1d9c0c034fba7f7084f5fc61f21d18cb0c53a88a7fe935d8968ec3735ee14a"
+    },
+    {
+      "path": "assets/shared/pieces/clay_dragoon/gen/input_white.png",
+      "size": 406507,
+      "sha256": "4a02402911e672fd2ad6b630bcb7d20f2fc1749158ad0a1dc6006fe12622aa40"
+    },
+    {
+      "path": "assets/shared/pieces/clay_dragoon/idle.png",
+      "size": 589244,
+      "sha256": "93291cd4217bd7d48dc12f30bdb43bd24d81015242537d51402e6c6078e0bc41"
+    },
+    {
+      "path": "assets/shared/pieces/clay_guard/gen/final_clay_guard_ai3d.glb",
+      "size": 26725800,
+      "sha256": "2ef13f0e39498c5c5a885b8f2dac1916bbb0cd4a0351cf73bbee3fe69b95c320"
+    },
+    {
+      "path": "assets/shared/pieces/clay_guard/gen/final_clay_guard_ai3d_0.png",
+      "size": 13838040,
+      "sha256": "24920339406c1f407ec8cf7aace87150332c903b96be3d6b3f23de8a89ab2aac"
+    },
+    {
+      "path": "assets/shared/pieces/clay_guard/gen/final_clay_guard_ai3d_1.png",
+      "size": 6755880,
+      "sha256": "56cfc7e14c6a76355b11f467c23d03de4340f914e4e7475301d2d6f355a57bd2"
+    },
+    {
+      "path": "assets/shared/pieces/clay_guard/gen/final_clay_guard_ai3d_2.png",
+      "size": 5326744,
+      "sha256": "9c7c3dfe5a8eeb61809d8298e26bb76ed24dda242def021ca000c3927592a1c2"
+    },
+    {
+      "path": "assets/shared/pieces/clay_guard/gen/final_clay_guard_ai3d_albedo.png",
+      "size": 12860853,
+      "sha256": "d996ac6cbada2d6654e122595575fd214f758f886f1f576878e08d3de95a82f3"
+    },
+    {
+      "path": "assets/shared/pieces/clay_guard/gen/input_white.png",
+      "size": 424423,
+      "sha256": "332e5713ce4d34dd3e517cd380c54c5bcb1226554643fadac0d5bbf8ba166361"
+    },
+    {
+      "path": "assets/shared/pieces/clay_guard/idle.png",
+      "size": 603431,
+      "sha256": "7c21beefd05d21e9bb846f4a149646743b1b37a66ad3cf6d8a97310ff1a7d4aa"
+    },
+    {
+      "path": "assets/shared/pieces/clay_king/gen/final_clay_king_ai3d.glb",
+      "size": 23570548,
+      "sha256": "660d9dabfe286c0042edd0a53357a2a2b126094d3f90e9f05f8edfd70039fad9"
+    },
+    {
+      "path": "assets/shared/pieces/clay_king/gen/final_clay_king_ai3d_0.png",
+      "size": 12753076,
+      "sha256": "7f01c1fd7d24cfd7d67a0f5b093e919c8af648b18229dad52fcb8ba91a5d234e"
+    },
+    {
+      "path": "assets/shared/pieces/clay_king/gen/final_clay_king_ai3d_1.png",
+      "size": 6792728,
+      "sha256": "ab67eaad08fe117eb45d71559eecb3bb72bb4269edf76736c6fdbb8a4fd11ddf"
+    },
+    {
+      "path": "assets/shared/pieces/clay_king/gen/final_clay_king_ai3d_2.png",
+      "size": 3369472,
+      "sha256": "f126d1e0cef2023321b15976bc9e8265a0c4048023268cc866383b5aadbdafcd"
+    },
+    {
+      "path": "assets/shared/pieces/clay_king/gen/final_clay_king_ai3d_albedo.png",
+      "size": 11740754,
+      "sha256": "65e0749bcc5c4ddf0d1cde9e4ff24172f335142eb79238157803f65890502093"
+    },
+    {
+      "path": "assets/shared/pieces/clay_king/gen/input_white.png",
+      "size": 459741,
+      "sha256": "2aee4e47ab5341445c46f0cd8cf3af04cde8aa027127ad2b4baafd6ecb2dec57"
+    },
+    {
+      "path": "assets/shared/pieces/clay_king/idle.png",
+      "size": 629607,
+      "sha256": "5cb2c850306cd877d47753948ce182ced63fcee5e154024947c6cba1b37a84b7"
+    },
+    {
+      "path": "assets/shared/pieces/clay_knight/gen/final_clay_knight_hy3d.glb",
+      "size": 25027436,
+      "sha256": "6a9910170886d0c334fdab3b98a722b8d4553f93718274079fb5cedc88b7d9cf"
+    },
+    {
+      "path": "assets/shared/pieces/clay_knight/gen/final_clay_knight_hy3d_0.png",
+      "size": 12587028,
+      "sha256": "d47f5924c000f9f0328146d3841bef7090774051ef97be1eb36ff2d1046d8d9b"
+    },
+    {
+      "path": "assets/shared/pieces/clay_knight/gen/final_clay_knight_hy3d_1.png",
+      "size": 7805872,
+      "sha256": "be84edc107f6e64579600770f9ea06589e5f6dfaabc78afe37603895bf7f6abb"
+    },
+    {
+      "path": "assets/shared/pieces/clay_knight/gen/final_clay_knight_hy3d_2.png",
+      "size": 3644452,
+      "sha256": "66377e1f72193da85f7672a57239559430d2bd1d4b75221084400e3a820e7976"
+    },
+    {
+      "path": "assets/shared/pieces/clay_knight/gen/final_clay_knight_hy3d_albedo.png",
+      "size": 11630720,
+      "sha256": "bae81c6a97f23b7c40f424b61e90173607aca6ade444efda57e7ce6549247b21"
+    },
+    {
+      "path": "assets/shared/pieces/clay_knight/gen/input_white.png",
+      "size": 353872,
+      "sha256": "07a1086da338a3abe8939fb3e1fffbd0160678d71007842f8b937cbc538724e7"
+    },
+    {
+      "path": "assets/shared/pieces/clay_knight/idle.png",
+      "size": 536251,
+      "sha256": "17033ba6082eb2d53c57ec13940479901001ca9eccc1debf069ebfbdcd24a00e"
+    },
+    {
+      "path": "assets/shared/pieces/clay_mage/gen/final_clay_mage_ai3d.glb",
+      "size": 28753824,
+      "sha256": "de96528f741aa1fa4d6bfbfac20d57b7eae842c562209874e76154d9046ae3b8"
+    },
+    {
+      "path": "assets/shared/pieces/clay_mage/gen/final_clay_mage_ai3d_0.png",
+      "size": 13633796,
+      "sha256": "444ab33834828d7f2269b5dd0b48076e419d0e474d67e3d484bcfaf6f8ab8619"
+    },
+    {
+      "path": "assets/shared/pieces/clay_mage/gen/final_clay_mage_ai3d_1.png",
+      "size": 8390344,
+      "sha256": "7a45757fe99ea22a33a96f6f7fc96895c713b96116f1d4a38bf52cfa3e10ef16"
+    },
+    {
+      "path": "assets/shared/pieces/clay_mage/gen/final_clay_mage_ai3d_2.png",
+      "size": 6047092,
+      "sha256": "4b4880b43ebfa5bca9e7117061818dc4c83e4269f63d84988caf65621dc6699f"
+    },
+    {
+      "path": "assets/shared/pieces/clay_mage/gen/final_clay_mage_ai3d_albedo.png",
+      "size": 12631264,
+      "sha256": "691054a55ed2c6803dd6009e2a30c4dfdea1ee40db8ec31fedc77ffdf44121b5"
+    },
+    {
+      "path": "assets/shared/pieces/clay_mage/gen/input_white.png",
+      "size": 576484,
+      "sha256": "392f75291c10e9a7ff3373e68b86d84e2d7a91364424d8366e4043348a7f2c68"
+    },
+    {
+      "path": "assets/shared/pieces/clay_mage/idle.png",
+      "size": 898570,
+      "sha256": "0d997b0dc9797d027441a9f573d05512d0858556e0ec361e58399e8d1bba8ea1"
+    },
+    {
+      "path": "assets/shared/pieces/clay_mech/gen/final_clay_mech_ai3d.glb",
+      "size": 25796948,
+      "sha256": "6bd710e72f3a9c000465ff1d1cd116c4dd795a9b79c0e53c203c33fab9bd0645"
+    },
+    {
+      "path": "assets/shared/pieces/clay_mech/gen/final_clay_mech_ai3d_0.png",
+      "size": 15210160,
+      "sha256": "683e115d78ca36e489ed41ebd5a747f219fe5566cfb6c9c5c36debab20cff115"
+    },
+    {
+      "path": "assets/shared/pieces/clay_mech/gen/final_clay_mech_ai3d_1.png",
+      "size": 8831040,
+      "sha256": "d696ab39dd3c94f4b2033eee37dcbac13aba83c90494a962ccb80b133175949f"
+    },
+    {
+      "path": "assets/shared/pieces/clay_mech/gen/final_clay_mech_ai3d_2.png",
+      "size": 1193708,
+      "sha256": "bbc5ef6ce9996af32b8bab9e8f1205266ab84881cbd4b5f7969f5dc07d0a2018"
+    },
+    {
+      "path": "assets/shared/pieces/clay_mech/gen/final_clay_mech_ai3d_albedo.png",
+      "size": 14157609,
+      "sha256": "04f7d352aac2f35a6542a807b021e874fcad321039d0b95c7399a0cd62410471"
+    },
+    {
+      "path": "assets/shared/pieces/clay_mech/gen/input_white.png",
+      "size": 382581,
+      "sha256": "8ca11857f73e171c2c81f68580d38d0a44f01c9abd2edb24f3cb62f5c0110391"
+    },
+    {
+      "path": "assets/shared/pieces/clay_mech/idle.png",
+      "size": 564611,
+      "sha256": "857177f8cae992cadef79cae5960e1e3a1703ec22670013ff305ace741e95e06"
+    },
+    {
+      "path": "assets/shared/pieces/clay_ninja/gen/final_clay_ninja_ai3d.glb",
+      "size": 23578568,
+      "sha256": "59ffb14fe8a23c36b1e6a89d74211476294deba8ac7119e2c4cdde4a4ad44af8"
+    },
+    {
+      "path": "assets/shared/pieces/clay_ninja/gen/final_clay_ninja_ai3d_0.png",
+      "size": 13055152,
+      "sha256": "3d305014f120f8b42d203c0ef8f799c3215267693efb02a9a58797f607aeb998"
+    },
+    {
+      "path": "assets/shared/pieces/clay_ninja/gen/final_clay_ninja_ai3d_1.png",
+      "size": 6190740,
+      "sha256": "1f172f299d182ffc6e6d87a901b2662f01881cec23640a96f716bbf8ad4cb07c"
+    },
+    {
+      "path": "assets/shared/pieces/clay_ninja/gen/final_clay_ninja_ai3d_2.png",
+      "size": 3295332,
+      "sha256": "1271a4dc4f31edfd9b2469191de3b36594baf060932ecfff5a231d20c691db0f"
+    },
+    {
+      "path": "assets/shared/pieces/clay_ninja/gen/final_clay_ninja_ai3d_albedo.png",
+      "size": 12034123,
+      "sha256": "4d562279e374e0c25b1ab3e7da97a883aaaac3aedd9ddcdfd6db056f10c6544e"
+    },
+    {
+      "path": "assets/shared/pieces/clay_ninja/gen/input_white.png",
+      "size": 308736,
+      "sha256": "efd2f0e5c8413d2b5faff459253ddbd7a60aae8c3f815306f5df0faba6bc3b86"
+    },
+    {
+      "path": "assets/shared/pieces/clay_ninja/idle.png",
+      "size": 457161,
+      "sha256": "c758d7185db40aba67557a0d8b28acaa8ebbefe8678ee8ac15333a4775d91956"
+    },
+    {
+      "path": "assets/shared/pieces/clay_valkyrie/gen/final_clay_valkyrie_ai3d.glb",
+      "size": 21431356,
+      "sha256": "4f68f0c8cdddb940d8cd429eab5329a95fde0910bb3128a930ef67807519a734"
+    },
+    {
+      "path": "assets/shared/pieces/clay_valkyrie/gen/final_clay_valkyrie_ai3d_0.png",
+      "size": 11275368,
+      "sha256": "00214a79e74a96311a4cabc62a6acb5decc5671d81db14618bec04e204e211ec"
+    },
+    {
+      "path": "assets/shared/pieces/clay_valkyrie/gen/final_clay_valkyrie_ai3d_1.png",
+      "size": 5238444,
+      "sha256": "121304453340fbb50e93fade2391c71391604034c777c79e5647c8182850cd10"
+    },
+    {
+      "path": "assets/shared/pieces/clay_valkyrie/gen/final_clay_valkyrie_ai3d_2.png",
+      "size": 4194084,
+      "sha256": "75320fca422c5ec800c8cd9d2f1e06a552a1dc0aac0d3e5e4a8ecbfa8c8eab0f"
+    },
+    {
+      "path": "assets/shared/pieces/clay_valkyrie/gen/final_clay_valkyrie_ai3d_albedo.png",
+      "size": 10523384,
+      "sha256": "06c80f14753afa4fb8da91e3d8507c9164587756d3f50c2261e91491e09cb5a3"
+    },
+    {
+      "path": "assets/shared/pieces/clay_valkyrie/gen/input_white.png",
+      "size": 490322,
+      "sha256": "3d1231a4a9792c4335bfa6d825e0d7d3464a923c1848335ea970574e467307c1"
+    },
+    {
+      "path": "assets/shared/pieces/clay_valkyrie/idle.png",
+      "size": 714302,
+      "sha256": "070bcb1ab0107b1ed6f22d14c2d4014affe02509138c5aca871f599a9cd3a38e"
+    },
+    {
+      "path": "assets/shared/pieces/danshi/gen/final_danshi_ai3d.glb",
+      "size": 26354136,
+      "sha256": "533086b577db0a219e4ae7dba50d20b1434ceab56f3925a50f2658c455efaa8d"
+    },
+    {
+      "path": "assets/shared/pieces/danshi/gen/final_danshi_ai3d_0.png",
+      "size": 13925460,
+      "sha256": "228478079a8934104c574dd3908d122a71049f717245552578f57e08cbf438da"
+    },
+    {
+      "path": "assets/shared/pieces/danshi/gen/final_danshi_ai3d_1.png",
+      "size": 8569544,
+      "sha256": "c4d1bfe1e022a06ddf438d6e983eee68f98ffe05f5a6a979b0a0b3652c39d180"
+    },
+    {
+      "path": "assets/shared/pieces/danshi/gen/final_danshi_ai3d_2.png",
+      "size": 3380804,
+      "sha256": "2205d6c209e35424e9d2dd8b3a384993ffb656cdf907d77c85f65f5a8121efe0"
+    },
+    {
+      "path": "assets/shared/pieces/danshi/gen/final_danshi_ai3d_albedo.png",
+      "size": 13019119,
+      "sha256": "6a42ded2940cdc9edee4b6916c700122c64f9a1acaab26f9c40d126729d219de"
+    },
+    {
+      "path": "assets/shared/pieces/danshi/gen/input_white.png",
+      "size": 1357993,
+      "sha256": "964f3e3501e74aee048e4977a5f9d794fd0c35f9a8cd32e73b51f732134498ca"
+    },
+    {
+      "path": "assets/shared/pieces/danshi/idle.png",
+      "size": 1898174,
+      "sha256": "64d88d049fd5aba3b36abe5dad4b6e08e8b41ebf47b2e358008bf0d1cb376186"
+    },
+    {
+      "path": "assets/shared/pieces/daoshi/gen/final_daoshi_ai3d.glb",
+      "size": 25673188,
+      "sha256": "7b66b32eec784b50f491020c5e10965b7ce63e0b4ee3932b84f3da55f7899714"
+    },
+    {
+      "path": "assets/shared/pieces/daoshi/gen/final_daoshi_ai3d_0.png",
+      "size": 12277864,
+      "sha256": "7c2dae4f904e225bee4c3901db1d27ffac7e9008128e5d9f7d9add0d28aced19"
+    },
+    {
+      "path": "assets/shared/pieces/daoshi/gen/final_daoshi_ai3d_1.png",
+      "size": 5867868,
+      "sha256": "e6fc377b3879a507509aa3c5ca511d646493eae0ed166bde77634f37c344b790"
+    },
+    {
+      "path": "assets/shared/pieces/daoshi/gen/final_daoshi_ai3d_2.png",
+      "size": 6484644,
+      "sha256": "7ceb9b0ab82d91ddf893d69dcc0dcb954dec278df94e5b16770277221c336b7c"
+    },
+    {
+      "path": "assets/shared/pieces/daoshi/gen/final_daoshi_ai3d_albedo.png",
+      "size": 9966888,
+      "sha256": "154dd4ee0c15b4caaa6fbb9a5bdd21c28d7ef173f82cb417c37a25efe46e41ae"
+    },
+    {
+      "path": "assets/shared/pieces/daoshi/idle.png",
+      "size": 2022903,
+      "sha256": "74cf6be8151a847d1461ac18d82c0dd21e2b63d24c7390cceae1512e3f497f20"
+    },
+    {
+      "path": "assets/shared/pieces/diwang/gen/final_diwang_ai3d.glb",
+      "size": 32608500,
+      "sha256": "6bce159f71ec4c949d8e2998af3fffc715c9af488d5a1ba795604781aa83aa69"
+    },
+    {
+      "path": "assets/shared/pieces/diwang/gen/final_diwang_ai3d_0.png",
+      "size": 13953272,
+      "sha256": "34af0abf5aa9d9506cdef1555c4d2e9d981db8fbe9cc4d8909efb99109aef153"
+    },
+    {
+      "path": "assets/shared/pieces/diwang/gen/final_diwang_ai3d_1.png",
+      "size": 6887972,
+      "sha256": "566db5c17854eac779f1ed329e4aef7f42f3bd152aabee02493efdb04eab536e"
+    },
+    {
+      "path": "assets/shared/pieces/diwang/gen/final_diwang_ai3d_2.png",
+      "size": 10632212,
+      "sha256": "bdc733eba1dfe06ad9bf86f4a8603b9607edc338ef79c24dfb88be48a74d27dd"
+    },
+    {
+      "path": "assets/shared/pieces/diwang/gen/final_diwang_ai3d_albedo.png",
+      "size": 13953272,
+      "sha256": "34af0abf5aa9d9506cdef1555c4d2e9d981db8fbe9cc4d8909efb99109aef153"
+    },
+    {
+      "path": "assets/shared/pieces/diwang/idle.png",
+      "size": 2974455,
+      "sha256": "ca2e1eb6c8df02d963ce02b010f588c1352c318e70ac5b8d4bd1d11a595a23e5"
+    },
+    {
+      "path": "assets/shared/pieces/gongshou/gen/final_gongshou_ai3d.glb",
+      "size": 22646768,
+      "sha256": "cf771505297b95615260df3d832f2743dba793e4b47deec9edc0e5f05551e9cb"
+    },
+    {
+      "path": "assets/shared/pieces/gongshou/gen/final_gongshou_ai3d_0.png",
+      "size": 12598524,
+      "sha256": "4aa01ddb089e794169b942ecacff056726b0a6c1999024ed2d822d7530154814"
+    },
+    {
+      "path": "assets/shared/pieces/gongshou/gen/final_gongshou_ai3d_1.png",
+      "size": 5800952,
+      "sha256": "f4921720fd7841ef06d812428baa57e7172b123e7b52ea665cf8312b6b031ddd"
+    },
+    {
+      "path": "assets/shared/pieces/gongshou/gen/final_gongshou_ai3d_2.png",
+      "size": 3138736,
+      "sha256": "82d21ed0b2a95aa018331a60000cd72b6c8a14ece3edc7f5739fa8e7ba672e33"
+    },
+    {
+      "path": "assets/shared/pieces/gongshou/gen/final_gongshou_ai3d_albedo.png",
+      "size": 11620363,
+      "sha256": "08bae01c6d06a1e1045bb47fe784ced09a6b3918b09386fcc07f59aea794cba2"
+    },
+    {
+      "path": "assets/shared/pieces/gongshou/gen/input_white.png",
+      "size": 1467746,
+      "sha256": "91e01125ba329b36149893a2dc348dabe247164a57a11d51d1e4eaac3ecefbd7"
+    },
+    {
+      "path": "assets/shared/pieces/gongshou/idle.png",
+      "size": 2115064,
+      "sha256": "c5d919de802223954953285986826eac0a5d7779bdd100032536b5d618d7e71a"
+    },
+    {
+      "path": "assets/shared/pieces/jiguan/gen/final_jiguan_0.png",
+      "size": 3437200,
+      "sha256": "797b0139df1f6c5da2dbfcf88f74e076cea3e56775cf2d81077f5a6c1e8b236a"
+    },
+    {
+      "path": "assets/shared/pieces/jiguan/gen/final_jiguan_ai3d.glb",
+      "size": 21423248,
+      "sha256": "4116fe43cbbef0a70ef303daafd3bc57ff499cd975a1e079f9bdd59e604cd711"
+    },
+    {
+      "path": "assets/shared/pieces/jiguan/gen/final_jiguan_ai3d_0.png",
+      "size": 10131308,
+      "sha256": "e89dc13039818f282862f13c3dc7cd10e4823b0979a13f33de849bb1090b47a8"
+    },
+    {
+      "path": "assets/shared/pieces/jiguan/gen/final_jiguan_ai3d_1.png",
+      "size": 8912260,
+      "sha256": "fe76e0d7a8ed6f0b63a83371a2585cd1684bcefe03bf9ba2e47c0446e555acab"
+    },
+    {
+      "path": "assets/shared/pieces/jiguan/gen/final_jiguan_ai3d_2.png",
+      "size": 821112,
+      "sha256": "9ba60481185069ed6d1204cac1d32fb438077c756eadcd4cc0c4e704e077b3ad"
+    },
+    {
+      "path": "assets/shared/pieces/jiguan/gen/final_jiguan_ai3d_albedo.png",
+      "size": 10363659,
+      "sha256": "36be12d997decbca989c42124c13dea6b3a7d51a234bea6b1e4f61dd81d21e5d"
+    },
+    {
+      "path": "assets/shared/pieces/jiguan/gen/input_white.png",
+      "size": 1866968,
+      "sha256": "4858143b6b8df1a7fe2285439fe4ca158dfaa61f579f5e25dbedc05ee8bacc52"
+    },
+    {
+      "path": "assets/shared/pieces/jiguan/idle.png",
+      "size": 2461144,
+      "sha256": "1c5f34852aa79571effbae0283e386befd5afb5449306418deee63de43872baf"
+    },
+    {
+      "path": "assets/shared/pieces/nvjiang/gen/final_nvjiang_ai3d.glb",
+      "size": 27513572,
+      "sha256": "b7d73aa3053b5d7944f3e7a40b4016b2cf109a49ca317fb752557539a6e305ce"
+    },
+    {
+      "path": "assets/shared/pieces/nvjiang/gen/final_nvjiang_ai3d_0.png",
+      "size": 15555432,
+      "sha256": "4d5d9152b0321108b9e8c9fc27678505cdab7801944c49cac321ee8674e162d3"
+    },
+    {
+      "path": "assets/shared/pieces/nvjiang/gen/final_nvjiang_ai3d_1.png",
+      "size": 9573156,
+      "sha256": "5a4630f23df4110f6d2fd1b358f7958ddb27677dd366db6aa9eacb530d5a7bde"
+    },
+    {
+      "path": "assets/shared/pieces/nvjiang/gen/final_nvjiang_ai3d_2.png",
+      "size": 1788804,
+      "sha256": "40bbd0583b41661c71f96046b187b800087cc38ec8ef3610dc0ff5d0c685ce4f"
+    },
+    {
+      "path": "assets/shared/pieces/nvjiang/gen/final_nvjiang_ai3d_albedo.png",
+      "size": 14754867,
+      "sha256": "c93407c5cf4c3f3328e8b200e1d5bdcb0edb7e79d8cc18d011b00d1a76d9c3ac"
+    },
+    {
+      "path": "assets/shared/pieces/nvjiang/gen/input_white.png",
+      "size": 1346591,
+      "sha256": "39c6640bad2e04ebc12c1718acda5f233e02e57726a487d7714b150f721eaf47"
+    },
+    {
+      "path": "assets/shared/pieces/nvjiang/idle.png",
+      "size": 2021537,
+      "sha256": "ac13b155aa8af2b914301fecd409e3e0e8d88202493bd459c1f4c5d3f505fb1b"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/attack.png",
+      "size": 1497810,
+      "sha256": "51b75c961e8eff3239358593f05bc4e692cf4d51ca39460cf5ed3e6cb51c25b5"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/frames.png",
+      "size": 813379,
+      "sha256": "60b8821d739245d9ae6f2113896e0fbb19591de4ffe9ecb3610588b3c5c99dc7"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/bake_axis_0.png",
+      "size": 1021540,
+      "sha256": "b8de568c25a50b51bedadcd52a51bccfbb0d25a4b3029b39cc93bd7c1316dd60"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/bake_cyl_0.png",
+      "size": 1242076,
+      "sha256": "5417427a4b39cb009176567990a04ae02bc88e420043bb932fdb70a159952542"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/bake_flip_0.png",
+      "size": 1027932,
+      "sha256": "8daa0aae2a9cf04479d2023e80879afa45f7023c73dadacd212f217164714482"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/bake_test_0.png",
+      "size": 1026768,
+      "sha256": "25dd0ee1104f4e9b5a7a4f43ccc268f13ef6fb645c91fea5a9c0255991ee4867"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/bake_v2_0.png",
+      "size": 1115684,
+      "sha256": "2544262c09aa09f50b8c116be3412477608935ef07f4320b55307fa99128a5d3"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/bake_v3_0.png",
+      "size": 1987464,
+      "sha256": "3a2912bd4a09e54fc3af66ce9b98e1dbb99af3d65697722572289e14c6c1832c"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/bake_v4_0.png",
+      "size": 3286580,
+      "sha256": "78b4b30781edbca9741ab048ed66407c39344f5dff2479c9abcbad03d934f487"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/bake_v5_0.png",
+      "size": 1660612,
+      "sha256": "5b2ee98875ae35e9e3d123d8a991ddbe16b524c8a709d8553e42549fb3451854"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/final_swordsman_0.png",
+      "size": 2867624,
+      "sha256": "fd639da8764cd12b4e78dcf8b873dd2ebea2f6a708c456b93682b2011ed43ea7"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/final_swordsman_albedo.png",
+      "size": 2867555,
+      "sha256": "9925c9357d0013bddc122d70e30e8dbcc95bcf4cbd5c0300829fb4a82a2d430d"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/final_swordsman_fix8_0.png",
+      "size": 2867556,
+      "sha256": "34d6decde6e85b3c54d794caae55f72749903c311d51b02a974e306369a948e4"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/final_swordsman_fix8_albedo.png",
+      "size": 2867555,
+      "sha256": "9925c9357d0013bddc122d70e30e8dbcc95bcf4cbd5c0300829fb4a82a2d430d"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/final_swordsman_hy3d.glb",
+      "size": 19049940,
+      "sha256": "3d29f2041523d2bfaebb27450e3e8b0223eae1a2a886b982308a79ae7b7b0f1d"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/final_swordsman_hy3d_0.png",
+      "size": 8457380,
+      "sha256": "c999d3578a4fbddefc435b1302be8040495c1986567042642085067ce5564530"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/final_swordsman_hy3d_1.png",
+      "size": 4013676,
+      "sha256": "de4637bb61c82c7081089e46a7e5b3cc52882b5cfb646e1b34f8254a50ed5730"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/final_swordsman_hy3d_2.png",
+      "size": 5518008,
+      "sha256": "04cd16e76b84c10fa16df838b234524a766945d406fe4f5482107183cd322a5f"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/final_swordsman_hy3d_albedo.png",
+      "size": 7958628,
+      "sha256": "50f051c40d295a03c185c628f6029d818507df73af6ccf1d69b14a6f59ca0db0"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/idle_proj.png",
+      "size": 1540219,
+      "sha256": "64d22aa46e2f25d802108f10298346cd7af725d69d25ceb69f2abcabe9406812"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/input_white.png",
+      "size": 1820116,
+      "sha256": "68605ee52fdd155e2b24bd7313e8ab1aa818220fd816591fd87279c11fb14ffe"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/gen/triposr_tex_0.png",
+      "size": 2633080,
+      "sha256": "1f62267a154ec83518bedc741642268bea0d48db55e902ad06ede19f168b802f"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/hit.png",
+      "size": 1495356,
+      "sha256": "d61eca529130f1d0dd28a18bec2c3a5192ef8caa2389d9620aae0c1aeebd8d2a"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/idle.png",
+      "size": 2648404,
+      "sha256": "77937d3775adaffec2f29e331033e4ef40961df80a0ea23639c44fb02bb96e6d"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/on_board.png",
+      "size": 1939024,
+      "sha256": "da1051fcb384a08c38e8a9d505ec2365c4fe25426d87c4066f95a678814fe6e8"
+    },
+    {
+      "path": "assets/shared/pieces/swordsman/win.png",
+      "size": 1568007,
+      "sha256": "dcbc14105ccb6f02d1b46ccd6b778b069355b578eca99399e7f16291ac5840db"
+    },
+    {
+      "path": "assets/shared/pieces/yingwei/gen/final_yingwei_ai3d.glb",
+      "size": 24087752,
+      "sha256": "6dd0c1dbecf7a4ee652b43198302d37a002fd867a610408f292b8f692b730390"
+    },
+    {
+      "path": "assets/shared/pieces/yingwei/gen/final_yingwei_ai3d_0.png",
+      "size": 12422936,
+      "sha256": "8a44b05e9b98d2a5a8ca44c708b4201f421e778c60086fc31918e31cfa093637"
+    },
+    {
+      "path": "assets/shared/pieces/yingwei/gen/final_yingwei_ai3d_1.png",
+      "size": 7399608,
+      "sha256": "79daecd7db2e8a71bb3571d97ffe565b941c9668fab75dbd878756e522f84d26"
+    },
+    {
+      "path": "assets/shared/pieces/yingwei/gen/final_yingwei_ai3d_2.png",
+      "size": 3716916,
+      "sha256": "e3e99c1df8993519e350c389e79d922f0df00fe662ccff0ba664c202ff8b6817"
+    },
+    {
+      "path": "assets/shared/pieces/yingwei/gen/final_yingwei_ai3d_albedo.png",
+      "size": 11677426,
+      "sha256": "1a284efbae2344cbbdd70c707690cd698f49c42e0f2340289d6d2b8e920d368c"
+    },
+    {
+      "path": "assets/shared/pieces/yingwei/gen/input_white.png",
+      "size": 1367057,
+      "sha256": "1894f557cc8825caf01d266f4221452265e9c2ae56f85bb8e0f6c8fefca281d0"
+    },
+    {
+      "path": "assets/shared/pieces/yingwei/idle.png",
+      "size": 1900464,
+      "sha256": "041b97983ff41a0295abd1813d36c3fc7c847b23015a9c142c117d46c0c0f8fb"
+    },
+    {
+      "path": "assets/shared/pieces/yueshi/gen/final_yueshi_ai3d.glb",
+      "size": 22132892,
+      "sha256": "782cd21a711c6b75d167b3e29bcf63005e2ab4524a141bc7e2d4aa1ee0c73fb8"
+    },
+    {
+      "path": "assets/shared/pieces/yueshi/gen/final_yueshi_ai3d_0.png",
+      "size": 13280264,
+      "sha256": "3b8e3971e847b233cd8fb60979f6e52eaa26a90f97ed8e0602b200aa5544a816"
+    },
+    {
+      "path": "assets/shared/pieces/yueshi/gen/final_yueshi_ai3d_1.png",
+      "size": 5697316,
+      "sha256": "badcfba507706fe96442e1819cd519cec64153c796b7791313c8f8eed40ace84"
+    },
+    {
+      "path": "assets/shared/pieces/yueshi/gen/final_yueshi_ai3d_2.png",
+      "size": 2432936,
+      "sha256": "cefa9e37bb0a76b85ea4e3c7998cb84cb674c1c203a887487eefd49304d79979"
+    },
+    {
+      "path": "assets/shared/pieces/yueshi/gen/final_yueshi_ai3d_albedo.png",
+      "size": 12253141,
+      "sha256": "a92c21e2a910643dadb1bf55642ecf4a1af5334bfc75d53297c35fc9a98eebae"
+    },
+    {
+      "path": "assets/shared/pieces/yueshi/gen/input_white.png",
+      "size": 1631948,
+      "sha256": "68bdd82872900071243dc25bdaee1bb4e5151f33bf98fe1ee2c985c2ca077082"
+    },
+    {
+      "path": "assets/shared/pieces/yueshi/idle.png",
+      "size": 2283087,
+      "sha256": "0d853494c4353c45cdf92cff59cc8156e6f3a87c0a2b144739ccd079c92ab7f2"
+    },
+    {
+      "path": "assets/shared/pieces/yulong/gen/final_yulong_ai3d.glb",
+      "size": 27137368,
+      "sha256": "fb42b180d735dad859dee6ac7c74237159c064e50b3d2acf7f3f79becf82315f"
+    },
+    {
+      "path": "assets/shared/pieces/yulong/gen/final_yulong_ai3d_0.png",
+      "size": 14887360,
+      "sha256": "48523839268321579cf39496a5a8bda8129a1dac9ab12f908aa8fd48c13f5711"
+    },
+    {
+      "path": "assets/shared/pieces/yulong/gen/final_yulong_ai3d_1.png",
+      "size": 8157076,
+      "sha256": "57c3383501ac83cfb64c7b92f3e32ce4025e2c21a1a2b92152022a72e2636922"
+    },
+    {
+      "path": "assets/shared/pieces/yulong/gen/final_yulong_ai3d_2.png",
+      "size": 3533708,
+      "sha256": "d9546d3b1d14b13bff9544c130939d31363db0fd95b85944c0e0d555ea348333"
+    },
+    {
+      "path": "assets/shared/pieces/yulong/gen/final_yulong_ai3d_albedo.png",
+      "size": 13981968,
+      "sha256": "62000b7f767048d145a95de8a1e3d6a253e2be81c1c770ecc0631d67e6482d16"
+    },
+    {
+      "path": "assets/shared/pieces/yulong/gen/input_white.png",
+      "size": 1707165,
+      "sha256": "358cc8a00dc5999daab833aa5679d69dfefbcbd06a252791e2461bd04fe78684"
+    },
+    {
+      "path": "assets/shared/pieces/yulong/idle.png",
+      "size": 2404482,
+      "sha256": "8f7d7a5719bdcc45104be7bdda5738d905d9f66f84cdd885a04985843d0749d0"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_anqi_ai3d_albedo.png",
+      "size": 3959167,
+      "sha256": "bb7af9aa2eb9f374e43f04c9b688b845e52d51f05fbc9f95a6818ed7763843d4"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_biaoshi_ai3d_albedo.png",
+      "size": 4588213,
+      "sha256": "b7134afb3a1d031b648fa427887a3f7c84a6ab8bfe1cb5b7dcdca1ff5285e616"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_clay_alchemist_ai3d_albedo.png",
+      "size": 4463439,
+      "sha256": "0812c672ca3e6de26880724f62c29f939d1a5bfe90bfc1ff96c829964d64a6ae"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_clay_archer_ai3d_albedo.png",
+      "size": 4312719,
+      "sha256": "49e931f9f4a277408252840793953d427ba098b9ad4c3397d367bb6d4244e5cd"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_clay_assassin_ai3d_albedo.png",
+      "size": 4225779,
+      "sha256": "7853a0f71c6e3738f6e4155519ae4490e2bc6345f91992edcd4961ae6a31f08f"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_clay_bard_ai3d_albedo.png",
+      "size": 4110054,
+      "sha256": "77cdf00e0aec858a513d6e972f177ddf3c3154d8e06c183c21a78b7fb5067e08"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_clay_dragoon_ai3d_albedo.png",
+      "size": 4478527,
+      "sha256": "18bc54030e29bd77ab560b2d3c532d0123d9d77ac3e84d4d2593c07035bd322a"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_clay_guard_ai3d_albedo.png",
+      "size": 4300171,
+      "sha256": "3628603df5983a6a88e707af06c25e4aee6fbf07b8e5bf9a97e6588900277e89"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_clay_king_ai3d_albedo.png",
+      "size": 4219758,
+      "sha256": "a28eba915f8759b6eac1f7580312179648e5286d621fc34cd478514ccd44509f"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_clay_knight_hy3d_albedo.png",
+      "size": 4034806,
+      "sha256": "d2c1ab845c0bbaea5671683133664ece72cd50ea9d87b0158a0b7c08ab144d85"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_clay_mage_ai3d_albedo.png",
+      "size": 4390967,
+      "sha256": "41882783b0d8ba126da7a4d93a159faca833e3b3dce35e61197820a38a1a38f3"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_clay_mech_ai3d_albedo.png",
+      "size": 4719412,
+      "sha256": "432390aee7943cbb8815063ec1689a41aa7d5f3e3559572ec9e5d601c1186909"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_clay_ninja_ai3d_albedo.png",
+      "size": 4059583,
+      "sha256": "cd702d5e861738d5bf8bfa4f7a5d07bfed3ab7363d06dbf7abd1502985bc8bef"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_clay_valkyrie_ai3d_albedo.png",
+      "size": 4381332,
+      "sha256": "84d9820439a6cfafc7dca3f88ad0a3cc2df7974c6ab5f86b7f10d40ff1f8e79e"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_danshi_ai3d_albedo.png",
+      "size": 4547625,
+      "sha256": "752988553de8f583a3c1a6d4cf4793e0bc9ff75f569877dfbcea7df6fc904e3c"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_daoshi_ai3d_albedo.png",
+      "size": 3576425,
+      "sha256": "89607b1983f03dc173d6afed8c5d6d4f7a466d429e925308ff4555abe5bc835b"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_diwang_ai3d_albedo.png",
+      "size": 4429097,
+      "sha256": "314215dc6e73829bf6ae16a6796afc3b53a2fcfe9a1d98d63b54bb5b53fb88ed"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_gongshou_ai3d_albedo.png",
+      "size": 4184652,
+      "sha256": "3b710956b8f06c76e947ae52c900dbc08e38535ad5cd6921e597a18b5bbac246"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_jiguan_ai3d_albedo.png",
+      "size": 4814079,
+      "sha256": "b134a10e8327fee4e18a1f835945ece429c79c13cddb2be146c2bbb9cdd80e1f"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_nvjiang_ai3d_albedo.png",
+      "size": 5176554,
+      "sha256": "88ad3eaade3665a20cd372e866723909873aff22ad4451467bd6eb84ff61e7ab"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_swordsman_hy3d_albedo.png",
+      "size": 3706230,
+      "sha256": "c7894473dd9e59714932e2177fd25ae430a814523b595e520166320bf6ddd972"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_yingwei_ai3d_albedo.png",
+      "size": 4226974,
+      "sha256": "a6c609a8a915f8c3a46b17b7a414d285da87d8df4786707b2cc9a50fbcb8921b"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_yueshi_ai3d_albedo.png",
+      "size": 4010929,
+      "sha256": "9df7b1fedad620305fea5e41ab7e6e589acd8101ced3c86b6dee795d8db4730e"
+    },
+    {
+      "path": "assets/shared/pieces_lod/final_yulong_ai3d_albedo.png",
+      "size": 4724940,
+      "sha256": "86bbde1cdbfae2da305f5990cfa67513204f2a06a30c440e75e94bc682182e06"
+    }
+  ]
+}

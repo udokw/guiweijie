@@ -1,0 +1,5 @@
+# 复制为 paths.cfg 后按本机情况修改。
+# paths.cfg 已被 .gitignore 排除，避免把本机绝对路径提交到仓库。
+GODOT_EXE=C:\path\to\Godot_v4.8-rc2_win64.exe
+PROJECT_DIR=.
+ALLOW_VERSION_MISMATCH=0

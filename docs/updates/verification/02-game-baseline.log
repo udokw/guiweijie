@@ -1,0 +1,5 @@
+
+args: ["--content-report"]
+CONTENT project=leiyu client=1.1.1 roots=3 active=0 rejected=0
+CONTENT_REPORT game=leiyu client=1.1.1 packs= pt01_x=-561.15 item_boost=加速 skill_jianke=青锋破阵 theme_ambient=0.24 theme_sky=res://assets/textures/sky_dusk.png theme_tex=2048x1024@05081a
+

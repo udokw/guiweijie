@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "game": "guiweijie",
+  "id": "dice",
+  "version": "0.1.0",
+  "mode": "shared",
+  "roots": [
+    "assets/shared/sounds/dice_move.wav"
+  ],
+  "file_count": 1,
+  "bytes": 61388,
+  "tree_sha256": "4dee4ee87628e4d390e299fae1aa5b69c400966da684a67640302094452d9cce",
+  "note": "骰子音效共享；骰面与动画由代码生成",
+  "files": [
+    {
+      "path": "assets/shared/sounds/dice_move.wav",
+      "size": 61388,
+      "sha256": "9cf63b0d01740afd9f07215f8c964074f5fd1279b3d255750e18d0fc300531d6"
+    }
+  ]
+}

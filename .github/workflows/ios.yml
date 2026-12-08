@@ -1,0 +1,171 @@
+name: iOS Unsigned Build
+
+# 只做 CI 构建：不签名、不创建 Release、不上传 App Store。
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  GODOT_VERSION: "4.8-rc2"
+  GODOT_TEMPLATE_DIR: "4.8.rc2"
+
+jobs:
+  ios:
+    name: iOS 4.8 RC2 unsigned archive
+    runs-on: macos-15
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Restore LFS assets (GLB / PNG subset)
+        id: lfs_cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            assets/**/*.glb
+            assets/**/*.bin
+            assets/brand/**/*.png
+            assets/shared/textures/**/*.png
+            assets/shared/icons/**/*.png
+            assets/.deprecated/**/*.png
+          key: lfs-assets-${{ github.sha }}
+
+      - name: Pull Git LFS assets on cache miss
+        if: steps.lfs_cache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          if ! command -v git-lfs >/dev/null 2>&1; then
+            brew install git-lfs
+          fi
+          git lfs install --local
+          git lfs pull
+
+      - name: Cache Godot export templates
+        id: godot_templates
+        uses: actions/cache@v4
+        with:
+          path: ~/Library/Application Support/Godot/export_templates
+          key: godot-templates-macos-${{ env.GODOT_VERSION }}
+
+      - name: Install Godot 4.8 RC2 and export templates
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o godot.zip \
+            "https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_macos.arm64.zip"
+          unzip -q godot.zip
+          sudo rm -rf /Applications/Godot.app
+          sudo mv Godot.app /Applications/
+          sudo xattr -dr com.apple.quarantine /Applications/Godot.app || true
+          GODOT=/Applications/Godot.app/Contents/MacOS/Godot
+          "$GODOT" --headless --version
+
+          T="$HOME/Library/Application Support/Godot/export_templates/${GODOT_TEMPLATE_DIR}"
+          if [ ! -f "$T/version.txt" ]; then
+            curl -fL --retry 3 -o templates.tpz \
+              "https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_export_templates.tpz"
+            rm -rf /tmp/godot_templates
+            unzip -q templates.tpz -d /tmp/godot_templates
+            mkdir -p "$HOME/Library/Application Support/Godot/export_templates"
+            rm -rf "$T"
+            mv /tmp/godot_templates/templates "$T"
+          fi
+          cat "$T/version.txt"
+          ls "$T/ios.zip"
+
+      - name: Import assets
+        run: |
+          set -euo pipefail
+          GODOT=/Applications/Godot.app/Contents/MacOS/Godot
+          mkdir -p build
+          "$GODOT" --headless --path . --import > build/import_warmup.log 2>&1 || true
+          "$GODOT" --headless --path . --import 2>&1 | tee build/import.log
+          if grep -q '^ERROR:' build/import.log; then
+            echo "::error::asset import reported ERROR"
+            grep '^ERROR:' build/import.log | head -20
+            exit 1
+          fi
+
+      - name: Export Xcode project (export_project_only)
+        run: |
+          set -euo pipefail
+          GODOT=/Applications/Godot.app/Contents/MacOS/Godot
+          mkdir -p build/ios
+          "$GODOT" --headless --path . --export-release "iOS" build/ios/KnightChess.ipa
+          PROJ=$(find build/ios -name "*.xcodeproj" -type d | head -1)
+          test -n "$PROJ" || { echo "::error::xcodeproj not found"; find build/ios | head -50; exit 1; }
+          echo "xcodeproj=$PROJ"
+          xcodebuild -list -json -project "$PROJ"
+
+      - name: Archive unsigned app
+        run: |
+          set -euo pipefail
+          PROJ=$(find build/ios -name "*.xcodeproj" -type d | head -1)
+          SCHEME=$(xcodebuild -list -json -project "$PROJ" | python3 -c \
+            "import json,sys; p=json.load(sys.stdin)['project']; print((p.get('schemes') or p['targets'])[0])")
+          echo "project=$PROJ scheme=$SCHEME"
+
+          xcodebuild -project "$PROJ" -scheme "$SCHEME" \
+            -configuration Release -destination "generic/platform=iOS" \
+            -archivePath build/GuiWeiJie.xcarchive archive \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" DEVELOPMENT_TEAM=""
+
+          APP=$(find build/GuiWeiJie.xcarchive/Products/Applications -name "*.app" -type d | head -1)
+          test -n "$APP" || { echo "::error::no .app in xcarchive"; find build/GuiWeiJie.xcarchive | head -50; exit 1; }
+          BUNDLE=$(/usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "$APP/Info.plist")
+          SHORT_VER=$(/usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$APP/Info.plist")
+          BUILD_VER=$(/usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "$APP/Info.plist")
+          echo "app=$APP bundle=$BUNDLE version=${SHORT_VER}(${BUILD_VER})"
+          [ "$BUNDLE" = "com.guiweijie.jie" ] || { echo "::error::bundle id mismatch: $BUNDLE"; exit 1; }
+
+      - name: Package unsigned IPA and Xcode project
+        run: |
+          set -euo pipefail
+          APP=$(find build/GuiWeiJie.xcarchive/Products/Applications -name "*.app" -type d | head -1)
+          PROJ=$(find build/ios -name "*.xcodeproj" -type d | head -1)
+          PROJ_DIR=$(dirname "$PROJ")
+          mkdir -p output
+          rm -rf build/ipa_unsigned
+          mkdir -p build/ipa_unsigned/Payload
+          cp -R "$APP" build/ipa_unsigned/Payload/
+
+          IPA="$(pwd)/output/GuiWeiJie-unsigned.ipa"
+          (cd build/ipa_unsigned && zip -qry "$IPA" Payload)
+
+          XZIP="$(pwd)/output/GuiWeiJie-xcodeproj.zip"
+          (cd "$PROJ_DIR" && zip -qry "$XZIP" .)
+
+          XARCH="$(pwd)/output/GuiWeiJie.xcarchive.zip"
+          (cd build && zip -qry "$XARCH" GuiWeiJie.xcarchive)
+
+          test -s "$IPA"
+          test -s "$XZIP"
+          test -s "$XARCH"
+          rm -rf build/ipa_check
+          mkdir -p build/ipa_check
+          unzip -q "$IPA" -d build/ipa_check
+          find build/ipa_check/Payload -name "*.app" -type d | head -1
+          ls -lh output/
+
+      - name: Upload unsigned iOS artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-unsigned
+          path: |
+            output/*.ipa
+            output/*-xcodeproj.zip
+            output/*.xcarchive.zip
+          if-no-files-found: error
+          compression-level: 0
+
+      - name: Upload iOS build logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-build-logs
+          path: build/*.log
+          if-no-files-found: warn
+          compression-level: 0
