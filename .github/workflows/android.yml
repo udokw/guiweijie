@@ -34,10 +34,23 @@ jobs:
             assets/shared/textures/**/*.png
             assets/shared/icons/**/*.png
             assets/.deprecated/**/*.png
-          key: lfs-assets-${{ github.sha }}
+          key: lfs-assets-${{ hashFiles('.gitattributes', 'assets/**/*.glb', 'assets/**/*.bin', 'assets/brand/**/*.png', 'assets/shared/textures/**/*.png', 'assets/shared/icons/**/*.png', 'assets/.deprecated/**/*.png') }}
+          restore-keys: |
+            lfs-assets-
+
+      - name: Check restored LFS assets
+        id: lfs_ready
+        run: |
+          set -euo pipefail
+          GLB="assets/shared/pieces/anqi/gen/final_anqi_ai3d.glb"
+          if [ -f "$GLB" ] && [ "$(wc -c < "$GLB")" -gt 1000000 ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Pull Git LFS assets on cache miss
-        if: steps.lfs_cache.outputs.cache-hit != 'true'
+        if: steps.lfs_ready.outputs.ready != 'true'
         run: |
           set -euo pipefail
           if ! command -v git-lfs >/dev/null 2>&1; then
