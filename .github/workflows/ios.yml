@@ -106,6 +106,15 @@ jobs:
             exit 1
           fi
 
+      - name: Select newest Xcode (Godot 4.8 RC2 needs the iOS 26 SDK)
+        run: |
+          set -euo pipefail
+          ls -d /Applications/Xcode_*.app || true
+          XCODE=$(python3 -c "import glob,re; p=glob.glob('/Applications/Xcode_*.app'); print(max(p, key=lambda s: tuple(int(x) for x in re.search(r'Xcode_([0-9.]+)\.app', s).group(1).split('.'))))")
+          echo "Using $XCODE"
+          sudo xcode-select -s "$XCODE"
+          xcodebuild -version
+
       - name: Export Xcode project (export_project_only)
         run: |
           set -euo pipefail
