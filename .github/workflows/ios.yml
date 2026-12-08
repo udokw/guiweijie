@@ -75,6 +75,11 @@ jobs:
           cat "$T/version.txt"
           ls "$T/ios.zip"
 
+      - name: Remove Android-only plugin configs
+        run: |
+          # iOS 不需要 Android 插件；缺少 AAR 时 Godot 会把 .gdap 判为无效并打印 ERROR。
+          rm -rf android/plugins android/build android/.build_version
+
       - name: Import assets
         run: |
           set -euo pipefail
