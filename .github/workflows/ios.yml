@@ -148,6 +148,14 @@ jobs:
           echo "app=$APP bundle=$BUNDLE version=${SHORT_VER}(${BUILD_VER})"
           [ "$BUNDLE" = "com.guiweijie.jie" ] || { echo "::error::bundle id mismatch: $BUNDLE"; exit 1; }
 
+          if codesign -dv "$APP" >/dev/null 2>&1; then
+            echo "::error::app is unexpectedly code-signed"
+            exit 1
+          fi
+          test ! -d "$APP/_CodeSignature" || { echo "::error::_CodeSignature present"; exit 1; }
+          test ! -e "$APP/embedded.mobileprovision" || { echo "::error::provisioning profile present"; exit 1; }
+          echo "unsigned app verified"
+
       - name: Package unsigned IPA and Xcode project
         run: |
           set -euo pipefail

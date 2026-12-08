@@ -48,7 +48,9 @@
 
 ## Git LFS
 
-仓库对约 573 MB 的 24 个高模 GLB 使用 Git LFS；`assets/brand`、`assets/shared/textures`、`assets/shared/icons`、`assets/.deprecated` 下的 PNG 也走 LFS（合计约 96 MB）。`assets/shared/pieces` 与 `assets/shared/pieces_lod` 下的 PNG 约 1.02 GB，为不超过免费 LFS 配额，保留在普通 Git 中；这些文件单个体积均远小于 GitHub 的 100 MB 单文件上限。
+仓库对约 573 MB 的 24 个高模 GLB 使用 Git LFS；`assets/brand`、`assets/shared/textures`、`assets/shared/icons`、`assets/.deprecated` 下的 PNG 也走 LFS（合计约 116 MB）。`assets/shared/pieces` 与 `assets/shared/pieces_lod` 下的 PNG 约 1.02 GB，为不超过免费 LFS 配额，保留在普通 Git 中；这些文件单个体积均远小于 GitHub 的 100 MB 单文件上限。
+
+当前 LFS 实际占用约 **690 MB**：24 个 GLB（573.2 MB）、274 个 PNG（115.6 MB）、15 个 bin（1.5 MB），共 313 个对象。
 
 克隆或首次构建前：
 
@@ -123,9 +125,19 @@ xcodebuild -project "$PROJ" -scheme "$SCHEME" -configuration Release \
 ### `iOS Unsigned Build`
 
 - 在 macOS runner 安装 Godot 4.8 RC2 与 iOS 导出模板。
+- 选择 runner 上已安装的最新 Xcode 26（默认 Xcode 16.4 的 iOS 18.5 SDK 缺少 Godot 4.8 RC2 引用的 iOS 26 符号）。
 - 导入资源 → 导出 Xcode 工程 → `xcodebuild` 不签名归档。
 - 产物 artifact：`ios-unsigned`，包含未签名 `.ipa`、可重签的 Xcode 工程 zip、`.xcarchive.zip`。
 - 说明：未签名包不能在未越狱设备上安装；CI 不接触任何 Apple 账号、证书或描述文件。
+
+## CI 运行记录（2026-12-08）
+
+| Workflow | Run | 结果 | Artifact | 体积 |
+|---|---|---|---|---|
+| Android Debug APK | [#47959080418](https://github.com/udokw/guiweijie/actions/runs/47959080418) | 成功（约 7m52s） | `android-debug-apk`，内含 `GuiWeiJie-3-android-debug.apk` | 412,842,176 B / 393.7 MiB |
+| iOS Unsigned Build | [#47963726012](https://github.com/udokw/guiweijie/actions/runs/47963726012) | 成功（约 12m41s） | `ios-unsigned`，内含 `GuiWeiJie-unsigned.ipa`（340 MiB）、`GuiWeiJie-xcodeproj.zip`（414 MiB）、`GuiWeiJie.xcarchive.zip`（344 MiB） | 1,150,584,045 B / 1.07 GiB |
+
+两条 run 均为 `success`；构建产物只在 Actions artifact 中，未创建 Release 或 tag。
 
 ## 不发布声明
 
