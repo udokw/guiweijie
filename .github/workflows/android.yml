@@ -187,6 +187,13 @@ jobs:
           test -s "$OUT"
           ls -lh "$OUT"
 
+      - name: Verify piece textures in APK
+        run: |
+          set -euo pipefail
+          APK=$(ls build/*.apk | head -1)
+          echo "apk_bytes=$(wc -c < "$APK")"
+          python3 tools/ci/check_pck_textures.py "$APK" .
+
       - name: Verify APK signature, version and plugins
         run: |
           set -euo pipefail

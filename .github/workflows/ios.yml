@@ -185,6 +185,15 @@ jobs:
           find build/ipa_check/Payload -name "*.app" -type d | head -1
           ls -lh output/
 
+      - name: Verify piece textures in unsigned IPA
+        run: |
+          set -euo pipefail
+          IPA=output/GuiWeiJie-unsigned.ipa
+          echo "ipa_bytes=$(wc -c < "$IPA")"
+          echo "xcodeproj_zip_bytes=$(wc -c < output/GuiWeiJie-xcodeproj.zip)"
+          echo "xcarchive_zip_bytes=$(wc -c < output/GuiWeiJie.xcarchive.zip)"
+          python3 tools/ci/check_pck_textures.py "$IPA" .
+
       - name: Upload unsigned iOS artifacts
         uses: actions/upload-artifact@v4
         with:
