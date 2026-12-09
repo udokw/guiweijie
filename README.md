@@ -120,6 +120,7 @@ xcodebuild -project "$PROJ" -scheme "$SCHEME" -configuration Release \
 - 用 `android_source.zip` 安装 Android Gradle 构建模板。
 - 用 4.8 的 `godot-lib` AAR 重建 `KnightUpdate` / `KnightLan` 插件，写入 `android/plugins`。
 - 导入资源 → `--export-debug "Android"` → 校验 `apksigner`、包名、SDK 版本与两个插件是否注册。
+- 导出后解析 APK 内的 `.ctex` 条目，要求 `gen=131`、`flat=0`、`lod=24`；贴图缺失会直接让 workflow 失败。
 - 产物 artifact：`android-debug-apk`（debug 签名 APK）。
 
 ### `iOS Unsigned Build`
@@ -127,17 +128,33 @@ xcodebuild -project "$PROJ" -scheme "$SCHEME" -configuration Release \
 - 在 macOS runner 安装 Godot 4.8 RC2 与 iOS 导出模板。
 - 选择 runner 上已安装的最新 Xcode 26（默认 Xcode 16.4 的 iOS 18.5 SDK 缺少 Godot 4.8 RC2 引用的 iOS 26 符号）。
 - 导入资源 → 导出 Xcode 工程 → `xcodebuild` 不签名归档。
+- 打包未签名 IPA 后解析其中的 `KnightChess.pck`，同样要求 `gen=131`、`flat=0`、`lod=24`。
 - 产物 artifact：`ios-unsigned`，包含未签名 `.ipa`、可重签的 Xcode 工程 zip、`.xcarchive.zip`。
 - 说明：未签名包不能在未越狱设备上安装；CI 不接触任何 Apple 账号、证书或描述文件。
 
-## CI 运行记录（2026-12-08）
+## CI 运行记录（2026-12-09）
 
 | Workflow | Run | 结果 | Artifact | 体积 |
 |---|---|---|---|---|
-| Android Debug APK | [#47967794887](https://github.com/udokw/guiweijie/actions/runs/47967794887) | 成功（约 6m09s） | `android-debug-apk`，内含 `GuiWeiJie-4-android-debug.apk` | 397,803,516 B / 379.4 MiB |
-| iOS Unsigned Build | [#47965759138](https://github.com/udokw/guiweijie/actions/runs/47965759138) | 成功（约 13m04s），日志确认 `unsigned app verified` | `ios-unsigned`，内含 `GuiWeiJie-unsigned.ipa`（340 MiB）、`GuiWeiJie-xcodeproj.zip`（414 MiB）、`GuiWeiJie.xcarchive.zip`（344 MiB） | 1,150,584,028 B / 1.07 GiB |
+| Android Debug APK | [#48226343654](https://github.com/udokw/guiweijie/actions/runs/48226343654) | 成功（约 6m59s），`PIECE_TEXTURE_CHECK_OK` | `android-debug-apk`，内含 `GuiWeiJie-6-android-debug.apk` | APK 1,115,399,869 B / 1.04 GiB；artifact 1,115,400,041 B |
+| iOS Unsigned Build | [#48226347929](https://github.com/udokw/guiweijie/actions/runs/48226347929) | 成功（约 16m25s），`unsigned app verified` + `PIECE_TEXTURE_CHECK_OK` | `ios-unsigned`，内含 `GuiWeiJie-unsigned.ipa`（1,072,121,295 B）、`GuiWeiJie-xcodeproj.zip`（1,150,202,562 B）、`GuiWeiJie.xcarchive.zip`（1,076,624,360 B） | 3,298,948,651 B / 3.07 GiB |
 
 两条 run 均为 `success`；构建产物只在 Actions artifact 中，未创建 Release 或 tag。
+
+### 棋子贴图修复对比
+
+修复前 iOS / Android 预设保留两条宽泛规则 `assets/shared/pieces/*/*.png`、`assets/shared/pieces/*/*/*.png`，把全部棋子贴图排除。修复后改为与 Windows 一致的 9 条具体排除规则，移动端恢复 `gen` 与 `pieces_lod` 贴图。
+
+| 指标 | 修复前 | 修复后 |
+|---|---|---|
+| Android APK | 397,803,516 B / 379.4 MiB | 1,115,399,869 B / 1.04 GiB（+717,596,353 B） |
+| iOS IPA | 约 340 MiB（旧日志） | 1,072,121,295 B / 1.00 GiB |
+| iOS artifact 总量 | 1,150,584,028 B | 3,298,948,651 B |
+| `pieces/*/gen/*.png` ctex | 0 / 133 | 131 / 133 |
+| `pieces/*/*.png` ctex | 0 / 29 | 0 / 29 |
+| `pieces_lod/*.png` ctex | 24 / 24 | 24 / 24 |
+
+修复后的数量与 Windows 包完全一致：Windows 包同样是 `gen=131`、`flat=0`、`lod=24`。CI 现在会在上传 artifact 前执行同一校验，缺失贴图不会再以“绿色构建”通过。
 
 ## 不发布声明
 
@@ -148,4 +165,4 @@ xcodebuild -project "$PROJ" -scheme "$SCHEME" -configuration Release \
 - Godot 4.8 RC2 为非正式版；正式版发布后建议重跑验收。
 - Android APK 仅 debug 签名，不能作为商店发布包。
 - iOS 产物未签名，不能在未越狱设备安装；需自行重签。
-- 现有导出预设会排除部分 `assets/shared/pieces/**/gen/*.png`，个别 GLB 外链贴图在移动端可能缺失；这是既有配置，不在 CI 中修改。
+- 移动端棋子贴图已纳入并受 CI 校验（131 张 gen + 24 张 pieces_lod）；若后续再次改 `exclude_filter`，校验失败会阻止 artifact 上传。
